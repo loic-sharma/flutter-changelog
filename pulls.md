@@ -324,10 +324,10 @@
   <sub>[#197041](https://github.com/flutter/flutter/pull/197041) opened on on November 20, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/197041) 41 additions and 0 deletions in 2 files</sub><br />
 
 * **[Wenkai Fan](https://github.com/wenkaifan0720)** &mdash; `RadioGroup`: keep a Tab stop when the selected radio is disabled<br />
-  <sub>[#197073](https://github.com/flutter/flutter/pull/197073) opened on on November 20, 2026 &mdash; **Medium:** [9 comments](https://github.com/flutter/flutter/pull/197073) 303 additions and 10 deletions in 3 files</sub><br />
+  <sub>[#197073](https://github.com/flutter/flutter/pull/197073) opened on on November 20, 2026 &mdash; **Medium:** [10 comments](https://github.com/flutter/flutter/pull/197073) 307 additions and 10 deletions in 3 files</sub><br />
 
 * **[Wenkai Fan](https://github.com/wenkaifan0720)** &mdash; `RadioGroup`: swap Left and Right in right-to-left text<br />
-  <sub>[#197077](https://github.com/flutter/flutter/pull/197077) opened on on November 20, 2026 &mdash; **Medium:** [7 comments](https://github.com/flutter/flutter/pull/197077) 469 additions and 19 deletions in 5 files</sub><br />
+  <sub>[#197077](https://github.com/flutter/flutter/pull/197077) opened on on November 20, 2026 &mdash; **Medium:** [8 comments](https://github.com/flutter/flutter/pull/197077) 471 additions and 19 deletions in 5 files</sub><br />
 
 * **[Rebar Ahmad](https://github.com/Ahmadre)** &mdash; Restore suspended focus synchronously when the app is resumed<br />
   <sub>[#197113](https://github.com/flutter/flutter/pull/197113) opened on on November 21, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197113) 36 additions and 0 deletions in 2 files</sub><br />
@@ -456,17 +456,17 @@
   <sub>[#197496](https://github.com/flutter/flutter/pull/197496) opened on on November 27, 2026 &mdash; **Small:** [11 comments](https://github.com/flutter/flutter/pull/197496) 41 additions and 0 deletions in 2 files</sub><br />
 
 * **[Shah Fahad](https://github.com/fahaddoc)** &mdash; Remove undefined localizations from regional and script locales<br />
-  <sub>[#197508](https://github.com/flutter/flutter/pull/197508) opened on on November 27, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/197508) 145 additions and 20 deletions in 2 files</sub><br />
+  <sub>[#197508](https://github.com/flutter/flutter/pull/197508) opened on on November 27, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/197508) 145 additions and 20 deletions in 2 files</sub><br />
 
 * **[Naman Garg](https://github.com/namangarg1902)** &mdash; Add DataTable example with single-column sorting<br />
-  <sub>[#197511](https://github.com/flutter/flutter/pull/197511) opened on on November 27, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/197511) 220 additions and 2 deletions in 3 files</sub><br />
+  <sub>[#197511](https://github.com/flutter/flutter/pull/197511) opened on on November 27, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/197511) 220 additions and 2 deletions in 3 files</sub><br />
 
 * **[Leo Farias](https://github.com/leoafarias)** &mdash; Reuse and release the OpacityLayer in RenderListWheelViewport<br />
-  <sub>[#197538](https://github.com/flutter/flutter/pull/197538) opened on on November 27, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/197538) 72 additions and 0 deletions in 2 files</sub><br />
+  <sub>[#197538](https://github.com/flutter/flutter/pull/197538) opened on on November 27, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/197538) 72 additions and 0 deletions in 2 files</sub><br />
 
 * **[criskell](https://github.com/criskell)** &mdash; Reland "Fix physical path leakage in dart_plugin_registrant URI"<br />
-  <sub>[#197540](https://github.com/flutter/flutter/pull/197540) opened on on November 28, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/197540) 11 additions and 8 deletions in 2 files</sub><br />
+  <sub>[#197540](https://github.com/flutter/flutter/pull/197540) opened on on November 28, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/197540) 11 additions and 8 deletions in 2 files</sub><br />
 
 * **[Jasper](https://github.com/jipeng6036-del)** &mdash; [web] Content-hash self-hosted CanvasKit and Skwasm<br />
-  <sub>[#197548](https://github.com/flutter/flutter/pull/197548) opened on on November 28, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197548) 132 additions and 12 deletions in 6 files</sub><br />
+  <sub>[#197548](https://github.com/flutter/flutter/pull/197548) opened on on November 28, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197548) 130 additions and 10 deletions in 7 files</sub><br />
 
