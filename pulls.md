@@ -192,7 +192,7 @@
   <sub>[#196029](https://github.com/flutter/flutter/pull/196029) opened on on November 5, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/196029) 186 additions and 15 deletions in 4 files</sub><br />
 
 * **[Muzammil Hussain](https://github.com/Muzammil-Bit)** &mdash; [web] Fix flashes when platform views are added or removed with multi-threaded Skwasm<br />
-  <sub>[#196104](https://github.com/flutter/flutter/pull/196104) opened on on November 6, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/196104) 259 additions and 36 deletions in 14 files</sub><br />
+  <sub>[#196104](https://github.com/flutter/flutter/pull/196104) opened on on November 6, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/196104) 259 additions and 36 deletions in 14 files</sub><br />
 
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [flutter_tools] Ignore AppleDouble test sidecars and reject non-UTF-8 test files<br />
   <sub>[#196133](https://github.com/flutter/flutter/pull/196133) opened on on November 6, 2026 &mdash; **Medium:** [0 comments](https://github.com/flutter/flutter/pull/196133) 474 additions and 9 deletions in 4 files</sub><br />
@@ -469,4 +469,13 @@
 
 * **[Jasper](https://github.com/jipeng6036-del)** &mdash; [web] Content-hash self-hosted CanvasKit and Skwasm<br />
   <sub>[#197548](https://github.com/flutter/flutter/pull/197548) opened on on November 28, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197548) 130 additions and 10 deletions in 7 files</sub><br />
+
+* **[Mehmet Bahadır Güngör](https://github.com/mehmetbahadirgungor)** &mdash; Add Mehmet Bahadır Güngör to AUTHORS <br />
+  <sub>[#197555](https://github.com/flutter/flutter/pull/197555) opened on on November 28, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/197555) 1 addition and 0 deletions in 1 file</sub><br />
+
+* **[tbodt](https://github.com/tbodt)** &mdash; Roll IANA language subtag registry to 2026-11-18<br />
+  <sub>[#197556](https://github.com/flutter/flutter/pull/197556) opened on on November 28, 2026 &mdash; **Extra large:** [4 comments](https://github.com/flutter/flutter/pull/197556) 2938 additions and 72 deletions in 4 files</sub><br />
+
+* **[Joel Winarske](https://github.com/jwinarske)** &mdash; [Impeller] Share Vulkan transient attachments through ContextVK<br />
+  <sub>[#197557](https://github.com/flutter/flutter/pull/197557) opened on on November 29, 2026 &mdash; **Large:** [5 comments](https://github.com/flutter/flutter/pull/197557) 483 additions and 31 deletions in 12 files</sub><br />
 
