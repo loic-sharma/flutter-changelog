@@ -381,7 +381,7 @@
   <sub>[#197350](https://github.com/flutter/flutter/pull/197350) opened on on November 24, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/197350) 228 additions and 7 deletions in 3 files</sub><br />
 
 * **[Robert Ancell](https://github.com/robert-ancell)** &mdash; [stable] [Linux] Fix synchronization and locking with subsurfaces<br />
-  <sub>[#197353](https://github.com/flutter/flutter/pull/197353) opened on on November 24, 2026 &mdash; **Medium:** [3 comments](https://github.com/flutter/flutter/pull/197353) 402 additions and 68 deletions in 9 files</sub><br />
+  <sub>[#197353](https://github.com/flutter/flutter/pull/197353) opened on on November 24, 2026 &mdash; **Medium:** [4 comments](https://github.com/flutter/flutter/pull/197353) 402 additions and 68 deletions in 9 files</sub><br />
 
 * **[Jasper](https://github.com/jipeng6036-del)** &mdash; Avoid querying Scribe from Android web text fields<br />
   <sub>[#197372](https://github.com/flutter/flutter/pull/197372) opened on on November 25, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/197372) 24 additions and 3 deletions in 2 files</sub><br />
@@ -478,4 +478,7 @@
 
 * **[Joel Winarske](https://github.com/jwinarske)** &mdash; [Impeller] Share Vulkan transient attachments through ContextVK<br />
   <sub>[#197557](https://github.com/flutter/flutter/pull/197557) opened on on November 29, 2026 &mdash; **Large:** [5 comments](https://github.com/flutter/flutter/pull/197557) 483 additions and 31 deletions in 12 files</sub><br />
+
+* **[Farhan Sadik Galib](https://github.com/farhansadikgalib)** &mdash; Migrate cupertino hover tests to startHover and startHoverAt<br />
+  <sub>[#197560](https://github.com/flutter/flutter/pull/197560) opened on on November 29, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/197560) 33 additions and 113 deletions in 14 files</sub><br />
 
