@@ -117,7 +117,7 @@
   <sub>[#195014](https://github.com/flutter/flutter/pull/195014) opened on on October 21, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/195014) 29 additions and 0 deletions in 1 file</sub><br />
 
 * **[Burak Karahan](https://github.com/MarlonJD)** &mdash; [web] Add opt-in hybrid Skwasm canvas presentation<br />
-  <sub>[#195105](https://github.com/flutter/flutter/pull/195105) opened on on October 22, 2026 &mdash; **Extra large:** [4 comments](https://github.com/flutter/flutter/pull/195105) 3054 additions and 227 deletions in 25 files</sub><br />
+  <sub>[#195105](https://github.com/flutter/flutter/pull/195105) opened on on October 22, 2026 &mdash; **Extra large:** [5 comments](https://github.com/flutter/flutter/pull/195105) 3054 additions and 227 deletions in 25 files</sub><br />
 
 * **[Hannah Jin](https://github.com/hannah-hyj)** &mdash; Deprecate AnimatedSize.reverseDuration and RenderAnimatedSize.reverseDuration<br />
   <sub>[#195129](https://github.com/flutter/flutter/pull/195129) opened on on October 23, 2026 &mdash; **Small:** [13 comments](https://github.com/flutter/flutter/pull/195129) 63 additions and 1 deletion in 9 files</sub><br />
@@ -127,6 +127,9 @@
 
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [tool] Package and embed VMService.xcframework in Darwin Add-to-App<br />
   <sub>[#195363](https://github.com/flutter/flutter/pull/195363) opened on on October 26, 2026 &mdash; **Extra large:** [28 comments](https://github.com/flutter/flutter/pull/195363) 2164 additions and 75 deletions in 17 files</sub><br />
+
+* **[Chandra ObulaReddy](https://github.com/ChandraChaan)** &mdash; Update RichText semantics when only TextSpan semantics fields change<br />
+  <sub>[#195756](https://github.com/flutter/flutter/pull/195756) opened on on November 1, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/195756) 78 additions and 1 deletion in 4 files</sub><br />
 
 * **[Jianguo Fan](https://github.com/jianguofan)** &mdash; [Android] Disable ImageReaderSurfaceProducer on Huawei Kirin 9000S<br />
   <sub>[#195783](https://github.com/flutter/flutter/pull/195783) opened on on November 2, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/195783) 52 additions and 5 deletions in 2 files</sub><br />
@@ -354,7 +357,7 @@
   <sub>[#197823](https://github.com/flutter/flutter/pull/197823) opened on on December 3, 2026 &mdash; **Medium:** [2 comments](https://github.com/flutter/flutter/pull/197823) 424 additions and 30 deletions in 6 files</sub><br />
 
 * **[Tom Anderson](https://github.com/andogq)** &mdash; [linux] Update parent surface on top level `map-event`<br />
-  <sub>[#197829](https://github.com/flutter/flutter/pull/197829) opened on on December 3, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/197829) 119 additions and 1 deletion in 3 files</sub><br />
+  <sub>[#197829](https://github.com/flutter/flutter/pull/197829) opened on on December 3, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197829) 119 additions and 1 deletion in 3 files</sub><br />
 
 * **[gaaclarke](https://github.com/gaaclarke)** &mdash; [tools] Remove the stale dart_use_fallback_root_certificates gn arg<br />
   <sub>[#197835](https://github.com/flutter/flutter/pull/197835) opened on on December 3, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/197835) 0 additions and 4 deletions in 1 file</sub><br />
@@ -373,4 +376,10 @@
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix PageView jumping when viewportFraction changes during a fling<br />
   <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197920) 51 additions and 0 deletions in 2 files</sub><br />
+
+* **[Nathan](https://github.com/nathantaal)** &mdash; [Linux] Don't mix GDK and engine OpenGL contexts on the platform thread<br />
+  <sub>[#197929](https://github.com/flutter/flutter/pull/197929) opened on on December 4, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/197929) 109 additions and 5 deletions in 9 files</sub><br />
+
+* **[Luis Cardoza Bird](https://github.com/Crdzbird)** &mdash; Fix the SelectionListener range when the text starts with a WidgetSpan<br />
+  <sub>[#197932](https://github.com/flutter/flutter/pull/197932) opened on on December 4, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/197932) 166 additions and 15 deletions in 2 files</sub><br />
 
