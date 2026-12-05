@@ -389,3 +389,9 @@
 * **[wperchinumio](https://github.com/wperchinumio)** &mdash; [macOS] Keep the role and label of disabled accessibility nodes<br />
   <sub>[#197985](https://github.com/flutter/flutter/pull/197985) opened on on December 5, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197985) 110 additions and 1 deletion in 2 files</sub><br />
 
+* **[wperchinumio](https://github.com/wperchinumio)** &mdash; [macOS] Dispatch accessibility increment/decrement to the framework<br />
+  <sub>[#197992](https://github.com/flutter/flutter/pull/197992) opened on on December 5, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/197992) 144 additions and 0 deletions in 2 files</sub><br />
+
+* **[Jiyad Ahammad](https://github.com/JiyadAhammad)** &mdash; Fix LateInitializationError in InteractiveViewer.getNearestPointInside on non-finite input<br />
+  <sub>[#198000](https://github.com/flutter/flutter/pull/198000) opened on on December 5, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198000) 117 additions and 2 deletions in 2 files</sub><br />
+

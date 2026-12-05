@@ -1287,7 +1287,7 @@
 
 ### November 28, 2026 to December 4, 2026
 
-32 commits.
+33 commits.
 
 * **[Elliott Brooks](https://github.com/elliette)** &mdash; [material_ui] Implement M3E typography<br />
   <sub>[#13476](https://github.com/flutter/packages/pull/13476) merged on November 30, 2026 &mdash; **Extra large:** [20 comments](https://github.com/flutter/packages/pull/13476) over 1 month, 2796 additions and 74 deletions in 18 files</sub><br />
@@ -1414,6 +1414,10 @@
 * **[Mairramer](https://github.com/Mairramer)** &mdash; [camera_android_camerax] Remove ImageFormatGroup.values usage in test<br />
   <sub>[#13787](https://github.com/flutter/packages/pull/13787) merged on November 30, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/packages/pull/13787) over 5 days, 8 additions and 1 deletion in 1 file</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Camille Simon](https://github.com/camsim99)</sub><br />
+
+* **[engine-flutter-autoroll](https://github.com/engine-flutter-autoroll)** &mdash; Roll Flutter (stable) from ae9b586f34a8 to 7ba05ddf9b7a (11 revisions)<br />
+  <sub>[#13903](https://github.com/flutter/packages/pull/13903) merged on December 5, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/packages/pull/13903) over 45 minutes, 1 addition and 1 deletion in 1 file</sub><br />
+  <sub>Reviewed by: [Flutter GitHub Bot](https://github.com/fluttergithubbot)</sub><br />
 
 * **[Jenn Magder](https://github.com/jmagman)** &mdash; Revert "[tool] Include Swift in warning-as-error modes"<br />
   <sub>[#13845](https://github.com/flutter/packages/pull/13845) merged on December 2, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/packages/pull/13845) over 41 minutes, 3 additions and 24 deletions in 5 files</sub><br />
