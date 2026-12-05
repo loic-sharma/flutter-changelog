@@ -234,7 +234,7 @@
   <sub>[#197215](https://github.com/flutter/flutter/pull/197215) opened on on November 23, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197215) 94 additions and 36 deletions in 2 files</sub><br />
 
 * **[Emir Gunumdogdu](https://github.com/gunumdogdu)** &mdash; Draw content inside an earlier platform view overlay instead of dropping it<br />
-  <sub>[#197308](https://github.com/flutter/flutter/pull/197308) opened on on November 24, 2026 &mdash; **Small:** [10 comments](https://github.com/flutter/flutter/pull/197308) 129 additions and 0 deletions in 2 files</sub><br />
+  <sub>[#197308](https://github.com/flutter/flutter/pull/197308) opened on on November 24, 2026 &mdash; **Small:** [11 comments](https://github.com/flutter/flutter/pull/197308) 129 additions and 0 deletions in 2 files</sub><br />
 
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [ci] Hash HEAD on merge_group in CAH and speed up merge_group Tree_analyze<br />
   <sub>[#197322](https://github.com/flutter/flutter/pull/197322) opened on on November 24, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/197322) 34 additions and 0 deletions in 3 files</sub><br />
@@ -385,4 +385,7 @@
 
 * **[derinwalters](https://github.com/derinwalters)** &mdash; [ios] Flush the texture cache again once a destroyed external texture's frames have aged out<br />
   <sub>[#197982](https://github.com/flutter/flutter/pull/197982) opened on on December 5, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197982) 132 additions and 0 deletions in 3 files</sub><br />
+
+* **[wperchinumio](https://github.com/wperchinumio)** &mdash; [macOS] Keep the role and label of disabled accessibility nodes<br />
+  <sub>[#197985](https://github.com/flutter/flutter/pull/197985) opened on on December 5, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197985) 110 additions and 1 deletion in 2 files</sub><br />
 
