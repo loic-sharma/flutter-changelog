@@ -227,6 +227,9 @@
 * **[minwoo0708](https://github.com/minwoo0708)** &mdash; Clarify AccessibilityFeatures.reduceMotion and disableAnimations docs<br />
   <sub>[#196954](https://github.com/flutter/flutter/pull/196954) opened on on November 19, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/196954) 38 additions and 1 deletion in 1 file</sub><br />
 
+* **[Jhin Lee](https://github.com/leehack)** &mdash; Accept late widget preview responses during retries<br />
+  <sub>[#196987](https://github.com/flutter/flutter/pull/196987) opened on on November 19, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/196987) 225 additions and 38 deletions in 2 files</sub><br />
+
 * **[Rebar Ahmad](https://github.com/Ahmadre)** &mdash; Restore suspended focus synchronously when the app is resumed<br />
   <sub>[#197113](https://github.com/flutter/flutter/pull/197113) opened on on November 21, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197113) 36 additions and 0 deletions in 2 files</sub><br />
 
@@ -389,6 +392,9 @@
 * **[wperchinumio](https://github.com/wperchinumio)** &mdash; [macOS] Dispatch accessibility increment/decrement to the framework<br />
   <sub>[#197992](https://github.com/flutter/flutter/pull/197992) opened on on December 5, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/197992) 144 additions and 0 deletions in 2 files</sub><br />
 
+* **[Zachary Anderson](https://github.com/zanderso)** &mdash; Avoid allocating closure Context in GestureBinding.dispatchEvent hot path<br />
+  <sub>[#197994](https://github.com/flutter/flutter/pull/197994) opened on on December 5, 2026 &mdash; **Medium:** [0 comments](https://github.com/flutter/flutter/pull/197994) 269 additions and 38 deletions in 3 files</sub><br />
+
 * **[Jiyad Ahammad](https://github.com/JiyadAhammad)** &mdash; Fix LateInitializationError in InteractiveViewer.getNearestPointInside on non-finite input<br />
   <sub>[#198000](https://github.com/flutter/flutter/pull/198000) opened on on December 5, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198000) 117 additions and 2 deletions in 2 files</sub><br />
 
@@ -403,4 +409,13 @@
 
 * **[Anas Saifi](https://github.com/anazr9)** &mdash; Add findChildIndexCallback to AnimatedList and AnimatedGrid<br />
   <sub>[#198014](https://github.com/flutter/flutter/pull/198014) opened on on December 6, 2026 &mdash; **Large:** [0 comments](https://github.com/flutter/flutter/pull/198014) 555 additions and 0 deletions in 3 files</sub><br />
+
+* **[Michel Feinstein](https://github.com/feinstein)** &mdash; Add top-level addPostFrameCallback function<br />
+  <sub>[#198021](https://github.com/flutter/flutter/pull/198021) opened on on December 6, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198021) 48 additions and 2 deletions in 5 files</sub><br />
+
+* **[RickWhiteley-eng](https://github.com/RickWhiteley-eng)** &mdash; [Windows] Report obscured text fields as protected (IsPassword) to screen readers<br />
+  <sub>[#198022](https://github.com/flutter/flutter/pull/198022) opened on on December 6, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198022) 34 additions and 0 deletions in 2 files</sub><br />
+
+* **[Naman Goyal](https://github.com/NamanGoyalK)** &mdash; [flutter_tools] Suppress root warning for bin/dart, containers, and coding agents<br />
+  <sub>[#198026](https://github.com/flutter/flutter/pull/198026) opened on on December 6, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198026) 123 additions and 4 deletions in 2 files</sub><br />
 
