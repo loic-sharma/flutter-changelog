@@ -102,7 +102,7 @@
   <sub>[#194687](https://github.com/flutter/flutter/pull/194687) opened on on October 18, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/194687) 0 additions and 4 deletions in 4 files</sub><br />
 
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [flutter_tools] Wire project extension discovery, capability caching, and drop config.yaml<br />
-  <sub>[#194774](https://github.com/flutter/flutter/pull/194774) opened on on October 19, 2026 &mdash; **Extra large:** [3 comments](https://github.com/flutter/flutter/pull/194774) 873 additions and 944 deletions in 22 files</sub><br />
+  <sub>[#194774](https://github.com/flutter/flutter/pull/194774) opened on on October 19, 2026 &mdash; **Extra large:** [3 comments](https://github.com/flutter/flutter/pull/194774) 1419 additions and 1047 deletions in 29 files</sub><br />
 
 * **[Kyrylo K.](https://github.com/krll-kov)** &mdash; Add --windows-aot-format to optionally build Windows x64 AOT snapshots as ELF again instead of PE/COFF<br />
   <sub>[#194854](https://github.com/flutter/flutter/pull/194854) opened on on October 20, 2026 &mdash; **Medium:** [13 comments](https://github.com/flutter/flutter/pull/194854) 372 additions and 37 deletions in 15 files</sub><br />
@@ -151,6 +151,9 @@
 
 * **[NemesisDev](https://github.com/NemesisDevX)** &mdash; [a11y] Remove pinned children pushed out of view by their SliverMainAxisGroup's end from semantics<br />
   <sub>[#196016](https://github.com/flutter/flutter/pull/196016) opened on on November 5, 2026 &mdash; **Small:** [21 comments](https://github.com/flutter/flutter/pull/196016) 264 additions and 1 deletion in 2 files</sub><br />
+
+* **[Rusino](https://github.com/Rusino)** &mdash; Reuse matching PaintIDs in ParagraphBuilderSkia::CreatePaintID<br />
+  <sub>[#196137](https://github.com/flutter/flutter/pull/196137) opened on on November 6, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/196137) 176 additions and 8 deletions in 5 files</sub><br />
 
 * **[kaluli123123](https://github.com/kaluli123123)** &mdash; Continue route transition animation from current value on predictive back commit<br />
   <sub>[#196173](https://github.com/flutter/flutter/pull/196173) opened on on November 7, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/196173) 41 additions and 2 deletions in 2 files</sub><br />
@@ -272,9 +275,6 @@
 * **[Mehmet Bahadır Güngör](https://github.com/mehmetbahadirgungor)** &mdash; Add Mehmet Bahadır Güngör to AUTHORS <br />
   <sub>[#197555](https://github.com/flutter/flutter/pull/197555) opened on on November 28, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/197555) 1 addition and 0 deletions in 1 file</sub><br />
 
-* **[Joel Winarske](https://github.com/jwinarske)** &mdash; [Impeller] Share Vulkan transient attachments through ContextVK<br />
-  <sub>[#197557](https://github.com/flutter/flutter/pull/197557) opened on on November 29, 2026 &mdash; **Large:** [19 comments](https://github.com/flutter/flutter/pull/197557) 596 additions and 45 deletions in 16 files</sub><br />
-
 * **[Farhan Sadik Galib](https://github.com/farhansadikgalib)** &mdash; Migrate cupertino hover tests to startHover and startHoverAt<br />
   <sub>[#197560](https://github.com/flutter/flutter/pull/197560) opened on on November 29, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/197560) 33 additions and 113 deletions in 14 files</sub><br />
 
@@ -350,9 +350,6 @@
 * **[Tom Anderson](https://github.com/andogq)** &mdash; [linux] Update parent surface on top level `map-event`<br />
   <sub>[#197829](https://github.com/flutter/flutter/pull/197829) opened on on December 3, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197829) 119 additions and 1 deletion in 3 files</sub><br />
 
-* **[gaaclarke](https://github.com/gaaclarke)** &mdash; [tools] Remove the stale dart_use_fallback_root_certificates gn arg<br />
-  <sub>[#197835](https://github.com/flutter/flutter/pull/197835) opened on on December 3, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/197835) 0 additions and 4 deletions in 1 file</sub><br />
-
 * **[gaaclarke](https://github.com/gaaclarke)** &mdash; [impeller] impellerc: Add a --d3d11 target that emits HLSL<br />
   <sub>[#197836](https://github.com/flutter/flutter/pull/197836) opened on on December 3, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/197836) 152 additions and 5 deletions in 10 files</sub><br />
 
@@ -394,4 +391,7 @@
 
 * **[Jiyad Ahammad](https://github.com/JiyadAhammad)** &mdash; Fix LateInitializationError in InteractiveViewer.getNearestPointInside on non-finite input<br />
   <sub>[#198000](https://github.com/flutter/flutter/pull/198000) opened on on December 5, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198000) 117 additions and 2 deletions in 2 files</sub><br />
+
+* **[Andrew Beresford](https://github.com/beezly)** &mdash; [Impeller] Use host-cached memory for decodes that convert color spaces<br />
+  <sub>[#198008](https://github.com/flutter/flutter/pull/198008) opened on on December 6, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198008) 80 additions and 4 deletions in 3 files</sub><br />
 
