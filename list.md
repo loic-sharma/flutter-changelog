@@ -2,12 +2,33 @@
 
 ## flutter/flutter
 
+### December 5, 2026 to December 11, 2026
+
+4 commits.
+
+* **[Kevin Moore](https://github.com/kevmoo)** &mdash; [flutter_tools] Error on web/ asset collisions; warn on web/assets/
+  <sub>[#197999](https://github.com/flutter/flutter/pull/197999) merged on December 7, 2026 &mdash; **Medium:** [4 comments](https://github.com/flutter/flutter/pull/197999) over 1 day, 378 additions and 14 deletions in 4 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Mouad Debbar](https://github.com/mdebbar)</sub>
+
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS,macOS: Make Logger and withTrace public
+  <sub>[#197854](https://github.com/flutter/flutter/pull/197854) merged on December 7, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/197854) over 3 days, 32 additions and 8 deletions in 5 files</sub>
+  <sub>Reviewed by: [LongCatIsLooong](https://github.com/LongCatIsLooong), [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin), [Jenn Magder](https://github.com/jmagman)</sub>
+
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Rename FlutterPlatformViewMutator
+  <sub>[#198032](https://github.com/flutter/flutter/pull/198032) merged on December 7, 2026 &mdash; **Medium:** [5 comments](https://github.com/flutter/flutter/pull/198032) over 1 hour, 208 additions and 204 deletions in 6 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub>
+
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Update overlay contents scale every frame
+  <sub>[#197827](https://github.com/flutter/flutter/pull/197827) merged on December 7, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197827) over 4 days, 51 additions and 5 deletions in 4 files</sub>
+  <sub>Reviewed by: [hellohuanlin](https://github.com/hellohuanlin)</sub>
+
 ### November 28, 2026 to December 4, 2026
 
-136 commits.
+<details>
+<summary>136 commits...</summary>
 
 * **[Tom Anderson](https://github.com/andogq)** &mdash; [linux] Fix Wayland subsurface scaling
-  <sub>[#197763](https://github.com/flutter/flutter/pull/197763) merged on December 3, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/197763) over 1 day, 246 additions and 2 deletions in 6 files</sub>
+  <sub>[#197763](https://github.com/flutter/flutter/pull/197763) merged on December 3, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/197763) over 1 day, 246 additions and 2 deletions in 6 files</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Robert Ancell](https://github.com/robert-ancell), [Matthew Kosarek](https://github.com/mattkae)</sub>
   <sub><details><summary>2 images...</summary><img width="1332" height="809" alt="image" src="https://github.com/user-attachments/assets/f2245351-2b4a-4193-910c-06c44ea3d4c4" /><img width="1332" height="809" alt="image" src="https://github.com/user-attachments/assets/b5e8880e-0487-4c4a-9bfb-65c57fc4375f" /></details></sub>
 
@@ -553,6 +574,8 @@
 * **[Matthew Kosarek](https://github.com/mattkae)** &mdash; Reland: Windows: fix for popup descendent of popup closing the whole tree when the 2nd popup gains focus
   <sub>[#197595](https://github.com/flutter/flutter/pull/197595) merged on December 3, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/197595) over 3 days, 108 additions and 7 deletions in 3 files</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Robert Ancell](https://github.com/robert-ancell)</sub>
+
+</details>
 
 ### November 21, 2026 to November 27, 2026
 

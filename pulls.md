@@ -396,7 +396,7 @@
   <sub>[#197994](https://github.com/flutter/flutter/pull/197994) opened on on December 5, 2026 &mdash; **Medium:** [0 comments](https://github.com/flutter/flutter/pull/197994) 269 additions and 38 deletions in 3 files</sub><br />
 
 * **[Jiyad Ahammad](https://github.com/JiyadAhammad)** &mdash; Fix LateInitializationError in InteractiveViewer.getNearestPointInside on non-finite input<br />
-  <sub>[#198000](https://github.com/flutter/flutter/pull/198000) opened on on December 5, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198000) 117 additions and 2 deletions in 2 files</sub><br />
+  <sub>[#198000](https://github.com/flutter/flutter/pull/198000) opened on on December 5, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/198000) 117 additions and 2 deletions in 2 files</sub><br />
 
 * **[Andrew Beresford](https://github.com/beezly)** &mdash; [Impeller] Use host-cached memory for decodes that convert color spaces<br />
   <sub>[#198008](https://github.com/flutter/flutter/pull/198008) opened on on December 6, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198008) 80 additions and 4 deletions in 3 files</sub><br />
