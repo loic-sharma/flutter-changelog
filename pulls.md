@@ -8,6 +8,9 @@
 * **[Dmitry Grand (dmgr)](https://github.com/ievdokdm)** &mdash; testing unified check-run<br />
   <sub>[#181051](https://github.com/flutter/flutter/pull/181051) opened on on January 15, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/181051) 7 additions and 1 deletion in 3 files</sub><br />
 
+* **[August](https://github.com/Gustl22)** &mdash; ci: Test packaging Windows on arm64<br />
+  <sub>[#184314](https://github.com/flutter/flutter/pull/184314) opened on on March 29, 2026 &mdash; **Small:** [11 comments](https://github.com/flutter/flutter/pull/184314) 16 additions and 0 deletions in 1 file</sub><br />
+
 * **[gaaclarke](https://github.com/gaaclarke)** &mdash; Adds devicelab test documentation<br />
   <sub>[#188670](https://github.com/flutter/flutter/pull/188670) opened on on June 27, 2026 &mdash; **Extra large:** [6 comments](https://github.com/flutter/flutter/pull/188670) 2851 additions and 0 deletions in 3 files</sub><br />
 
@@ -83,14 +86,8 @@
 * **[yexuan-henryye](https://github.com/yexuan910812)** &mdash; [web] Test Skwasm font byte views from Dart and JavaScript<br />
   <sub>[#194218](https://github.com/flutter/flutter/pull/194218) opened on on October 12, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/194218) 48 additions and 0 deletions in 1 file</sub><br />
 
-* **[Omar Alshyokh](https://github.com/omar-alshyokh)** &mdash; Add a namespace to PageStorageBucket readState and writeState<br />
-  <sub>[#194315](https://github.com/flutter/flutter/pull/194315) opened on on October 13, 2026 &mdash; **Small:** [27 comments](https://github.com/flutter/flutter/pull/194315) 97 additions and 72 deletions in 3 files</sub><br />
-
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [android_views] Make child window and view touch tests deterministic<br />
   <sub>[#194458](https://github.com/flutter/flutter/pull/194458) opened on on October 15, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/194458) 103 additions and 54 deletions in 5 files</sub><br />
-
-* **[maitycyrus](https://github.com/maitycyrus)** &mdash; Add animationBehavior to ImplicitlyAnimatedWidget<br />
-  <sub>[#194468](https://github.com/flutter/flutter/pull/194468) opened on on October 15, 2026 &mdash; **Small:** [33 comments](https://github.com/flutter/flutter/pull/194468) 266 additions and 10 deletions in 5 files</sub><br />
 
 * **[Brandon Dick](https://github.com/brandonp2412)** &mdash; Add --no-uninstall to flutter run for Android<br />
   <sub>[#194531](https://github.com/flutter/flutter/pull/194531) opened on on October 16, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/194531) 69 additions and 0 deletions in 4 files</sub><br />
@@ -100,6 +97,9 @@
 
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [flutter_tools] Wire project extension discovery, capability caching, and drop config.yaml<br />
   <sub>[#194774](https://github.com/flutter/flutter/pull/194774) opened on on October 19, 2026 &mdash; **Extra large:** [3 comments](https://github.com/flutter/flutter/pull/194774) 1419 additions and 1047 deletions in 29 files</sub><br />
+
+* **[Hannah Jin](https://github.com/hannah-hyj)** &mdash; Restore nested OverlayPortal semantics subtrees when an ancestor portal anchor is shown again<br />
+  <sub>[#194822](https://github.com/flutter/flutter/pull/194822) opened on on October 19, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/194822) 181 additions and 3 deletions in 2 files</sub><br />
 
 * **[Kyrylo K.](https://github.com/krll-kov)** &mdash; Add --windows-aot-format to optionally build Windows x64 AOT snapshots as ELF again instead of PE/COFF<br />
   <sub>[#194854](https://github.com/flutter/flutter/pull/194854) opened on on October 20, 2026 &mdash; **Medium:** [13 comments](https://github.com/flutter/flutter/pull/194854) 372 additions and 37 deletions in 15 files</sub><br />
@@ -144,7 +144,7 @@
   <sub>[#196016](https://github.com/flutter/flutter/pull/196016) opened on on November 5, 2026 &mdash; **Small:** [21 comments](https://github.com/flutter/flutter/pull/196016) 264 additions and 1 deletion in 2 files</sub><br />
 
 * **[Rusino](https://github.com/Rusino)** &mdash; Reuse matching PaintIDs in ParagraphBuilderSkia::CreatePaintID<br />
-  <sub>[#196137](https://github.com/flutter/flutter/pull/196137) opened on on November 6, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/196137) 176 additions and 8 deletions in 5 files</sub><br />
+  <sub>[#196137](https://github.com/flutter/flutter/pull/196137) opened on on November 6, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/196137) 179 additions and 13 deletions in 5 files</sub><br />
 
 * **[kaluli123123](https://github.com/kaluli123123)** &mdash; Continue route transition animation from current value on predictive back commit<br />
   <sub>[#196173](https://github.com/flutter/flutter/pull/196173) opened on on November 7, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/196173) 41 additions and 2 deletions in 2 files</sub><br />
@@ -171,7 +171,7 @@
   <sub>[#196524](https://github.com/flutter/flutter/pull/196524) opened on on November 13, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/196524) 3 additions and 5 deletions in 1 file</sub><br />
 
 * **[chunhtai](https://github.com/chunhtai)** &mdash; Makes a11y evaluation public and refactor a11y guideline around it<br />
-  <sub>[#196544](https://github.com/flutter/flutter/pull/196544) opened on on November 13, 2026 &mdash; **Extra large:** [39 comments](https://github.com/flutter/flutter/pull/196544) 1484 additions and 642 deletions in 14 files</sub><br />
+  <sub>[#196544](https://github.com/flutter/flutter/pull/196544) opened on on November 13, 2026 &mdash; **Extra large:** [40 comments](https://github.com/flutter/flutter/pull/196544) 1484 additions and 642 deletions in 14 files</sub><br />
 
 * **[Daniel Freiling](https://github.com/ddfreiling)** &mdash; [Android] Make hybrid composition platform views important for accessibility<br />
   <sub>[#196567](https://github.com/flutter/flutter/pull/196567) opened on on November 13, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/196567) 57 additions and 4 deletions in 2 files</sub><br />
@@ -309,7 +309,7 @@
   <sub>[#197749](https://github.com/flutter/flutter/pull/197749) opened on on December 2, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197749) 97 additions and 37 deletions in 3 files</sub><br />
 
 * **[Heesu-Lee](https://github.com/Heesu-Lee)** &mdash; [stable] [Impeller][Vulkan] Always reset per-surface host buffers on frame submit (#194827)<br />
-  <sub>[#197767](https://github.com/flutter/flutter/pull/197767) opened on on December 2, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/197767) 102 additions and 6 deletions in 2 files</sub><br />
+  <sub>[#197767](https://github.com/flutter/flutter/pull/197767) opened on on December 2, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197767) 102 additions and 6 deletions in 2 files</sub><br />
 
 * **[seunggi](https://github.com/dfdgsdfg)** &mdash; [Impeller] Avoid temporary AiksContext during image readback when texture already exists<br />
   <sub>[#197768](https://github.com/flutter/flutter/pull/197768) opened on on December 2, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/197768) 137 additions and 21 deletions in 8 files</sub><br />
@@ -339,7 +339,7 @@
   <sub>[#197823](https://github.com/flutter/flutter/pull/197823) opened on on December 3, 2026 &mdash; **Medium:** [2 comments](https://github.com/flutter/flutter/pull/197823) 424 additions and 30 deletions in 6 files</sub><br />
 
 * **[Tom Anderson](https://github.com/andogq)** &mdash; [linux] Update parent surface on top level `map-event`<br />
-  <sub>[#197829](https://github.com/flutter/flutter/pull/197829) opened on on December 3, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197829) 119 additions and 1 deletion in 3 files</sub><br />
+  <sub>[#197829](https://github.com/flutter/flutter/pull/197829) opened on on December 3, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/197829) 216 additions and 1 deletion in 3 files</sub><br />
 
 * **[gaaclarke](https://github.com/gaaclarke)** &mdash; [impeller] impellerc: Add a --d3d11 target that emits HLSL<br />
   <sub>[#197836](https://github.com/flutter/flutter/pull/197836) opened on on December 3, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/197836) 152 additions and 1 deletion in 9 files</sub><br />
@@ -365,8 +365,8 @@
 * **[danielleon-cmd](https://github.com/danielleon-cmd)** &mdash; Fix TreeSliver building every row during toggle animations<br />
   <sub>[#197941](https://github.com/flutter/flutter/pull/197941) opened on on December 4, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/197941) 69 additions and 4 deletions in 2 files</sub><br />
 
-* **[Andy Wolff](https://github.com/andywolff)** &mdash; android_hardware_smoke_test: Pin font and color space<br />
-  <sub>[#197950](https://github.com/flutter/flutter/pull/197950) opened on on December 4, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197950) 32 additions and 1 deletion in 2 files</sub><br />
+* **[Hannah Jin](https://github.com/hannah-hyj)** &mdash; RenderParagraph keeps the selection when its text changes but the plain text does not (Composable Text Plugins, part 6)<br />
+  <sub>[#197963](https://github.com/flutter/flutter/pull/197963) opened on on December 4, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/197963) 61 additions and 3 deletions in 2 files</sub><br />
 
 * **[Matej Knopp](https://github.com/knopp)** &mdash; Add dependency to package_ffi<br />
   <sub>[#197965](https://github.com/flutter/flutter/pull/197965) opened on on December 4, 2026 &mdash; **Medium:** [1 comment](https://github.com/flutter/flutter/pull/197965) 60 additions and 335 deletions in 6 files</sub><br />
@@ -417,8 +417,14 @@
   <sub>[#198061](https://github.com/flutter/flutter/pull/198061) opened on on December 7, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198061) 132 additions and 4 deletions in 2 files</sub><br />
 
 * **[Nell](https://github.com/nero-angela)** &mdash; Feat: select iOS keyboard from text input hint locales.<br />
-  <sub>[#198062](https://github.com/flutter/flutter/pull/198062) opened on on December 7, 2026 &mdash; **Medium:** [3 comments](https://github.com/flutter/flutter/pull/198062) 364 additions and 0 deletions in 2 files</sub><br />
+  <sub>[#198062](https://github.com/flutter/flutter/pull/198062) opened on on December 7, 2026 &mdash; **Medium:** [3 comments](https://github.com/flutter/flutter/pull/198062) 365 additions and 1 deletion in 3 files</sub><br />
 
 * **[gaaclarke](https://github.com/gaaclarke)** &mdash; [impeller] applies "clear context between frames" workaround to all "PowerVR Rogue GE8*" devices using Android 10<br />
   <sub>[#198091](https://github.com/flutter/flutter/pull/198091) opened on on December 7, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198091) 191 additions and 30 deletions in 4 files</sub><br />
+
+* **[Daniel Freiling](https://github.com/ddfreiling)** &mdash; [web] Keep the semantics DOM text node when the label is unchanged<br />
+  <sub>[#198104](https://github.com/flutter/flutter/pull/198104) opened on on December 8, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198104) 45 additions and 0 deletions in 2 files</sub><br />
+
+* **[Chris Bobbe](https://github.com/chrisbobbe)** &mdash; RawAutocomplete: Track ESC-dismissed state with an explicit flag<br />
+  <sub>[#198105](https://github.com/flutter/flutter/pull/198105) opened on on December 8, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198105) 96 additions and 11 deletions in 2 files</sub><br />
 
