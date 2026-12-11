@@ -24,10 +24,13 @@
   <sub>[#190009](https://github.com/flutter/flutter/pull/190009) opened on on July 24, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/190009) 8 additions and 8 deletions in 1 file</sub><br />
 
 * **[Brandon DeRosier](https://github.com/bdero)** &mdash; [Impeller] Compile shader bundles for a subset of backends<br />
-  <sub>[#190641](https://github.com/flutter/flutter/pull/190641) opened on on August 6, 2026 &mdash; **Medium:** [17 comments](https://github.com/flutter/flutter/pull/190641) 288 additions and 85 deletions in 6 files</sub><br />
+  <sub>[#190641](https://github.com/flutter/flutter/pull/190641) opened on on August 6, 2026 &mdash; **Medium:** [18 comments](https://github.com/flutter/flutter/pull/190641) 288 additions and 85 deletions in 6 files</sub><br />
 
 * **[zijiehe@](https://github.com/zijiehe-google-com)** &mdash; [fuchsia] Enable --orchestrate in run_tests.py<br />
-  <sub>[#190880](https://github.com/flutter/flutter/pull/190880) opened on on August 10, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/190880) 117 additions and 15 deletions in 4 files</sub><br />
+  <sub>[#190880](https://github.com/flutter/flutter/pull/190880) opened on on August 10, 2026 &mdash; **Small:** [10 comments](https://github.com/flutter/flutter/pull/190880) 128 additions and 16 deletions in 4 files</sub><br />
+
+* **[Camille Simon](https://github.com/camsim99)** &mdash; [Android] Implement Android 17 text change types to improve CJKV keyboard accessibility<br />
+  <sub>[#191372](https://github.com/flutter/flutter/pull/191372) opened on on August 19, 2026 &mdash; **Extra large:** [51 comments](https://github.com/flutter/flutter/pull/191372) 1520 additions and 24 deletions in 6 files</sub><br />
 
 * **[Abdelrahman Saed](https://github.com/binSaed)** &mdash; Add Abdelrahman Saed to AUTHORS<br />
   <sub>[#191411](https://github.com/flutter/flutter/pull/191411) opened on on August 20, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/191411) 1 addition and 0 deletions in 1 file</sub><br />
@@ -68,9 +71,6 @@
 * **[Philipp Bauer](https://github.com/ciriousjoker)** &mdash; [Android] Exclude allocation padding when drawing image textures<br />
   <sub>[#193446](https://github.com/flutter/flutter/pull/193446) opened on on September 28, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/193446) 271 additions and 8 deletions in 15 files</sub><br />
 
-* **[John "codefu" McDole](https://github.com/jtmcdole)** &mdash; [Linux] Synchronize multi-window renderer lifetime across GTK and raster threads<br />
-  <sub>[#193533](https://github.com/flutter/flutter/pull/193533) opened on on September 29, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/193533) 100 additions and 20 deletions in 4 files</sub><br />
-
 * **[Gray Mackall](https://github.com/gmackall)** &mdash; Add wiki page on capturing Flutter startup traces on Android with Perfetto<br />
   <sub>[#193679](https://github.com/flutter/flutter/pull/193679) opened on on October 1, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/193679) 96 additions and 1 deletion in 3 files</sub><br />
 
@@ -84,7 +84,7 @@
   <sub>[#194173](https://github.com/flutter/flutter/pull/194173) opened on on October 11, 2026 &mdash; **Medium:** [25 comments](https://github.com/flutter/flutter/pull/194173) 467 additions and 15 deletions in 4 files</sub><br />
 
 * **[yexuan-henryye](https://github.com/yexuan910812)** &mdash; [web] Test Skwasm font byte views from Dart and JavaScript<br />
-  <sub>[#194218](https://github.com/flutter/flutter/pull/194218) opened on on October 12, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/194218) 48 additions and 0 deletions in 1 file</sub><br />
+  <sub>[#194218](https://github.com/flutter/flutter/pull/194218) opened on on October 12, 2026 &mdash; **Small:** [10 comments](https://github.com/flutter/flutter/pull/194218) 48 additions and 0 deletions in 1 file</sub><br />
 
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [android_views] Make child window and view touch tests deterministic<br />
   <sub>[#194458](https://github.com/flutter/flutter/pull/194458) opened on on October 15, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/194458) 103 additions and 54 deletions in 5 files</sub><br />
@@ -100,9 +100,6 @@
 
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [flutter_tools] Wire project extension discovery, capability caching, and drop config.yaml<br />
   <sub>[#194774](https://github.com/flutter/flutter/pull/194774) opened on on October 19, 2026 &mdash; **Extra large:** [3 comments](https://github.com/flutter/flutter/pull/194774) 1434 additions and 1056 deletions in 29 files</sub><br />
-
-* **[Hannah Jin](https://github.com/hannah-hyj)** &mdash; Restore nested OverlayPortal semantics subtrees when an ancestor portal anchor is shown again<br />
-  <sub>[#194822](https://github.com/flutter/flutter/pull/194822) opened on on October 19, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/194822) 181 additions and 3 deletions in 2 files</sub><br />
 
 * **[Kyrylo K.](https://github.com/krll-kov)** &mdash; Add --windows-aot-format to optionally build Windows x64 AOT snapshots as ELF again instead of PE/COFF<br />
   <sub>[#194854](https://github.com/flutter/flutter/pull/194854) opened on on October 20, 2026 &mdash; **Medium:** [13 comments](https://github.com/flutter/flutter/pull/194854) 372 additions and 37 deletions in 15 files</sub><br />
@@ -126,7 +123,7 @@
   <sub>[#195331](https://github.com/flutter/flutter/pull/195331) opened on on October 26, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/195331) 99 additions and 7 deletions in 2 files</sub><br />
 
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [tool] Package and embed VMService.xcframework in Darwin Add-to-App<br />
-  <sub>[#195363](https://github.com/flutter/flutter/pull/195363) opened on on October 26, 2026 &mdash; **Extra large:** [28 comments](https://github.com/flutter/flutter/pull/195363) 2164 additions and 75 deletions in 17 files</sub><br />
+  <sub>[#195363](https://github.com/flutter/flutter/pull/195363) opened on on October 26, 2026 &mdash; **Extra large:** [32 comments](https://github.com/flutter/flutter/pull/195363) 2164 additions and 75 deletions in 17 files</sub><br />
 
 * **[Chandra ObulaReddy](https://github.com/ChandraChaan)** &mdash; Update RichText semantics when only TextSpan semantics fields change<br />
   <sub>[#195756](https://github.com/flutter/flutter/pull/195756) opened on on November 1, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/195756) 78 additions and 1 deletion in 4 files</sub><br />
@@ -164,14 +161,8 @@
 * **[Kishan Rathore](https://github.com/rkishan516)** &mdash; docs: use plugin-namespaced ignore comments in flutter_analyzer_plugin README<br />
   <sub>[#196499](https://github.com/flutter/flutter/pull/196499) opened on on November 13, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/196499) 3 additions and 3 deletions in 1 file</sub><br />
 
-* **[Irshad](https://github.com/irshadio)** &mdash; [iOS a11y] Don't crash when a scrollable reports an infinite scroll position<br />
-  <sub>[#196516](https://github.com/flutter/flutter/pull/196516) opened on on November 13, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/196516) 92 additions and 2 deletions in 2 files</sub><br />
-
 * **[Mohellebi Abdessalem](https://github.com/AbdeMohlbi)** &mdash; Convert `size() > 0` to `!isEmpty()` in `FlutterRenderer.java`<br />
   <sub>[#196524](https://github.com/flutter/flutter/pull/196524) opened on on November 13, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/196524) 3 additions and 5 deletions in 1 file</sub><br />
-
-* **[chunhtai](https://github.com/chunhtai)** &mdash; Makes a11y evaluation public and refactor a11y guideline around it<br />
-  <sub>[#196544](https://github.com/flutter/flutter/pull/196544) opened on on November 13, 2026 &mdash; **Extra large:** [43 comments](https://github.com/flutter/flutter/pull/196544) 1496 additions and 642 deletions in 14 files</sub><br />
 
 * **[Daniel Freiling](https://github.com/ddfreiling)** &mdash; [Android] Make hybrid composition platform views important for accessibility<br />
   <sub>[#196567](https://github.com/flutter/flutter/pull/196567) opened on on November 13, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/196567) 57 additions and 4 deletions in 2 files</sub><br />
@@ -180,13 +171,13 @@
   <sub>[#196656](https://github.com/flutter/flutter/pull/196656) opened on on November 16, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/196656) 194 additions and 44 deletions in 5 files</sub><br />
 
 * **[Jhin Lee](https://github.com/leehack)** &mdash; Keep Linux renderer state alive while compositing<br />
-  <sub>[#196680](https://github.com/flutter/flutter/pull/196680) opened on on November 16, 2026 &mdash; **Extra large:** [2 comments](https://github.com/flutter/flutter/pull/196680) 1841 additions and 26 deletions in 14 files</sub><br />
+  <sub>[#196680](https://github.com/flutter/flutter/pull/196680) opened on on November 16, 2026 &mdash; **Extra large:** [3 comments](https://github.com/flutter/flutter/pull/196680) 1841 additions and 26 deletions in 14 files</sub><br />
 
 * **[Jesse Lucas](https://github.com/jesselucas)** &mdash; [iOS] Skip focus blocked nodes when using VoiceOver<br />
   <sub>[#196720](https://github.com/flutter/flutter/pull/196720) opened on on November 16, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/196720) 79 additions and 0 deletions in 2 files</sub><br />
 
 * **[Kevin Moore](https://github.com/kevmoo)** &mdash; [flutter_tools] Support flutter test --platform=firefox<br />
-  <sub>[#196730](https://github.com/flutter/flutter/pull/196730) opened on on November 16, 2026 &mdash; **Extra large:** [82 comments](https://github.com/flutter/flutter/pull/196730) 2998 additions and 223 deletions in 33 files</sub><br />
+  <sub>[#196730](https://github.com/flutter/flutter/pull/196730) opened on on November 16, 2026 &mdash; **Extra large:** [103 comments](https://github.com/flutter/flutter/pull/196730) 3612 additions and 242 deletions in 37 files</sub><br />
 
 * **[hellohuanlin](https://github.com/hellohuanlin)** &mdash; [ios][spm] Error handling for invalid package where target's path is outside of the package's root<br />
   <sub>[#196751](https://github.com/flutter/flutter/pull/196751) opened on on November 17, 2026 &mdash; **Medium:** [7 comments](https://github.com/flutter/flutter/pull/196751) 305 additions and 4 deletions in 6 files</sub><br />
@@ -222,13 +213,10 @@
   <sub>[#197113](https://github.com/flutter/flutter/pull/197113) opened on on November 21, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197113) 36 additions and 0 deletions in 2 files</sub><br />
 
 * **[Matej Knopp](https://github.com/knopp)** &mdash; Allow plugins to retrieve View from identifier.<br />
-  <sub>[#197214](https://github.com/flutter/flutter/pull/197214) opened on on November 23, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/197214) 243 additions and 21 deletions in 12 files</sub><br />
+  <sub>[#197214](https://github.com/flutter/flutter/pull/197214) opened on on November 23, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/197214) 243 additions and 21 deletions in 12 files</sub><br />
 
 * **[Chebel Seif ](https://github.com/phantome001)** &mdash; Add default duration and curve to PageController animations<br />
   <sub>[#197215](https://github.com/flutter/flutter/pull/197215) opened on on November 23, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197215) 94 additions and 36 deletions in 2 files</sub><br />
-
-* **[Emir Gunumdogdu](https://github.com/gunumdogdu)** &mdash; Draw content inside an earlier platform view overlay instead of dropping it<br />
-  <sub>[#197308](https://github.com/flutter/flutter/pull/197308) opened on on November 24, 2026 &mdash; **Small:** [13 comments](https://github.com/flutter/flutter/pull/197308) 129 additions and 0 deletions in 2 files</sub><br />
 
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [ci] Hash HEAD on merge_group in CAH and speed up merge_group Tree_analyze<br />
   <sub>[#197322](https://github.com/flutter/flutter/pull/197322) opened on on November 24, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/197322) 34 additions and 0 deletions in 3 files</sub><br />
@@ -272,14 +260,11 @@
 * **[Mufasil Iqbal](https://github.com/mufasil)** &mdash; Use the fallback for a missing weight and optical size in IconThemeData.lerp<br />
   <sub>[#197587](https://github.com/flutter/flutter/pull/197587) opened on on November 30, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/197587) 45 additions and 6 deletions in 2 files</sub><br />
 
-* **[minwoo](https://github.com/Doreminwoo)** &mdash; Fix Canvas.restoreToCount in Widget Inspector screenshots<br />
-  <sub>[#197649](https://github.com/flutter/flutter/pull/197649) opened on on November 30, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/197649) 202 additions and 15 deletions in 2 files</sub><br />
-
-* **[Chris Williams](https://github.com/ultramiraculous)** &mdash; Stop accessibility scroll views from taking status bar taps on iOS<br />
-  <sub>[#197678](https://github.com/flutter/flutter/pull/197678) opened on on December 1, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/197678) 32 additions and 0 deletions in 3 files</sub><br />
+* **[minwoo](https://github.com/Doreminwoo)** &mdash; Complete Canvas forwarding in Widget Inspector screenshots and remove noSuchMethod<br />
+  <sub>[#197649](https://github.com/flutter/flutter/pull/197649) opened on on November 30, 2026 &mdash; **Small:** [14 comments](https://github.com/flutter/flutter/pull/197649) 205 additions and 15 deletions in 2 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix live test binding dropping pointer cancel on route push<br />
-  <sub>[#197689](https://github.com/flutter/flutter/pull/197689) opened on on December 1, 2026 &mdash; **Medium:** [11 comments](https://github.com/flutter/flutter/pull/197689) 302 additions and 2 deletions in 2 files</sub><br />
+  <sub>[#197689](https://github.com/flutter/flutter/pull/197689) opened on on December 1, 2026 &mdash; **Medium:** [12 comments](https://github.com/flutter/flutter/pull/197689) 302 additions and 2 deletions in 2 files</sub><br />
 
 * **[Diego Vargas](https://github.com/DiegoYeyoDev)** &mdash; Fix-115361: Appbar pinned and floating behavior when scrolling with scrollbar<br />
   <sub>[#197727](https://github.com/flutter/flutter/pull/197727) opened on on December 1, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/197727) 250 additions and 6 deletions in 2 files</sub><br />
@@ -290,11 +275,8 @@
 * **[Pavel Akhrameev](https://github.com/Akhrameev)** &mdash; [iOS] Don't apply Skia's A8 mask gamma on iOS so text weight matches UIKit<br />
   <sub>[#197778](https://github.com/flutter/flutter/pull/197778) opened on on December 2, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/197778) 7 additions and 1 deletion in 4 files</sub><br />
 
-* **[Ben Konyi](https://github.com/bkonyi)** &mdash; [flutter_tools] Use VM service HTTP DevFS writer on macOS<br />
-  <sub>[#197787](https://github.com/flutter/flutter/pull/197787) opened on on December 2, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/197787) 24 additions and 1 deletion in 3 files</sub><br />
-
 * **[Camille Simon](https://github.com/camsim99)** &mdash; [Android] Migrate deferred components to Play Feature Delivery<br />
-  <sub>[#197794](https://github.com/flutter/flutter/pull/197794) opened on on December 2, 2026 &mdash; **Large:** [6 comments](https://github.com/flutter/flutter/pull/197794) 750 additions and 285 deletions in 14 files</sub><br />
+  <sub>[#197794](https://github.com/flutter/flutter/pull/197794) opened on on December 2, 2026 &mdash; **Large:** [7 comments](https://github.com/flutter/flutter/pull/197794) 739 additions and 285 deletions in 13 files</sub><br />
 
 * **[gaaclarke](https://github.com/gaaclarke)** &mdash; [impeller] impellerc: Add a --d3d11 target that emits HLSL<br />
   <sub>[#197836](https://github.com/flutter/flutter/pull/197836) opened on on December 3, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/197836) 152 additions and 1 deletion in 9 files</sub><br />
@@ -303,16 +285,10 @@
   <sub>[#197913](https://github.com/flutter/flutter/pull/197913) opened on on December 4, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/197913) 114 additions and 4 deletions in 14 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix PageView jumping when viewportFraction changes during a fling<br />
-  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Medium:** [8 comments](https://github.com/flutter/flutter/pull/197920) 375 additions and 0 deletions in 2 files</sub><br />
-
-* **[Nathan](https://github.com/nathantaal)** &mdash; [Linux] Don't mix GDK and engine OpenGL contexts on the platform thread<br />
-  <sub>[#197929](https://github.com/flutter/flutter/pull/197929) opened on on December 4, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/197929) 109 additions and 5 deletions in 9 files</sub><br />
+  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Medium:** [11 comments](https://github.com/flutter/flutter/pull/197920) 375 additions and 0 deletions in 2 files</sub><br />
 
 * **[Luis Cardoza Bird](https://github.com/Crdzbird)** &mdash; Fix the SelectionListener range when the text starts with a WidgetSpan<br />
   <sub>[#197932](https://github.com/flutter/flutter/pull/197932) opened on on December 4, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197932) 169 additions and 15 deletions in 2 files</sub><br />
-
-* **[derinwalters](https://github.com/derinwalters)** &mdash; [ios] Flush the texture cache again once a destroyed external texture's frames have aged out<br />
-  <sub>[#197982](https://github.com/flutter/flutter/pull/197982) opened on on December 5, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197982) 132 additions and 0 deletions in 3 files</sub><br />
 
 * **[wperchinumio](https://github.com/wperchinumio)** &mdash; [macOS] Keep the role and label of disabled accessibility nodes<br />
   <sub>[#197985](https://github.com/flutter/flutter/pull/197985) opened on on December 5, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197985) 110 additions and 1 deletion in 2 files</sub><br />
@@ -335,12 +311,6 @@
 * **[danielleon-cmd](https://github.com/danielleon-cmd)** &mdash; [integration_test] Keep failure details in profile and release builds<br />
   <sub>[#198056](https://github.com/flutter/flutter/pull/198056) opened on on December 7, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/198056) 119 additions and 1 deletion in 2 files</sub><br />
 
-* **[Nell](https://github.com/nero-angela)** &mdash; Feat: select iOS keyboard from text input hint locales.<br />
-  <sub>[#198062](https://github.com/flutter/flutter/pull/198062) opened on on December 7, 2026 &mdash; **Medium:** [3 comments](https://github.com/flutter/flutter/pull/198062) 365 additions and 1 deletion in 3 files</sub><br />
-
-* **[Ben Konyi](https://github.com/bkonyi)** &mdash; [flutter_tools] Avoid blocking daemon on synchronous `simctl` check<br />
-  <sub>[#198082](https://github.com/flutter/flutter/pull/198082) opened on on December 7, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198082) 204 additions and 11 deletions in 6 files</sub><br />
-
 * **[Matt Boetger](https://github.com/mboetger)** &mdash; [Android] Extract AndroidMutatorsMapper and share MutatorsStack JNI dispatch across HC and HCPP<br />
   <sub>[#198095](https://github.com/flutter/flutter/pull/198095) opened on on December 7, 2026 &mdash; **Extra large:** [1 comment](https://github.com/flutter/flutter/pull/198095) 2347 additions and 747 deletions in 17 files</sub><br />
 
@@ -360,13 +330,7 @@
   <sub>[#198189](https://github.com/flutter/flutter/pull/198189) opened on on December 9, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198189) 37 additions and 0 deletions in 2 files</sub><br />
 
 * **[randomizedcoder](https://github.com/randomizedcoder)** &mdash; [Linux] keyboard layout 64bit<br />
-  <sub>[#198199](https://github.com/flutter/flutter/pull/198199) opened on on December 9, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198199) 56 additions and 2 deletions in 2 files</sub><br />
-
-* **[Alvin Ahmad](https://github.com/qalvinahmad)** &mdash; [A11y] Validate semantics updates in debug mode<br />
-  <sub>[#198215](https://github.com/flutter/flutter/pull/198215) opened on on December 9, 2026 &mdash; **Medium:** [13 comments](https://github.com/flutter/flutter/pull/198215) 417 additions and 2 deletions in 2 files</sub><br />
-
-* **[danielleon-cmd](https://github.com/danielleon-cmd)** &mdash; [tool] Dispose the device log reader when flutter drive keeps the app running<br />
-  <sub>[#198226](https://github.com/flutter/flutter/pull/198226) opened on on December 9, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198226) 113 additions and 3 deletions in 5 files</sub><br />
+  <sub>[#198199](https://github.com/flutter/flutter/pull/198199) opened on on December 9, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/198199) 56 additions and 2 deletions in 2 files</sub><br />
 
 * **[Mayur Jain](https://github.com/mjdeveloper1995)** &mdash; Clarify that AppBarTheme.iconTheme is null unless set<br />
   <sub>[#198231](https://github.com/flutter/flutter/pull/198231) opened on on December 9, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198231) 13 additions and 1 deletion in 1 file</sub><br />
@@ -389,24 +353,27 @@
 * **[Sam Rawlins](https://github.com/srawlins)** &mdash; Convert Map.fromIterable calls to collection for-elements<br />
   <sub>[#198247](https://github.com/flutter/flutter/pull/198247) opened on on December 9, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198247) 1 addition and 1 deletion in 1 file</sub><br />
 
-* **[Naman Goyal](https://github.com/NamanGoyalK)** &mdash; [flutter_tools] Refresh asset bundle on hot restart after asset deletion or rename<br />
-  <sub>[#198248](https://github.com/flutter/flutter/pull/198248) opened on on December 9, 2026 &mdash; **Medium:** [3 comments](https://github.com/flutter/flutter/pull/198248) 372 additions and 48 deletions in 4 files</sub><br />
-
 * **[Eduardo de Souza Alves](https://github.com/EduardoSA8006)** &mdash; Wait for the next frame instead of spinning when the scheduling strategy declines a task<br />
   <sub>[#198291](https://github.com/flutter/flutter/pull/198291) opened on on December 10, 2026 &mdash; **Medium:** [4 comments](https://github.com/flutter/flutter/pull/198291) 411 additions and 8 deletions in 2 files</sub><br />
 
 * **[Robert Ancell](https://github.com/robert-ancell)** &mdash; Move P0 as the first link in the Linux/Windows triage process<br />
   <sub>[#198292](https://github.com/flutter/flutter/pull/198292) opened on on December 10, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198292) 2 additions and 2 deletions in 1 file</sub><br />
 
-* **[Robert Ancell](https://github.com/robert-ancell)** &mdash; [Linux] Remove the platform OpenGL context<br />
-  <sub>[#198295](https://github.com/flutter/flutter/pull/198295) opened on on December 10, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198295) 73 additions and 128 deletions in 10 files</sub><br />
+* **[Brandon DeRosier](https://github.com/bdero)** &mdash; [Flutter GPU] Complete OpenGL ES submissions once the GPU is done<br />
+  <sub>[#198322](https://github.com/flutter/flutter/pull/198322) opened on on December 10, 2026 &mdash; **Medium:** [3 comments](https://github.com/flutter/flutter/pull/198322) 450 additions and 4 deletions in 12 files</sub><br />
 
-* **[Robert Ancell](https://github.com/robert-ancell)** &mdash; [Linux] Keep the view renderer until the view is finalized<br />
-  <sub>[#198302](https://github.com/flutter/flutter/pull/198302) opened on on December 10, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198302) 40 additions and 3 deletions in 2 files</sub><br />
+* **[Joelle Mahfoud](https://github.com/joellemd)** &mdash; [Impeller] Compute SurfaceTexture trampoline UVs in highp<br />
+  <sub>[#198324](https://github.com/flutter/flutter/pull/198324) opened on on December 10, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198324) 8 additions and 8 deletions in 1 file</sub><br />
 
-* **[Robert Ancell](https://github.com/robert-ancell)** &mdash; [Linux] Handle the view being destroyed while waiting to draw<br />
-  <sub>[#198304](https://github.com/flutter/flutter/pull/198304) opened on on December 10, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/198304) 91 additions and 3 deletions in 4 files</sub><br />
+* **[Nathan](https://github.com/nathantaal)** &mdash; [Windows] Retarget a pending view resize when the window returns to the surface size<br />
+  <sub>[#198348](https://github.com/flutter/flutter/pull/198348) opened on on December 10, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198348) 66 additions and 0 deletions in 3 files</sub><br />
 
-* **[Robert Ancell](https://github.com/robert-ancell)** &mdash; [Linux] Keep the renderers' task runner until finalized<br />
-  <sub>[#198307](https://github.com/flutter/flutter/pull/198307) opened on on December 10, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198307) 64 additions and 15 deletions in 6 files</sub><br />
+* **[danielleon-cmd](https://github.com/danielleon-cmd)** &mdash; Update nested semantics boundaries when only their position or clip changes<br />
+  <sub>[#198351](https://github.com/flutter/flutter/pull/198351) opened on on December 10, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198351) 82 additions and 2 deletions in 2 files</sub><br />
+
+* **[Abhishek Anand](https://github.com/raenAnand)** &mdash; [flutter_tools] Resume the web app after a hot reload when started with --start-paused<br />
+  <sub>[#198353](https://github.com/flutter/flutter/pull/198353) opened on on December 10, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198353) 154 additions and 1 deletion in 2 files</sub><br />
+
+* **[Qun Cheng](https://github.com/QuncCccccc)** &mdash; Update Widgets localizations and add Central Kurdish (ckb) and Tajik (tg)<br />
+  <sub>[#198394](https://github.com/flutter/flutter/pull/198394) opened on on December 11, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198394) 194 additions and 85 deletions in 27 files</sub><br />
 
