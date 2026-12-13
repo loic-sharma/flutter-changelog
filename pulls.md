@@ -267,7 +267,7 @@
   <sub>[#197778](https://github.com/flutter/flutter/pull/197778) opened on on December 2, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/197778) 7 additions and 1 deletion in 4 files</sub><br />
 
 * **[Mustafa Akcanca](https://github.com/MAkcanca)** &mdash; [Impeller] Draw gradients from textures on SwiftShader's OpenGL ES<br />
-  <sub>[#197913](https://github.com/flutter/flutter/pull/197913) opened on on December 4, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197913) 114 additions and 4 deletions in 14 files</sub><br />
+  <sub>[#197913](https://github.com/flutter/flutter/pull/197913) opened on on December 4, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197913) 127 additions and 4 deletions in 14 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix PageView jumping when viewportFraction changes during a fling<br />
   <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Medium:** [13 comments](https://github.com/flutter/flutter/pull/197920) 470 additions and 4 deletions in 2 files</sub><br />
@@ -328,9 +328,6 @@
 
 * **[Sam Rawlins](https://github.com/srawlins)** &mdash; Convert Map.fromIterable calls to collection for-elements<br />
   <sub>[#198247](https://github.com/flutter/flutter/pull/198247) opened on on December 9, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198247) 1 addition and 1 deletion in 1 file</sub><br />
-
-* **[Mouad Debbar](https://github.com/mdebbar)** &mdash; [web] Apply 16px iOS minimum font size to default text editing inputs<br />
-  <sub>[#198272](https://github.com/flutter/flutter/pull/198272) opened on on December 9, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/198272) 212 additions and 37 deletions in 3 files</sub><br />
 
 * **[Eduardo de Souza Alves](https://github.com/EduardoSA8006)** &mdash; Wait for the next frame instead of spinning when the scheduling strategy declines a task<br />
   <sub>[#198291](https://github.com/flutter/flutter/pull/198291) opened on on December 10, 2026 &mdash; **Medium:** [4 comments](https://github.com/flutter/flutter/pull/198291) 411 additions and 8 deletions in 2 files</sub><br />
@@ -421,4 +418,13 @@
 
 * **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Migrate PlatformViewsController to Swift<br />
   <sub>[#198510](https://github.com/flutter/flutter/pull/198510) opened on on December 12, 2026 &mdash; **Large:** [11 comments](https://github.com/flutter/flutter/pull/198510) 669 additions and 827 deletions in 25 files</sub><br />
+
+* **[Vinit Tailor](https://github.com/vinittailor)** &mdash; Keep SelectableRegion selection when context menu toolbar gains focus<br />
+  <sub>[#198516](https://github.com/flutter/flutter/pull/198516) opened on on December 12, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198516) 137 additions and 3 deletions in 2 files</sub><br />
+
+* **[syed muhammad muhid](https://github.com/thenorthsolo)** &mdash; Fix null check when moving a lazy list out of a SelectionArea<br />
+  <sub>[#198523](https://github.com/flutter/flutter/pull/198523) opened on on December 12, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198523) 105 additions and 3 deletions in 2 files</sub><br />
+
+* **[syed muhammad muhid](https://github.com/thenorthsolo)** &mdash; [flutter_tools] Regenerate Generated.xcconfig in build ios-framework<br />
+  <sub>[#198524](https://github.com/flutter/flutter/pull/198524) opened on on December 12, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198524) 112 additions and 0 deletions in 2 files</sub><br />
 
