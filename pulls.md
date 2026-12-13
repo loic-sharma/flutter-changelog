@@ -252,7 +252,7 @@
   <sub>[#197587](https://github.com/flutter/flutter/pull/197587) opened on on November 30, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/197587) 45 additions and 6 deletions in 2 files</sub><br />
 
 * **[minwoo](https://github.com/Doreminwoo)** &mdash; Complete Canvas forwarding in Widget Inspector screenshots and remove noSuchMethod<br />
-  <sub>[#197649](https://github.com/flutter/flutter/pull/197649) opened on on November 30, 2026 &mdash; **Small:** [17 comments](https://github.com/flutter/flutter/pull/197649) 205 additions and 15 deletions in 2 files</sub><br />
+  <sub>[#197649](https://github.com/flutter/flutter/pull/197649) opened on on November 30, 2026 &mdash; **Small:** [18 comments](https://github.com/flutter/flutter/pull/197649) 207 additions and 15 deletions in 2 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix live test binding dropping pointer cancel on route push<br />
   <sub>[#197689](https://github.com/flutter/flutter/pull/197689) opened on on December 1, 2026 &mdash; **Medium:** [16 comments](https://github.com/flutter/flutter/pull/197689) 384 additions and 37 deletions in 2 files</sub><br />
@@ -427,4 +427,7 @@
 
 * **[syed muhammad muhid](https://github.com/thenorthsolo)** &mdash; [flutter_tools] Regenerate Generated.xcconfig in build ios-framework<br />
   <sub>[#198524](https://github.com/flutter/flutter/pull/198524) opened on on December 12, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198524) 112 additions and 0 deletions in 2 files</sub><br />
+
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Compile engine bindings test helpers with ARC<br />
+  <sub>[#198544](https://github.com/flutter/flutter/pull/198544) opened on on December 13, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198544) 34 additions and 2 deletions in 5 files</sub><br />
 
