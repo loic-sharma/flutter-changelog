@@ -4,12 +4,16 @@
 
 ### December 12, 2026 to December 18, 2026
 
-87 commits.
+104 commits.
 
 * **[David Bebawy](https://github.com/dbebawy)** &mdash; [web_paragraph] Render soft hyphens<br />
   <sub>[#195366](https://github.com/flutter/flutter/pull/195366) merged on December 14, 2026 &mdash; **Large:** [28 comments](https://github.com/flutter/flutter/pull/195366) over 1 month, 812 additions and 24 deletions in 4 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Mouad Debbar](https://github.com/mdebbar)</sub><br />
   <sub><details><summary>1 image...</summary><img width="300" height="120" alt="&quot;inter-national&quot; with Hyphens.manual, and &quot;inter national&quot; with Hyphens.hidden, both underlined" src="https://github.com/user-attachments/assets/79ca8e75-3320-4ff5-8a96-4027373d2e11" /></details></sub>
+
+* **[Ikki Nishihara](https://github.com/haranishi)** &mdash; Fix system back dispatch with RouterConfig<br />
+  <sub>[#194173](https://github.com/flutter/flutter/pull/194173) merged on December 16, 2026 &mdash; **Medium:** [28 comments](https://github.com/flutter/flutter/pull/194173) over 2 months, 467 additions and 15 deletions in 4 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Victor Sanni](https://github.com/victorsanni), [Hannah Jin](https://github.com/hannah-hyj)</sub><br />
 
 * **[Andy Wolff](https://github.com/andywolff)** &mdash; [Impeller] Guard null render targets and backing textures in Canvas<br />
   <sub>[#198010](https://github.com/flutter/flutter/pull/198010) merged on December 15, 2026 &mdash; **Large:** [24 comments](https://github.com/flutter/flutter/pull/198010) over 1 week, 589 additions and 157 deletions in 12 files</sub><br />
@@ -19,17 +23,25 @@
   <sub>[#198256](https://github.com/flutter/flutter/pull/198256) merged on December 15, 2026 &mdash; **Large:** [36 comments](https://github.com/flutter/flutter/pull/198256) over 5 days, 1212 additions and 255 deletions in 26 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
 
+* **[Gray Mackall](https://github.com/gmackall)** &mdash; [Android] Append fresh nativeLibraryDir and APK fallbacks for AOT library<br />
+  <sub>[#198764](https://github.com/flutter/flutter/pull/198764) merged on December 16, 2026 &mdash; **Large:** [47 comments](https://github.com/flutter/flutter/pull/198764) over 1 day, 702 additions and 16 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Reid-Agent](https://github.com/reidbaker-agent), [Reid Baker](https://github.com/reidbaker)</sub><br />
+
 * **[chunhtai](https://github.com/chunhtai)** &mdash; Fixes desktop semantics geometry calculation to handle parent offset correctly<br />
   <sub>[#196801](https://github.com/flutter/flutter/pull/196801) merged on December 14, 2026 &mdash; **Extra large:** [15 comments](https://github.com/flutter/flutter/pull/196801) over 3 weeks, 1531 additions and 94 deletions in 12 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Robert Ancell](https://github.com/robert-ancell), [Loïc Sharma](https://github.com/loic-sharma)</sub><br />
 
-* **[Mouad Debbar](https://github.com/mdebbar)** &mdash; [web] Set `pointer-events: none` on empty semantics leaves under `defer`<br />
-  <sub>[#198271](https://github.com/flutter/flutter/pull/198271) merged on December 16, 2026 &mdash; **Large:** [15 comments](https://github.com/flutter/flutter/pull/198271) over 6 days, 857 additions and 104 deletions in 6 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [chunhtai](https://github.com/chunhtai)</sub><br />
-
 * **[Brandon DeRosier](https://github.com/bdero)** &mdash; [Impeller] Make Vulkan render pass cache hits cheap again<br />
   <sub>[#198637](https://github.com/flutter/flutter/pull/198637) merged on December 15, 2026 &mdash; **Large:** [13 comments](https://github.com/flutter/flutter/pull/198637) over 22 hours, 302 additions and 234 deletions in 11 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Andy Wolff](https://github.com/andywolff)</sub><br />
+
+* **[Ram-Dawson](https://github.com/Ram-Dawson)** &mdash; fix(android): canonicalize Flutter SDK path for Gradle included builds<br />
+  <sub>[#189978](https://github.com/flutter/flutter/pull/189978) merged on December 16, 2026 &mdash; **Small:** [30 comments](https://github.com/flutter/flutter/pull/189978) over 4 months, 65 additions and 3 deletions in 5 files</sub><br />
+  <sub>Reviewed by: [Chris Bracken](https://github.com/cbracken), [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Gray Mackall](https://github.com/gmackall), [Camille Simon](https://github.com/camsim99)</sub><br />
+
+* **[Mouad Debbar](https://github.com/mdebbar)** &mdash; [web] Set `pointer-events: none` on empty semantics leaves under `defer`<br />
+  <sub>[#198271](https://github.com/flutter/flutter/pull/198271) merged on December 16, 2026 &mdash; **Large:** [15 comments](https://github.com/flutter/flutter/pull/198271) over 6 days, 857 additions and 104 deletions in 6 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [chunhtai](https://github.com/chunhtai)</sub><br />
 
 * **[John "codefu" McDole](https://github.com/jtmcdole)** &mdash; ci(engine): prefer M4 Pro drones in postsubmit Mac engine builds<br />
   <sub>[#198492](https://github.com/flutter/flutter/pull/198492) merged on December 15, 2026 &mdash; **Large:** [29 comments](https://github.com/flutter/flutter/pull/198492) over 3 days, 781 additions and 41 deletions in 8 files</sub><br />
@@ -52,6 +64,22 @@
   <sub>[#194588](https://github.com/flutter/flutter/pull/194588) merged on December 15, 2026 &mdash; **Extra large:** [17 comments](https://github.com/flutter/flutter/pull/194588) over 1 month, 4236 additions and 424 deletions in 23 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Lau Ching Jun](https://github.com/chingjun)</sub><br />
 
+* **[Andy Wolff](https://github.com/andywolff)** &mdash; [Impeller] Decouple AHB backing store from AHBTextureSourceVK in SurfaceControl callback<br />
+  <sub>[#197325](https://github.com/flutter/flutter/pull/197325) merged on December 15, 2026 &mdash; **Small:** [13 comments](https://github.com/flutter/flutter/pull/197325) over 3 weeks, 235 additions and 27 deletions in 5 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke)</sub><br />
+
+* **[Lau Ching Jun](https://github.com/chingjun)** &mdash; [flutter_tools] Migrate interactive commands to composable contexts and finish executable.dart<br />
+  <sub>[#198509](https://github.com/flutter/flutter/pull/198509) merged on December 15, 2026 &mdash; **Extra large:** [26 comments](https://github.com/flutter/flutter/pull/198509) over 3 days, 1775 additions and 2977 deletions in 17 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Ben Konyi](https://github.com/bkonyi)</sub><br />
+
+* **[Ben Konyi](https://github.com/bkonyi)** &mdash; [flutter_tools] Expand extension build contexts and use ToolExtensionException<br />
+  <sub>[#197392](https://github.com/flutter/flutter/pull/197392) merged on December 15, 2026 &mdash; **Extra large:** [16 comments](https://github.com/flutter/flutter/pull/197392) over 2 weeks, 2730 additions and 1123 deletions in 21 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Lau Ching Jun](https://github.com/chingjun)</sub><br />
+
+* **[Ben Konyi](https://github.com/bkonyi)** &mdash; [flutter_tools] Move compiled test dill instead of copying<br />
+  <sub>[#196247](https://github.com/flutter/flutter/pull/196247) merged on December 16, 2026 &mdash; **Medium:** [1 comment](https://github.com/flutter/flutter/pull/196247) over 1 month, 301 additions and 4 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Lau Ching Jun](https://github.com/chingjun)</sub><br />
+
 * **[Lau Ching Jun](https://github.com/chingjun)** &mdash; [flutter_tools] Drop runner! lookups, delete FlutterCommand.applicationPackages, and retire Device._toolContext<br />
   <sub>[#198779](https://github.com/flutter/flutter/pull/198779) merged on December 16, 2026 &mdash; **Medium:** [25 comments](https://github.com/flutter/flutter/pull/198779) over 7 hours, 78 additions and 332 deletions in 23 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Ben Konyi](https://github.com/bkonyi)</sub><br />
@@ -59,18 +87,6 @@
 * **[Ahmed Mohamed Sameh](https://github.com/ahmedsameha1)** &mdash; Add more 0x0 size tests part 8<br />
   <sub>[#185282](https://github.com/flutter/flutter/pull/185282) merged on December 16, 2026 &mdash; **Small:** [41 comments](https://github.com/flutter/flutter/pull/185282) over 7 months, 221 additions and 42 deletions in 6 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tong Mu](https://github.com/dkwingsmt), [Victor Sanni](https://github.com/victorsanni)</sub><br />
-
-* **[Ben Konyi](https://github.com/bkonyi)** &mdash; [flutter_tools] Expand extension build contexts and use ToolExtensionException<br />
-  <sub>[#197392](https://github.com/flutter/flutter/pull/197392) merged on December 15, 2026 &mdash; **Extra large:** [16 comments](https://github.com/flutter/flutter/pull/197392) over 2 weeks, 2730 additions and 1123 deletions in 21 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Lau Ching Jun](https://github.com/chingjun)</sub><br />
-
-* **[Lau Ching Jun](https://github.com/chingjun)** &mdash; [flutter_tools] Migrate interactive commands to composable contexts and finish executable.dart<br />
-  <sub>[#198509](https://github.com/flutter/flutter/pull/198509) merged on December 15, 2026 &mdash; **Extra large:** [26 comments](https://github.com/flutter/flutter/pull/198509) over 3 days, 1775 additions and 2977 deletions in 17 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Ben Konyi](https://github.com/bkonyi)</sub><br />
-
-* **[Andy Wolff](https://github.com/andywolff)** &mdash; [Impeller] Decouple AHB backing store from AHBTextureSourceVK in SurfaceControl callback<br />
-  <sub>[#197325](https://github.com/flutter/flutter/pull/197325) merged on December 15, 2026 &mdash; **Small:** [13 comments](https://github.com/flutter/flutter/pull/197325) over 3 weeks, 235 additions and 27 deletions in 5 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke)</sub><br />
 
 * **[Gray Mackall](https://github.com/gmackall)** &mdash; [Android] Create HCPP overlay surface on raster thread and defer reparenting to UI thread<br />
   <sub>[#196488](https://github.com/flutter/flutter/pull/196488) merged on December 15, 2026 &mdash; **Extra large:** [3 comments](https://github.com/flutter/flutter/pull/196488) over 1 month, 1978 additions and 157 deletions in 16 files</sub><br />
@@ -88,6 +104,18 @@
   <sub>[#197788](https://github.com/flutter/flutter/pull/197788) merged on December 15, 2026 &mdash; **Medium:** [13 comments](https://github.com/flutter/flutter/pull/197788) over 1 week, 367 additions and 41 deletions in 5 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Mouad Debbar](https://github.com/mdebbar), [Lau Ching Jun](https://github.com/chingjun)</sub><br />
 
+* **[Leo Farias](https://github.com/leoafarias)** &mdash; Reuse and release the OpacityLayer in RenderListWheelViewport<br />
+  <sub>[#197538](https://github.com/flutter/flutter/pull/197538) merged on December 16, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/197538) over 2 weeks, 72 additions and 0 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Justin McCandless](https://github.com/justinmc), [Mairramer](https://github.com/Mairramer)</sub><br />
+
+* **[Nikolai](https://github.com/npankov)** &mdash; Document Listenable builders and leaf-level state in State.setState<br />
+  <sub>[#195146](https://github.com/flutter/flutter/pull/195146) merged on December 16, 2026 &mdash; **Small:** [15 comments](https://github.com/flutter/flutter/pull/195146) over 1 month, 12 additions and 0 deletions in 1 file</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Justin McCandless](https://github.com/justinmc), [Victor Sanni](https://github.com/victorsanni), [Mohellebi Abdessalem](https://github.com/AbdeMohlbi)</sub><br />
+
+* **[Gray Mackall](https://github.com/gmackall)** &mdash; [Android] Honor target-platform when setting defaultConfig.ndk.abiFilters<br />
+  <sub>[#198761](https://github.com/flutter/flutter/pull/198761) merged on December 16, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/198761) over 22 hours, 144 additions and 11 deletions in 3 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Reid-Agent](https://github.com/reidbaker-agent), [Reid Baker](https://github.com/reidbaker)</sub><br />
+
 * **[gaaclarke](https://github.com/gaaclarke)** &mdash; [impeller] Keeps capabilities valid across the lifetime of the context to avoid threading issues.<br />
   <sub>[#198657](https://github.com/flutter/flutter/pull/198657) merged on December 15, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198657) over 12 hours, 89 additions and 8 deletions in 4 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Andy Wolff](https://github.com/andywolff)</sub><br />
@@ -96,69 +124,85 @@
   <sub>[#198570](https://github.com/flutter/flutter/pull/198570) merged on December 14, 2026 &mdash; **Large:** [7 comments](https://github.com/flutter/flutter/pull/198570) over 2 hours, 300 additions and 350 deletions in 7 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
 
-* **[Matej Knopp](https://github.com/knopp)** &mdash; Add dependency to package_ffi<br />
-  <sub>[#197965](https://github.com/flutter/flutter/pull/197965) merged on December 16, 2026 &mdash; **Large:** [9 comments](https://github.com/flutter/flutter/pull/197965) over 1 week, 107 additions and 420 deletions in 6 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Loïc Sharma](https://github.com/loic-sharma), [Ben Konyi](https://github.com/bkonyi), [Daco Harkes](https://github.com/dcharkes)</sub><br />
-
 * **[Harry Terkelsen](https://github.com/harryterkelsen)** &mdash; [web] Remove unused CkUniqueRef and CkCountedRef<br />
   <sub>[#198653](https://github.com/flutter/flutter/pull/198653) merged on December 15, 2026 &mdash; **Medium:** [3 comments](https://github.com/flutter/flutter/pull/198653) over 13 hours, 127 additions and 373 deletions in 4 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Mouad Debbar](https://github.com/mdebbar)</sub><br />
 
-* **[Mustafa Akcanca](https://github.com/MAkcanca)** &mdash; [Impeller] Draw gradients from textures on SwiftShader's OpenGL ES<br />
-  <sub>[#197913](https://github.com/flutter/flutter/pull/197913) merged on December 16, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/197913) over 1 week, 127 additions and 4 deletions in 14 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke), [b-luk](https://github.com/b-luk)</sub><br />
-
-* **[Matt Boetger](https://github.com/mboetger)** &mdash; [Android] Extract AndroidMutatorsMapper and share MutatorsStack JNI dispatch across HC and HCPP<br />
-  <sub>[#198095](https://github.com/flutter/flutter/pull/198095) merged on December 16, 2026 &mdash; **Extra large:** [4 comments](https://github.com/flutter/flutter/pull/198095) over 1 week, 2238 additions and 684 deletions in 15 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Gray Mackall](https://github.com/gmackall)</sub><br />
-
-* **[Aleksandr Lozhkovoi](https://github.com/Wreos)** &mdash; Reply to accessibility channel messages on iOS and macOS<br />
-  <sub>[#196609](https://github.com/flutter/flutter/pull/196609) merged on December 15, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/196609) over 1 month, 37 additions and 7 deletions in 4 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Matej Knopp](https://github.com/knopp), [LongCatIsLooong](https://github.com/LongCatIsLooong)</sub><br />
-
-* **[Reid-Agent](https://github.com/reidbaker-agent)** &mdash; [flutter_tools] Treat every plugin as a library when copying build types<br />
-  <sub>[#196738](https://github.com/flutter/flutter/pull/196738) merged on December 14, 2026 &mdash; **Small:** [11 comments](https://github.com/flutter/flutter/pull/196738) over 3 weeks, 168 additions and 51 deletions in 5 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Reid Baker](https://github.com/reidbaker), [Gray Mackall](https://github.com/gmackall)</sub><br />
-
-* **[Victor Sanni](https://github.com/victorsanni)** &mdash; Add the showSemanticsDebugger service extension<br />
-  <sub>[#197822](https://github.com/flutter/flutter/pull/197822) merged on December 15, 2026 &mdash; **Large:** [18 comments](https://github.com/flutter/flutter/pull/197822) over 1 week, 585 additions and 1 deletion in 6 files</sub><br />
-  <sub>Reviewed by: [Navaron Bracke](https://github.com/navaronbracke), [Hannah Jin](https://github.com/hannah-hyj)</sub><br />
-
-* **[Lau Ching Jun](https://github.com/chingjun)** &mdash; Use the merge group's engine in merge queue GitHub workflows<br />
-  <sub>[#198316](https://github.com/flutter/flutter/pull/198316) merged on December 15, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198316) over 5 days, 42 additions and 4 deletions in 3 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [John "codefu" McDole](https://github.com/jtmcdole)</sub><br />
-
-* **[zijiehe@](https://github.com/zijiehe-google-com)** &mdash; [fuchsia] Enable --orchestrate in run_tests.py<br />
-  <sub>[#190880](https://github.com/flutter/flutter/pull/190880) merged on December 15, 2026 &mdash; **Small:** [12 comments](https://github.com/flutter/flutter/pull/190880) over 4 months, 128 additions and 16 deletions in 4 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jonny Wang](https://github.com/jrwang)</sub><br />
-
-* **[chunhtai](https://github.com/chunhtai)** &mdash; Fixes desktop semantics geometry calculation to handle parent offset correctly<br />
-  <sub>[#198656](https://github.com/flutter/flutter/pull/198656) merged on December 15, 2026 &mdash; **Extra large:** [4 comments](https://github.com/flutter/flutter/pull/198656) over 22 hours, 1534 additions and 97 deletions in 12 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Loïc Sharma](https://github.com/loic-sharma)</sub><br />
+* **[Matej Knopp](https://github.com/knopp)** &mdash; Add dependency to package_ffi<br />
+  <sub>[#197965](https://github.com/flutter/flutter/pull/197965) merged on December 16, 2026 &mdash; **Large:** [9 comments](https://github.com/flutter/flutter/pull/197965) over 1 week, 107 additions and 420 deletions in 6 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Loïc Sharma](https://github.com/loic-sharma), [Ben Konyi](https://github.com/bkonyi), [Daco Harkes](https://github.com/dcharkes)</sub><br />
 
 * **[Mouad Debbar](https://github.com/mdebbar)** &mdash; [web] Sniff image MIME type from stream in `createImageCodecFromUrl`<br />
   <sub>[#198274](https://github.com/flutter/flutter/pull/198274) merged on December 15, 2026 &mdash; **Large:** [10 comments](https://github.com/flutter/flutter/pull/198274) over 5 days, 531 additions and 11 deletions in 5 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Harry Terkelsen](https://github.com/harryterkelsen)</sub><br />
 
+* **[zijiehe@](https://github.com/zijiehe-google-com)** &mdash; [fuchsia] Enable --orchestrate in run_tests.py<br />
+  <sub>[#190880](https://github.com/flutter/flutter/pull/190880) merged on December 15, 2026 &mdash; **Small:** [12 comments](https://github.com/flutter/flutter/pull/190880) over 4 months, 128 additions and 16 deletions in 4 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jonny Wang](https://github.com/jrwang)</sub><br />
+
+* **[Lau Ching Jun](https://github.com/chingjun)** &mdash; Use the merge group's engine in merge queue GitHub workflows<br />
+  <sub>[#198316](https://github.com/flutter/flutter/pull/198316) merged on December 15, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198316) over 5 days, 42 additions and 4 deletions in 3 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [John "codefu" McDole](https://github.com/jtmcdole)</sub><br />
+
+* **[chunhtai](https://github.com/chunhtai)** &mdash; Fixes desktop semantics geometry calculation to handle parent offset correctly<br />
+  <sub>[#198656](https://github.com/flutter/flutter/pull/198656) merged on December 15, 2026 &mdash; **Extra large:** [4 comments](https://github.com/flutter/flutter/pull/198656) over 22 hours, 1534 additions and 97 deletions in 12 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Loïc Sharma](https://github.com/loic-sharma)</sub><br />
+
+* **[Victor Sanni](https://github.com/victorsanni)** &mdash; Add the showSemanticsDebugger service extension<br />
+  <sub>[#197822](https://github.com/flutter/flutter/pull/197822) merged on December 15, 2026 &mdash; **Large:** [18 comments](https://github.com/flutter/flutter/pull/197822) over 1 week, 585 additions and 1 deletion in 6 files</sub><br />
+  <sub>Reviewed by: [Navaron Bracke](https://github.com/navaronbracke), [Hannah Jin](https://github.com/hannah-hyj)</sub><br />
+
+* **[Joelle Mahfoud](https://github.com/joellemd)** &mdash; [Impeller] Apply the paint color filter when the color source is an image<br />
+  <sub>[#198489](https://github.com/flutter/flutter/pull/198489) merged on December 16, 2026 &mdash; **Small:** [10 comments](https://github.com/flutter/flutter/pull/198489) over 4 days, 153 additions and 7 deletions in 4 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke), [b-luk](https://github.com/b-luk)</sub><br />
+
+* **[Reid-Agent](https://github.com/reidbaker-agent)** &mdash; [flutter_tools] Treat every plugin as a library when copying build types<br />
+  <sub>[#196738](https://github.com/flutter/flutter/pull/196738) merged on December 14, 2026 &mdash; **Small:** [11 comments](https://github.com/flutter/flutter/pull/196738) over 3 weeks, 168 additions and 51 deletions in 5 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Reid Baker](https://github.com/reidbaker), [Gray Mackall](https://github.com/gmackall)</sub><br />
+
+* **[Aleksandr Lozhkovoi](https://github.com/Wreos)** &mdash; Reply to accessibility channel messages on iOS and macOS<br />
+  <sub>[#196609](https://github.com/flutter/flutter/pull/196609) merged on December 15, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/196609) over 1 month, 37 additions and 7 deletions in 4 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Matej Knopp](https://github.com/knopp), [LongCatIsLooong](https://github.com/LongCatIsLooong)</sub><br />
+
+* **[Matt Boetger](https://github.com/mboetger)** &mdash; [Android] Extract AndroidMutatorsMapper and share MutatorsStack JNI dispatch across HC and HCPP<br />
+  <sub>[#198095](https://github.com/flutter/flutter/pull/198095) merged on December 16, 2026 &mdash; **Extra large:** [4 comments](https://github.com/flutter/flutter/pull/198095) over 1 week, 2238 additions and 684 deletions in 15 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Gray Mackall](https://github.com/gmackall)</sub><br />
+
+* **[Mustafa Akcanca](https://github.com/MAkcanca)** &mdash; [Impeller] Draw gradients from textures on SwiftShader's OpenGL ES<br />
+  <sub>[#197913](https://github.com/flutter/flutter/pull/197913) merged on December 16, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/197913) over 1 week, 127 additions and 4 deletions in 14 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke), [b-luk](https://github.com/b-luk)</sub><br />
+
+* **[Sarah Zakarias](https://github.com/szakarias)** &mdash; Replace [dart:library.Name] doc references with forms the analyzer resolves<br />
+  <sub>[#197697](https://github.com/flutter/flutter/pull/197697) merged on December 15, 2026 &mdash; **Small:** [13 comments](https://github.com/flutter/flutter/pull/197697) over 2 weeks, 149 additions and 118 deletions in 43 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Justin McCandless](https://github.com/justinmc)</sub><br />
+
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Migrate FlutterTouchInterceptingView to Swift<br />
+  <sub>[#198800](https://github.com/flutter/flutter/pull/198800) merged on December 16, 2026 &mdash; **Large:** [4 comments](https://github.com/flutter/flutter/pull/198800) over 13 hours, 468 additions and 522 deletions in 15 files</sub><br />
+  <sub>Reviewed by: [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
+
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; Embedder: Add locale to FlutterSemanticsNode2<br />
+  <sub>[#198604](https://github.com/flutter/flutter/pull/198604) merged on December 16, 2026 &mdash; **Small:** [14 comments](https://github.com/flutter/flutter/pull/198604) over 1 day, 32 additions and 5 deletions in 6 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Loïc Sharma](https://github.com/loic-sharma)</sub><br />
+
 * **[Mohellebi Abdessalem](https://github.com/AbdeMohlbi)** &mdash; Migrate `withOpacity` usages to `withValues` in `image_icon.dart‎`<br />
   <sub>[#197304](https://github.com/flutter/flutter/pull/197304) merged on December 16, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/197304) over 3 weeks, 1 addition and 1 deletion in 1 file</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Justin McCandless](https://github.com/justinmc), [Renzo Olivares](https://github.com/Renzo-Olivares)</sub><br />
-
-* **[Mohellebi Abdessalem](https://github.com/AbdeMohlbi)** &mdash; Migrate `withOpacity` usages to `withValues` in `scrollbar.dart‎`<br />
-  <sub>[#197294](https://github.com/flutter/flutter/pull/197294) merged on December 16, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/197294) over 3 weeks, 4 additions and 4 deletions in 1 file</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Justin McCandless](https://github.com/justinmc), [Renzo Olivares](https://github.com/Renzo-Olivares)</sub><br />
 
 * **[Mohellebi Abdessalem](https://github.com/AbdeMohlbi)** &mdash; Migrate `withOpacity` usages to `withValues` in `app.dart`<br />
   <sub>[#197298](https://github.com/flutter/flutter/pull/197298) merged on December 16, 2026 &mdash; **Small:** [10 comments](https://github.com/flutter/flutter/pull/197298) over 3 weeks, 6 additions and 2 deletions in 1 file</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Justin McCandless](https://github.com/justinmc), [Renzo Olivares](https://github.com/Renzo-Olivares)</sub><br />
 
-* **[Chris Bracken](https://github.com/cbracken)** &mdash; Embedder: Add locale to FlutterSemanticsNode2<br />
-  <sub>[#198604](https://github.com/flutter/flutter/pull/198604) merged on December 16, 2026 &mdash; **Small:** [14 comments](https://github.com/flutter/flutter/pull/198604) over 1 day, 32 additions and 5 deletions in 6 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Loïc Sharma](https://github.com/loic-sharma)</sub><br />
+* **[Mohellebi Abdessalem](https://github.com/AbdeMohlbi)** &mdash; Migrate `withOpacity` usages to `withValues` in `scrollbar.dart‎`<br />
+  <sub>[#197294](https://github.com/flutter/flutter/pull/197294) merged on December 16, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/197294) over 3 weeks, 4 additions and 4 deletions in 1 file</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Justin McCandless](https://github.com/justinmc), [Renzo Olivares](https://github.com/Renzo-Olivares)</sub><br />
 
-* **[Sarah Zakarias](https://github.com/szakarias)** &mdash; Replace [dart:library.Name] doc references with forms the analyzer resolves<br />
-  <sub>[#197697](https://github.com/flutter/flutter/pull/197697) merged on December 15, 2026 &mdash; **Small:** [13 comments](https://github.com/flutter/flutter/pull/197697) over 2 weeks, 149 additions and 118 deletions in 43 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Justin McCandless](https://github.com/justinmc)</sub><br />
+* **[Vasilii Novozhilov](https://github.com/aNOOBisTheGod)** &mdash; Add Paragraph.getLineBoundary microbenchmarks for wrapped text and empty lines<br />
+  <sub>[#198794](https://github.com/flutter/flutter/pull/198794) merged on December 16, 2026 &mdash; **Small:** [12 comments](https://github.com/flutter/flutter/pull/198794) over 14 hours, 88 additions and 0 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke), [Jim Graham](https://github.com/flar)</sub><br />
+
+* **[Marcelo Moresco](https://github.com/marcelomoresco)** &mdash; [flutter_tools] Parse Pss when dumpsys meminfo also prints Rss<br />
+  <sub>[#196458](https://github.com/flutter/flutter/pull/196458) merged on December 16, 2026 &mdash; **Small:** [10 comments](https://github.com/flutter/flutter/pull/196458) over 1 month, 119 additions and 40 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [Pranta Dutta](https://github.com/theprantadutta), [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Camille Simon](https://github.com/camsim99), [Elijah Okoroh](https://github.com/okorohelijah)</sub><br />
 
 * **[Robert Ancell](https://github.com/robert-ancell)** &mdash; Expose Linux semantics custom actions to ATK<br />
   <sub>[#198408](https://github.com/flutter/flutter/pull/198408) merged on December 16, 2026 &mdash; **Medium:** [15 comments](https://github.com/flutter/flutter/pull/198408) over 5 days, 287 additions and 26 deletions in 6 files</sub><br />
@@ -172,17 +216,21 @@
   <sub>[#198324](https://github.com/flutter/flutter/pull/198324) merged on December 14, 2026 &mdash; **Small:** [12 comments](https://github.com/flutter/flutter/pull/198324) over 4 days, 128 additions and 38 deletions in 5 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke), [b-luk](https://github.com/b-luk)</sub><br />
 
+* **[Mohellebi Abdessalem](https://github.com/AbdeMohlbi)** &mdash; Remove redundant enum types inside the enum definition scope<br />
+  <sub>[#198695](https://github.com/flutter/flutter/pull/198695) merged on December 16, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198695) over 16 hours, 66 additions and 87 deletions in 4 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Justin McCandless](https://github.com/justinmc)</sub><br />
+
 * **[John "codefu" McDole](https://github.com/jtmcdole)** &mdash; ci: Remove mac M4 machines from builders (temporary)<br />
   <sub>[#198780](https://github.com/flutter/flutter/pull/198780) merged on December 16, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198780) over 3 hours, 0 additions and 33 deletions in 4 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Chris Bracken](https://github.com/cbracken), [Jackson Gardner](https://github.com/eyebrowsoffire)</sub><br />
 
-* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Migrate PlatformViewFilter to Swift<br />
-  <sub>[#198592](https://github.com/flutter/flutter/pull/198592) merged on December 16, 2026 &mdash; **Medium:** [9 comments](https://github.com/flutter/flutter/pull/198592) over 1 day, 199 additions and 230 deletions in 6 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [LouiseHsu](https://github.com/LouiseHsu), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Update value on a11y increment and decrement<br />
+  <sub>[#198569](https://github.com/flutter/flutter/pull/198569) merged on December 14, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/198569) over 3 hours, 70 additions and 2 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
 
-* **[Mohellebi Abdessalem](https://github.com/AbdeMohlbi)** &mdash; Refactor `bit_field_test.dart` to fix ignored lints expand test cases<br />
-  <sub>[#198696](https://github.com/flutter/flutter/pull/198696) merged on December 16, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198696) over 14 hours, 9 additions and 4 deletions in 1 file</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Renzo Olivares](https://github.com/Renzo-Olivares)</sub><br />
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; macOS: Drop include guard in FlutterTimeConverter<br />
+  <sub>[#198584](https://github.com/flutter/flutter/pull/198584) merged on December 14, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198584) over 1 hour, 0 additions and 5 deletions in 1 file</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
 
 * **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Add tests for custom accessibility actions<br />
   <sub>[#198697](https://github.com/flutter/flutter/pull/198697) merged on December 15, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198697) over 11 hours, 170 additions and 6 deletions in 3 files</sub><br />
@@ -192,76 +240,80 @@
   <sub>[#198603](https://github.com/flutter/flutter/pull/198603) merged on December 15, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198603) over 12 hours, 174 additions and 115 deletions in 4 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
 
-* **[Chris Bracken](https://github.com/cbracken)** &mdash; macOS: Assert ARC in all macOS sources<br />
-  <sub>[#198581](https://github.com/flutter/flutter/pull/198581) merged on December 14, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198581) over 1 hour, 174 additions and 1 deletion in 58 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
-
-* **[Chris Bracken](https://github.com/cbracken)** &mdash; gen_keycodes: Fix macOS key code map template name<br />
-  <sub>[#198583](https://github.com/flutter/flutter/pull/198583) merged on December 14, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198583) over 15 hours, 4 additions and 4 deletions in 3 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
-
 * **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Pass Flutter view pixel format to embedder<br />
   <sub>[#198587](https://github.com/flutter/flutter/pull/198587) merged on December 15, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/198587) over 19 hours, 126 additions and 66 deletions in 9 files</sub><br />
   <sub>Reviewed by: [hellohuanlin](https://github.com/hellohuanlin), [gemini-code-assist](https://github.com/apps/gemini-code-assist), [LouiseHsu](https://github.com/LouiseHsu)</sub><br />
 
-* **[Chris Bracken](https://github.com/cbracken)** &mdash; macOS: Drop include guard in FlutterTimeConverter<br />
-  <sub>[#198584](https://github.com/flutter/flutter/pull/198584) merged on December 14, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198584) over 1 hour, 0 additions and 5 deletions in 1 file</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
+* **[Harry Terkelsen](https://github.com/harryterkelsen)** &mdash; [web] Retire SkwasmObjectWrapper<br />
+  <sub>[#198633](https://github.com/flutter/flutter/pull/198633) merged on December 15, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198633) over 8 hours, 186 additions and 36 deletions in 5 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Mouad Debbar](https://github.com/mdebbar)</sub><br />
 
-* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Update value on a11y increment and decrement<br />
-  <sub>[#198569](https://github.com/flutter/flutter/pull/198569) merged on December 14, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/198569) over 3 hours, 70 additions and 2 deletions in 2 files</sub><br />
+* **[Sarah Zakarias](https://github.com/szakarias)** &mdash; Remove call syntax from doc references<br />
+  <sub>[#198598](https://github.com/flutter/flutter/pull/198598) merged on December 14, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198598) over 1 hour, 29 additions and 26 deletions in 16 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Navaron Bracke](https://github.com/navaronbracke)</sub><br />
+
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; macOS: Assert ARC in all macOS sources<br />
+  <sub>[#198581](https://github.com/flutter/flutter/pull/198581) merged on December 14, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198581) over 1 hour, 174 additions and 1 deletion in 58 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
 
 * **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Remove PlatformViewsController.taskRunner<br />
   <sub>[#198562](https://github.com/flutter/flutter/pull/198562) merged on December 14, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198562) over 7 hours, 61 additions and 74 deletions in 9 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
 
-* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Assert ARC in the remaining iOS sources<br />
-  <sub>[#198567](https://github.com/flutter/flutter/pull/198567) merged on December 14, 2026 &mdash; **Small:** [10 comments](https://github.com/flutter/flutter/pull/198567) over 4 hours, 48 additions and 1 deletion in 16 files</sub><br />
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; Embedder: Set struct_size on FlutterSemanticsFlags<br />
+  <sub>[#198576](https://github.com/flutter/flutter/pull/198576) merged on December 14, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198576) over 2 hours, 3 additions and 0 deletions in 2 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
-
-* **[Sarah Zakarias](https://github.com/szakarias)** &mdash; Remove call syntax from doc references<br />
-  <sub>[#198598](https://github.com/flutter/flutter/pull/198598) merged on December 14, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198598) over 1 hour, 29 additions and 26 deletions in 16 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Navaron Bracke](https://github.com/navaronbracke)</sub><br />
 
 * **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Use a key path for the composition order<br />
   <sub>[#198565](https://github.com/flutter/flutter/pull/198565) merged on December 14, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198565) over 5 hours, 1 addition and 1 deletion in 1 file</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
 
-* **[Harry Terkelsen](https://github.com/harryterkelsen)** &mdash; [web] Retire SkwasmObjectWrapper<br />
-  <sub>[#198633](https://github.com/flutter/flutter/pull/198633) merged on December 15, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198633) over 8 hours, 186 additions and 36 deletions in 5 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Mouad Debbar](https://github.com/mdebbar)</sub><br />
+* **[Mohellebi Abdessalem](https://github.com/AbdeMohlbi)** &mdash; Refactor `bit_field_test.dart` to fix ignored lints expand test cases<br />
+  <sub>[#198696](https://github.com/flutter/flutter/pull/198696) merged on December 16, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198696) over 14 hours, 9 additions and 4 deletions in 1 file</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Renzo Olivares](https://github.com/Renzo-Olivares)</sub><br />
 
-* **[Chris Bracken](https://github.com/cbracken)** &mdash; Embedder: Set spell_out on spell-out attributes<br />
-  <sub>[#198566](https://github.com/flutter/flutter/pull/198566) merged on December 14, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198566) over 1 hour, 10 additions and 1 deletion in 2 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Loïc Sharma](https://github.com/loic-sharma)</sub><br />
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Assert ARC in the remaining iOS sources<br />
+  <sub>[#198567](https://github.com/flutter/flutter/pull/198567) merged on December 14, 2026 &mdash; **Small:** [10 comments](https://github.com/flutter/flutter/pull/198567) over 4 hours, 48 additions and 1 deletion in 16 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
+
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Migrate PlatformViewFilter to Swift<br />
+  <sub>[#198592](https://github.com/flutter/flutter/pull/198592) merged on December 16, 2026 &mdash; **Medium:** [9 comments](https://github.com/flutter/flutter/pull/198592) over 1 day, 199 additions and 230 deletions in 6 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [LouiseHsu](https://github.com/LouiseHsu), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
 
 * **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Migrate FlutterPlatformViewInfo to Swift<br />
   <sub>[#198561](https://github.com/flutter/flutter/pull/198561) merged on December 14, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198561) over 2 hours, 68 additions and 74 deletions in 9 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
 
-* **[Mohellebi Abdessalem](https://github.com/AbdeMohlbi)** &mdash; Remove redundant enum types inside the enum definition scope<br />
-  <sub>[#198695](https://github.com/flutter/flutter/pull/198695) merged on December 16, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198695) over 16 hours, 66 additions and 87 deletions in 4 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Justin McCandless](https://github.com/justinmc)</sub><br />
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; [Impeller] Key cached render targets by format<br />
+  <sub>[#198806](https://github.com/flutter/flutter/pull/198806) merged on December 16, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198806) over 8 hours, 102 additions and 3 deletions in 4 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke)</sub><br />
 
-* **[Chris Bracken](https://github.com/cbracken)** &mdash; Embedder: Set struct_size on FlutterSemanticsFlags<br />
-  <sub>[#198576](https://github.com/flutter/flutter/pull/198576) merged on December 14, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198576) over 2 hours, 3 additions and 0 deletions in 2 files</sub><br />
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; gen_keycodes: Fix macOS key code map template name<br />
+  <sub>[#198583](https://github.com/flutter/flutter/pull/198583) merged on December 14, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198583) over 15 hours, 4 additions and 4 deletions in 3 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
+
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; Embedder: Set spell_out on spell-out attributes<br />
+  <sub>[#198566](https://github.com/flutter/flutter/pull/198566) merged on December 14, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198566) over 1 hour, 10 additions and 1 deletion in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Loïc Sharma](https://github.com/loic-sharma)</sub><br />
+
+* **[Kevin Moore](https://github.com/kevmoo)** &mdash; [web] Remove stale kIsWeb dartdoc from ShaderWarmUp.execute<br />
+  <sub>[#198757](https://github.com/flutter/flutter/pull/198757) merged on December 15, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198757) over 3 hours, 0 additions and 2 deletions in 1 file</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Mouad Debbar](https://github.com/mdebbar)</sub><br />
 
 * **[Lau Ching Jun](https://github.com/chingjun)** &mdash; Report web unit and widget test results to LUCI ResultDB<br />
   <sub>[#191459](https://github.com/flutter/flutter/pull/191459) merged on December 14, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/191459) over 3 months, 8 additions and 0 deletions in 1 file</sub><br />
   <sub>Reviewed by: [Dmitry Grand (dmgr)](https://github.com/ievdokdm)</sub><br />
 
-* **[Robert Ancell](https://github.com/robert-ancell)** &mdash; Expose Linux semantics form states to ATK<br />
-  <sub>[#198407](https://github.com/flutter/flutter/pull/198407) merged on December 15, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198407) over 4 days, 75 additions and 2 deletions in 2 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tom Anderson](https://github.com/andogq), [paul-geoghegan](https://github.com/paul-geoghegan)</sub><br />
+* **[Robert Ancell](https://github.com/robert-ancell)** &mdash; Expose Linux semantics selection to ATK<br />
+  <sub>[#198419](https://github.com/flutter/flutter/pull/198419) merged on December 16, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198419) over 4 days, 176 additions and 1 deletion in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tom Anderson](https://github.com/andogq), [Matthew Kosarek](https://github.com/mattkae), [paul-geoghegan](https://github.com/paul-geoghegan)</sub><br />
 
-* **[Daniel Freiling](https://github.com/ddfreiling)** &mdash; [web] Keep the semantics DOM text node when the label is unchanged<br />
-  <sub>[#198104](https://github.com/flutter/flutter/pull/198104) merged on December 15, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/198104) over 1 week, 45 additions and 0 deletions in 2 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Mouad Debbar](https://github.com/mdebbar), [Harry Terkelsen](https://github.com/harryterkelsen)</sub><br />
+* **[Konstantin Scheglov](https://github.com/scheglov)** &mdash; Fix the doc comment reference to the BitField unnamed constructor<br />
+  <sub>[#198401](https://github.com/flutter/flutter/pull/198401) merged on December 15, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198401) over 4 days, 1 addition and 1 deletion in 1 file</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tarrin Neal](https://github.com/tarrinneal)</sub><br />
 
-* **[Reid-Agent](https://github.com/reidbaker-agent)** &mdash; [FGP] Wire preBuild validation tasks via variant.lifecycleTasks.registerPreBuild<br />
-  <sub>[#198230](https://github.com/flutter/flutter/pull/198230) merged on December 15, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/198230) over 5 days, 171 additions and 55 deletions in 6 files</sub><br />
+* **[Reid-Agent](https://github.com/reidbaker-agent)** &mdash; [FGP] Compile and test against AGP gradle-api<br />
+  <sub>[#198229](https://github.com/flutter/flutter/pull/198229) merged on December 16, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/198229) over 1 week, 7 additions and 77 deletions in 3 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Reid Baker](https://github.com/reidbaker), [Gray Mackall](https://github.com/gmackall)</sub><br />
 
 * **[Qun Cheng](https://github.com/QuncCccccc)** &mdash; Route quarterly localization update issues to team-ecosystem<br />
@@ -280,41 +332,41 @@
   <sub>[#198263](https://github.com/flutter/flutter/pull/198263) merged on December 14, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198263) over 4 days, 5 additions and 4 deletions in 3 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Reid Baker](https://github.com/reidbaker), [Michael Goderbauer](https://github.com/goderbauer), [Brian Quinlan](https://github.com/brianquinlan)</sub><br />
 
+* **[Reid-Agent](https://github.com/reidbaker-agent)** &mdash; [FGP] Wire preBuild validation tasks via variant.lifecycleTasks.registerPreBuild<br />
+  <sub>[#198230](https://github.com/flutter/flutter/pull/198230) merged on December 15, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/198230) over 5 days, 171 additions and 55 deletions in 6 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Reid Baker](https://github.com/reidbaker), [Gray Mackall](https://github.com/gmackall)</sub><br />
+
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [flutter_tools] Avoid blocking daemon on synchronous `simctl` check<br />
   <sub>[#198082](https://github.com/flutter/flutter/pull/198082) merged on December 15, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/198082) over 1 week, 204 additions and 11 deletions in 6 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub><br />
-
-* **[Kevin Moore](https://github.com/kevmoo)** &mdash; [web] Remove stale kIsWeb dartdoc from ShaderWarmUp.execute<br />
-  <sub>[#198757](https://github.com/flutter/flutter/pull/198757) merged on December 15, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198757) over 3 hours, 0 additions and 2 deletions in 1 file</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Mouad Debbar](https://github.com/mdebbar)</sub><br />
-
-* **[Robert Ancell](https://github.com/robert-ancell)** &mdash; Notify ATK of Linux semantics label changes<br />
-  <sub>[#198417](https://github.com/flutter/flutter/pull/198417) merged on December 15, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198417) over 4 days, 31 additions and 0 deletions in 2 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tom Anderson](https://github.com/andogq), [paul-geoghegan](https://github.com/paul-geoghegan), [Matthew Kosarek](https://github.com/mattkae)</sub><br />
 
 * **[Mohammed Al-Samarraie](https://github.com/mohamedalsamrai)** &mdash; Zero-initialize the FragmentShader uniform buffer<br />
   <sub>[#198618](https://github.com/flutter/flutter/pull/198618) merged on December 16, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/198618) over 2 days, 17 additions and 1 deletion in 2 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke), [zxdan](https://github.com/zxdan-git)</sub><br />
 
+* **[Mouad Debbar](https://github.com/mdebbar)** &mdash; [web] Make CanvasKit deletable types implement `SkDeletable`<br />
+  <sub>[#198750](https://github.com/flutter/flutter/pull/198750) merged on December 16, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198750) over 4 hours, 66 additions and 185 deletions in 6 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Harry Terkelsen](https://github.com/harryterkelsen)</sub><br />
+
+* **[Robert Ancell](https://github.com/robert-ancell)** &mdash; Notify ATK of Linux semantics label changes<br />
+  <sub>[#198417](https://github.com/flutter/flutter/pull/198417) merged on December 15, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198417) over 4 days, 31 additions and 0 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tom Anderson](https://github.com/andogq), [paul-geoghegan](https://github.com/paul-geoghegan), [Matthew Kosarek](https://github.com/mattkae)</sub><br />
+
 * **[Robert Ancell](https://github.com/robert-ancell)** &mdash; Expose Linux semantics identifiers and images to ATK<br />
   <sub>[#198421](https://github.com/flutter/flutter/pull/198421) merged on December 15, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198421) over 3 days, 106 additions and 7 deletions in 4 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tom Anderson](https://github.com/andogq), [Matthew Kosarek](https://github.com/mattkae)</sub><br />
 
+* **[Robert Ancell](https://github.com/robert-ancell)** &mdash; Expose Linux semantics form states to ATK<br />
+  <sub>[#198407](https://github.com/flutter/flutter/pull/198407) merged on December 15, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198407) over 4 days, 75 additions and 2 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tom Anderson](https://github.com/andogq), [paul-geoghegan](https://github.com/paul-geoghegan)</sub><br />
+
+* **[Daniel Freiling](https://github.com/ddfreiling)** &mdash; [web] Keep the semantics DOM text node when the label is unchanged<br />
+  <sub>[#198104](https://github.com/flutter/flutter/pull/198104) merged on December 15, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/198104) over 1 week, 45 additions and 0 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Mouad Debbar](https://github.com/mdebbar), [Harry Terkelsen](https://github.com/harryterkelsen)</sub><br />
+
 * **[Robert Ancell](https://github.com/robert-ancell)** &mdash; Support ATK focus and scroll requests for Linux semantics<br />
   <sub>[#198420](https://github.com/flutter/flutter/pull/198420) merged on December 16, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/198420) over 5 days, 65 additions and 0 deletions in 2 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [paul-geoghegan](https://github.com/paul-geoghegan), [Chris Bracken](https://github.com/cbracken)</sub><br />
-
-* **[Robert Ancell](https://github.com/robert-ancell)** &mdash; Announce Linux semantics live region changes<br />
-  <sub>[#198405](https://github.com/flutter/flutter/pull/198405) merged on December 16, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198405) over 4 days, 206 additions and 0 deletions in 4 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tom Anderson](https://github.com/andogq), [Matthew Kosarek](https://github.com/mattkae), [paul-geoghegan](https://github.com/paul-geoghegan)</sub><br />
-
-* **[Robert Ancell](https://github.com/robert-ancell)** &mdash; Expose Linux semantics selection to ATK<br />
-  <sub>[#198419](https://github.com/flutter/flutter/pull/198419) merged on December 16, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198419) over 4 days, 176 additions and 1 deletion in 2 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tom Anderson](https://github.com/andogq), [Matthew Kosarek](https://github.com/mattkae), [paul-geoghegan](https://github.com/paul-geoghegan)</sub><br />
-
-* **[Mouad Debbar](https://github.com/mdebbar)** &mdash; [web] Make CanvasKit deletable types implement `SkDeletable`<br />
-  <sub>[#198750](https://github.com/flutter/flutter/pull/198750) merged on December 16, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198750) over 4 hours, 66 additions and 185 deletions in 6 files</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Harry Terkelsen](https://github.com/harryterkelsen)</sub><br />
 
 * **[Robert Ancell](https://github.com/robert-ancell)** &mdash; Move P0 as the first link in the Linux/Windows triage process<br />
   <sub>[#198292](https://github.com/flutter/flutter/pull/198292) merged on December 14, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198292) over 4 days, 2 additions and 2 deletions in 1 file</sub><br />
@@ -332,13 +384,29 @@
   <sub>[#198418](https://github.com/flutter/flutter/pull/198418) merged on December 14, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198418) over 2 days, 33 additions and 0 deletions in 2 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Matthew Kosarek](https://github.com/mattkae)</sub><br />
 
+* **[Robert Ancell](https://github.com/robert-ancell)** &mdash; Announce Linux semantics live region changes<br />
+  <sub>[#198405](https://github.com/flutter/flutter/pull/198405) merged on December 16, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198405) over 4 days, 206 additions and 0 deletions in 4 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tom Anderson](https://github.com/andogq), [Matthew Kosarek](https://github.com/mattkae), [paul-geoghegan](https://github.com/paul-geoghegan)</sub><br />
+
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [flutter_tools] Remove `ValidationMessage.contextUrl`<br />
   <sub>[#198613](https://github.com/flutter/flutter/pull/198613) merged on December 14, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198613) over 4 hours, 15 additions and 99 deletions in 4 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Lau Ching Jun](https://github.com/chingjun), [Daco Harkes](https://github.com/dcharkes)</sub><br />
 
-* **[Konstantin Scheglov](https://github.com/scheglov)** &mdash; Fix the doc comment reference to the BitField unnamed constructor<br />
-  <sub>[#198401](https://github.com/flutter/flutter/pull/198401) merged on December 15, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198401) over 4 days, 1 addition and 1 deletion in 1 file</sub><br />
-  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tarrin Neal](https://github.com/tarrinneal)</sub><br />
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Add tests for live region announcements<br />
+  <sub>[#198785](https://github.com/flutter/flutter/pull/198785) merged on December 16, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198785) over 17 hours, 111 additions and 4 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [chunhtai](https://github.com/chunhtai)</sub><br />
+
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Give a11y children with no node their own ID<br />
+  <sub>[#198796](https://github.com/flutter/flutter/pull/198796) merged on December 16, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198796) over 14 hours, 64 additions and 1 deletion in 2 files</sub><br />
+  <sub>Reviewed by: [LouiseHsu](https://github.com/LouiseHsu)</sub><br />
+
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Skip unknown custom accessibility actions<br />
+  <sub>[#198795](https://github.com/flutter/flutter/pull/198795) merged on December 16, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198795) over 14 hours, 20 additions and 1 deletion in 2 files</sub><br />
+  <sub>Reviewed by: [LouiseHsu](https://github.com/LouiseHsu)</sub><br />
+
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Remove stale a11y custom actions<br />
+  <sub>[#198788](https://github.com/flutter/flutter/pull/198788) merged on December 16, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198788) over 16 hours, 18 additions and 0 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [LouiseHsu](https://github.com/LouiseHsu), [chunhtai](https://github.com/chunhtai)</sub><br />
 
 * **[Victoria Ashworth](https://github.com/vashworth)** &mdash; [Reland] Allow modules to be converted to non-ephemeral iOS projects<br />
   <sub>[#198742](https://github.com/flutter/flutter/pull/198742) merged on December 15, 2026 &mdash; **Large:** [10 comments](https://github.com/flutter/flutter/pull/198742) over 3 hours, 1210 additions and 255 deletions in 26 files</sub><br />
@@ -1583,7 +1651,7 @@
 
 ### December 12, 2026 to December 18, 2026
 
-27 commits.
+33 commits.
 
 * **[Benji Farquhar](https://github.com/benji-farquhar)** &mdash; [material_ui] Keep ExpansionPanelList dividers when expanded with 0 materialGapSize (#183974)<br />
   <sub>[#12820](https://github.com/flutter/packages/pull/12820) merged on December 16, 2026 &mdash; **Small:** [35 comments](https://github.com/flutter/packages/pull/12820) over 3 months, 254 additions and 14 deletions in 5 files</sub><br />
@@ -1614,6 +1682,10 @@
   <sub>[#13541](https://github.com/flutter/packages/pull/13541) merged on December 14, 2026 &mdash; **Extra large:** [76 comments](https://github.com/flutter/packages/pull/13541) over 1 month, 1654 additions and 41 deletions in 16 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Reid Baker](https://github.com/reidbaker)</sub><br />
 
+* **[Maurice Parrish](https://github.com/bparrishMines)** &mdash; [cross_file_web][cross_file_darwin] Adds removal of `Finalizer` callback when security scoped implementations are disposed manually<br />
+  <sub>[#13656](https://github.com/flutter/packages/pull/13656) merged on December 16, 2026 &mdash; **Large:** [35 comments](https://github.com/flutter/packages/pull/13656) over 1 month, 562 additions and 24 deletions in 13 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Loïc Sharma](https://github.com/loic-sharma), [Kate Lovett](https://github.com/Piinks)</sub><br />
+
 * **[Elliott Brooks](https://github.com/elliette)** &mdash; [ci] Add request for screenshots/demo to the PR template checklist<br />
   <sub>[#13848](https://github.com/flutter/packages/pull/13848) merged on December 14, 2026 &mdash; **Small:** [11 comments](https://github.com/flutter/packages/pull/13848) over 1 week, 3 additions and 2 deletions in 2 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [stuartmorgan](https://github.com/stuartmorgan), [Kate Lovett](https://github.com/Piinks)</sub><br />
@@ -1638,6 +1710,14 @@
   <sub>[#14031](https://github.com/flutter/packages/pull/14031) merged on December 14, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/packages/pull/14031) over 22 minutes, 5 additions and 0 deletions in 2 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Maurice Parrish](https://github.com/bparrishMines), [Tarrin Neal](https://github.com/tarrinneal)</sub><br />
 
+* **[muralikrishmt](https://github.com/muralikrishmt)** &mdash; [material_ui] Add SliverAppBar example with a FlexibleSpaceBar and a TabBar<br />
+  <sub>[#13972](https://github.com/flutter/packages/pull/13972) merged on December 16, 2026 &mdash; **Medium:** [10 comments](https://github.com/flutter/packages/pull/13972) over 6 days, 310 additions and 0 deletions in 5 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Kate Lovett](https://github.com/Piinks)</sub><br />
+
+* **[Camille Simon](https://github.com/camsim99)** &mdash; [camera_android_camerax] Add tests for generic ProxyApi wrappers and raise code coverage minimum<br />
+  <sub>[#14034](https://github.com/flutter/packages/pull/14034) merged on December 16, 2026 &mdash; **Medium:** [3 comments](https://github.com/flutter/packages/pull/14034) over 2 days, 432 additions and 1 deletion in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Reid Baker](https://github.com/reidbaker)</sub><br />
+
 * **[jcheng](https://github.com/StanleyCocos)** &mdash; [cupertino_ui] Fix the outgoing navigation bar border during transitions<br />
   <sub>[#13829](https://github.com/flutter/packages/pull/13829) merged on December 15, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/packages/pull/13829) over 2 weeks, 68 additions and 1 deletion in 3 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tong Mu](https://github.com/dkwingsmt), [Peter Kammer](https://github.com/pjkammer)</sub><br />
@@ -1649,6 +1729,10 @@
 * **[Ricardo Dalarme](https://github.com/ricardodalarme)** &mdash; [in_app_purchase] Remove unnecessary Material imports<br />
   <sub>[#12804](https://github.com/flutter/packages/pull/12804) merged on December 14, 2026 &mdash; **Small:** [17 comments](https://github.com/flutter/packages/pull/12804) over 3 months, 9 additions and 4 deletions in 6 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Kate Lovett](https://github.com/Piinks), [Peter Kammer](https://github.com/pjkammer)</sub><br />
+
+* **[Mekala Mohankrishna](https://github.com/mmohankrishna-lab)** &mdash; [material_ui] Clarify InkWell troubleshooting docs for opaque widgets<br />
+  <sub>[#14013](https://github.com/flutter/packages/pull/14013) merged on December 17, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/packages/pull/14013) over 2 days, 63 additions and 8 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Kate Lovett](https://github.com/Piinks)</sub><br />
 
 * **[Sigurd Meldgaard](https://github.com/sigurdm)** &mdash; [vector_graphics_compiler] Fall back to flutter on PATH when resolving artifact cache<br />
   <sub>[#13832](https://github.com/flutter/packages/pull/13832) merged on December 15, 2026 &mdash; **Small:** [12 comments](https://github.com/flutter/packages/pull/13832) over 1 week, 173 additions and 6 deletions in 4 files</sub><br />
@@ -1673,6 +1757,14 @@
 * **[Elliott Brooks](https://github.com/elliette)** &mdash; [ci] Use the PR checklist from the template as of when the PR was opened<br />
   <sub>[#13940](https://github.com/flutter/packages/pull/13940) merged on December 14, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/packages/pull/13940) over 6 days, 71 additions and 23 deletions in 1 file</sub><br />
   <sub>Reviewed by: [Kate Lovett](https://github.com/Piinks)</sub><br />
+
+* **[Camille Simon](https://github.com/camsim99)** &mdash; [camera_android_camerax] Remove inaccurate `streamOptions` limitation from `README`<br />
+  <sub>[#14080](https://github.com/flutter/packages/pull/14080) merged on December 16, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/packages/pull/14080) over 2 hours, 2 additions and 9 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [jesswrd](https://github.com/jesswrd)</sub><br />
+
+* **[Maurice Parrish](https://github.com/bparrishMines)** &mdash; [cross_file_platform_interface] Moves `dispose` to `PlatformXEntity` base class.<br />
+  <sub>[#14062](https://github.com/flutter/packages/pull/14062) merged on December 16, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/packages/pull/14062) over 23 hours, 23 additions and 14 deletions in 7 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Kate Lovett](https://github.com/Piinks)</sub><br />
 
 * **[Harjot Singh](https://github.com/sikhunit10)** &mdash; [flutter_svg] Deprecate SvgPicture.defaultPlaceholderBuilder<br />
   <sub>[#13974](https://github.com/flutter/packages/pull/13974) merged on December 16, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/packages/pull/13974) over 6 days, 14 additions and 3 deletions in 3 files</sub><br />
@@ -1980,7 +2072,7 @@
 
 ### December 12, 2026 to December 18, 2026
 
-12 commits.
+15 commits.
 
 * **[Parker Lougheed](https://github.com/parlough)** &mdash; Migrate embedded DartPads to be archive based<br />
   <sub>[#14050](https://github.com/flutter/website/pull/14050) merged on December 16, 2026 &mdash; **Extra large:** [13 comments](https://github.com/flutter/website/pull/14050) over 1 month, 888 additions and 1018 deletions in 144 files</sub><br />
@@ -1998,6 +2090,10 @@
   <sub>[#14211](https://github.com/flutter/website/pull/14211) merged on December 15, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14211) over 3 days, 16 additions and 0 deletions in 1 file</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Connie Ooi ](https://github.com/conooi)</sub><br />
 
+* **[Parker Lougheed](https://github.com/parlough)** &mdash; Validate and fix highlight and diff ranges<br />
+  <sub>[#14238](https://github.com/flutter/website/pull/14238) merged on December 16, 2026 &mdash; **Medium:** [2 comments](https://github.com/flutter/website/pull/14238) over 2 hours, 224 additions and 86 deletions in 8 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Connie Ooi ](https://github.com/conooi)</sub><br />
+
 * **[Parker Lougheed](https://github.com/parlough)** &mdash; Add feedback for 'Copy link' in the page options menu<br />
   <sub>[#14227](https://github.com/flutter/website/pull/14227) merged on December 15, 2026 &mdash; **Medium:** [5 comments](https://github.com/flutter/website/pull/14227) over 2 hours, 273 additions and 87 deletions in 2 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Connie Ooi ](https://github.com/conooi)</sub><br />
@@ -2009,6 +2105,14 @@
 * **[Eric Windmill](https://github.com/ericwindmill)** &mdash; Flutter Bench: standard deviation -> confidence interval, edit methodology copy<br />
   <sub>[#14212](https://github.com/flutter/website/pull/14212) merged on December 14, 2026 &mdash; **Medium:** [2 comments](https://github.com/flutter/website/pull/14212) over 2 days, 176 additions and 145 deletions in 10 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub><br />
+
+* **[Sumit kumar](https://github.com/sumit-2007-git)** &mdash; docs(ui): fix inline code formatting and missing word in focus docs<br />
+  <sub>[#14222](https://github.com/flutter/website/pull/14222) merged on December 16, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14222) over 4 days, 5 additions and 5 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Parker Lougheed](https://github.com/parlough)</sub><br />
+
+* **[Jess K](https://github.com/jesskuras)** &mdash; Add Firebase backend pointers to the learn landing pages<br />
+  <sub>[#14230](https://github.com/flutter/website/pull/14230) merged on December 16, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14230) over 1 day, 21 additions and 0 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Connie Ooi ](https://github.com/conooi)</sub><br />
 
 * **[Daniel Luan](https://github.com/daluan217)** &mdash; Update links to Material 3 pages that moved<br />
   <sub>[#14223](https://github.com/flutter/website/pull/14223) merged on December 16, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/website/pull/14223) over 1 day, 6 additions and 6 deletions in 5 files</sub><br />
