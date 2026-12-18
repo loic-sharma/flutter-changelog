@@ -153,7 +153,7 @@
   <sub>[#196868](https://github.com/flutter/flutter/pull/196868) opened on on November 18, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/196868) 155 additions and 14 deletions in 2 files</sub><br />
 
 * **[matasb-google](https://github.com/matasb-google)** &mdash; [Android] Yield one VSync to ViewRootImpl traversal after first Flutter frame<br />
-  <sub>[#196890](https://github.com/flutter/flutter/pull/196890) opened on on November 18, 2026 &mdash; **Large:** [22 comments](https://github.com/flutter/flutter/pull/196890) 794 additions and 5 deletions in 14 files</sub><br />
+  <sub>[#196890](https://github.com/flutter/flutter/pull/196890) opened on on November 18, 2026 &mdash; **Large:** [23 comments](https://github.com/flutter/flutter/pull/196890) 797 additions and 5 deletions in 14 files</sub><br />
 
 * **[minwoo0708](https://github.com/minwoo0708)** &mdash; Clarify AccessibilityFeatures.reduceMotion and disableAnimations docs<br />
   <sub>[#196954](https://github.com/flutter/flutter/pull/196954) opened on on November 19, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/196954) 38 additions and 1 deletion in 1 file</sub><br />
@@ -368,11 +368,11 @@
 * **[Matt Boetger](https://github.com/mboetger)** &mdash; [Android] Add DeferredRootSurface for on-demand root surface deferral<br />
   <sub>[#198913](https://github.com/flutter/flutter/pull/198913) opened on on December 17, 2026 &mdash; **Medium:** [0 comments](https://github.com/flutter/flutter/pull/198913) 464 additions and 0 deletions in 5 files</sub><br />
 
+* **[danielleon-cmd](https://github.com/danielleon-cmd)** &mdash; Fix EditableText laying out on every rebuild at the default text size<br />
+  <sub>[#198916](https://github.com/flutter/flutter/pull/198916) opened on on December 17, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198916) 60 additions and 1 deletion in 2 files</sub><br />
+
 * **[Veli Bacik](https://github.com/VB10)** &mdash; [web] Keep the keyboard inset when an iOS device is rotated while editing<br />
   <sub>[#198918](https://github.com/flutter/flutter/pull/198918) opened on on December 17, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198918) 152 additions and 8 deletions in 3 files</sub><br />
-
-* **[Kevin Moore](https://github.com/kevmoo)** &mdash; [flutter_tools] Mark flutter pub global deprecated in help output<br />
-  <sub>[#198928](https://github.com/flutter/flutter/pull/198928) opened on on December 18, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198928) 10 additions and 1 deletion in 2 files</sub><br />
 
 * **[muralikrishmt](https://github.com/muralikrishmt)** &mdash; Use arrow_back_ios_new for the platform-adaptive back icon in update_icons.dart<br />
   <sub>[#198943](https://github.com/flutter/flutter/pull/198943) opened on on December 18, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198943) 18 additions and 5 deletions in 2 files</sub><br />
@@ -393,11 +393,14 @@
   <sub>[#198960](https://github.com/flutter/flutter/pull/198960) opened on on December 18, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198960) 14 additions and 5 deletions in 2 files</sub><br />
 
 * **[Vasilii Novozhilov](https://github.com/aNOOBisTheGod)** &mdash; [Engine] Skip the default font lookup in ParagraphStyle::GetTextStyle<br />
-  <sub>[#198961](https://github.com/flutter/flutter/pull/198961) opened on on December 18, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198961) 29 additions and 4 deletions in 4 files</sub><br />
-
-* **[Vasilii Novozhilov](https://github.com/aNOOBisTheGod)** &mdash; Add a UI microbenchmark for building a short paragraph<br />
-  <sub>[#198963](https://github.com/flutter/flutter/pull/198963) opened on on December 18, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198963) 39 additions and 0 deletions in 2 files</sub><br />
+  <sub>[#198961](https://github.com/flutter/flutter/pull/198961) opened on on December 18, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198961) 29 additions and 4 deletions in 4 files</sub><br />
 
 * **[Irshad](https://github.com/irshadio)** &mdash; [iOS a11y] Place accessibility scroll views in the FlutterView's coordinate space<br />
   <sub>[#198967](https://github.com/flutter/flutter/pull/198967) opened on on December 18, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198967) 137 additions and 11 deletions in 2 files</sub><br />
+
+* **[Diego Vargas](https://github.com/DiegoYeyoDev)** &mdash; [macOS] Fix crash when a read-only text field's value changes with accessibility on<br />
+  <sub>[#198980](https://github.com/flutter/flutter/pull/198980) opened on on December 18, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198980) 50 additions and 5 deletions in 2 files</sub><br />
+
+* **[gaaclarke](https://github.com/gaaclarke)** &mdash; [et] Default to host_debug_unopt_arm64 on arm64 macOS<br />
+  <sub>[#198989](https://github.com/flutter/flutter/pull/198989) opened on on December 18, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198989) 72 additions and 6 deletions in 3 files</sub><br />
 
