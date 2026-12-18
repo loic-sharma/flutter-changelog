@@ -95,9 +95,6 @@
 * **[Hannah Jin](https://github.com/hannah-hyj)** &mdash; Deprecate AnimatedSize.reverseDuration and RenderAnimatedSize.reverseDuration<br />
   <sub>[#195129](https://github.com/flutter/flutter/pull/195129) opened on on October 23, 2026 &mdash; **Small:** [13 comments](https://github.com/flutter/flutter/pull/195129) 63 additions and 1 deletion in 9 files</sub><br />
 
-* **[Ben Konyi](https://github.com/bkonyi)** &mdash; [tool] Package and embed VMService.xcframework in Darwin Add-to-App<br />
-  <sub>[#195363](https://github.com/flutter/flutter/pull/195363) opened on on October 26, 2026 &mdash; **Extra large:** [40 comments](https://github.com/flutter/flutter/pull/195363) 1911 additions and 57 deletions in 16 files</sub><br />
-
 * **[Jianguo Fan](https://github.com/jianguofan)** &mdash; [Android] Disable ImageReaderSurfaceProducer on Huawei Kirin 9000S<br />
   <sub>[#195783](https://github.com/flutter/flutter/pull/195783) opened on on November 2, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/195783) 52 additions and 5 deletions in 2 files</sub><br />
 
@@ -120,7 +117,7 @@
   <sub>[#196328](https://github.com/flutter/flutter/pull/196328) opened on on November 10, 2026 &mdash; **Medium:** [3 comments](https://github.com/flutter/flutter/pull/196328) 409 additions and 15 deletions in 11 files</sub><br />
 
 * **[Andrew Wilson](https://github.com/apwilson)** &mdash; Fix lost-wakeup deadlock in flutter::Pipeline::ProducerCommit and Consume<br />
-  <sub>[#196410](https://github.com/flutter/flutter/pull/196410) opened on on November 11, 2026 &mdash; **Small:** [11 comments](https://github.com/flutter/flutter/pull/196410) 157 additions and 14 deletions in 2 files</sub><br />
+  <sub>[#196410](https://github.com/flutter/flutter/pull/196410) opened on on November 11, 2026 &mdash; **Small:** [14 comments](https://github.com/flutter/flutter/pull/196410) 157 additions and 14 deletions in 2 files</sub><br />
 
 * **[Jeremy Morren](https://github.com/jeremy-morren)** &mdash; Fail instead of hanging when the VM service can't start<br />
   <sub>[#196474](https://github.com/flutter/flutter/pull/196474) opened on on November 12, 2026 &mdash; **Medium:** [11 comments](https://github.com/flutter/flutter/pull/196474) 363 additions and 0 deletions in 4 files</sub><br />
@@ -145,12 +142,6 @@
 
 * **[Kevin Moore](https://github.com/kevmoo)** &mdash; [flutter_tools] Support flutter test --platform=firefox<br />
   <sub>[#196730](https://github.com/flutter/flutter/pull/196730) opened on on November 16, 2026 &mdash; **Extra large:** [149 comments](https://github.com/flutter/flutter/pull/196730) 4510 additions and 265 deletions in 38 files</sub><br />
-
-* **[hellohuanlin](https://github.com/hellohuanlin)** &mdash; [ios][spm] Error handling for invalid package where target's path is outside of the package's root<br />
-  <sub>[#196751](https://github.com/flutter/flutter/pull/196751) opened on on November 17, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/196751) 267 additions and 4 deletions in 6 files</sub><br />
-
-* **[Rebar Ahmad](https://github.com/Ahmadre)** &mdash; [macOS] Synthesize modifiers that only set the device-independent flag<br />
-  <sub>[#196769](https://github.com/flutter/flutter/pull/196769) opened on on November 17, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/196769) 211 additions and 4 deletions in 2 files</sub><br />
 
 * **[Mozixun](https://github.com/LFRon)** &mdash; Drive frames at the display refresh rate<br />
   <sub>[#196776](https://github.com/flutter/flutter/pull/196776) opened on on November 17, 2026 &mdash; **Extra large:** [19 comments](https://github.com/flutter/flutter/pull/196776) 2116 additions and 8 deletions in 21 files</sub><br />
@@ -293,9 +284,6 @@
 * **[HiroyukiTamura](https://github.com/HiroyukiTamura)** &mdash; [Impeller] Fall back to OpenGL ES on Adreno 643<br />
   <sub>[#198448](https://github.com/flutter/flutter/pull/198448) opened on on December 11, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198448) 3 additions and 0 deletions in 3 files</sub><br />
 
-* **[Gray Mackall](https://github.com/gmackall)** &mdash; [Android] Add AndroidPerformanceHintManager wrapper for ADPF API 35+<br />
-  <sub>[#198484](https://github.com/flutter/flutter/pull/198484) opened on on December 11, 2026 &mdash; **Large:** [9 comments](https://github.com/flutter/flutter/pull/198484) 962 additions and 0 deletions in 4 files</sub><br />
-
 * **[Emircan Uysaler](https://github.com/uysalere)** &mdash; [fuchsia] Handle unbound Flatland allocator in VulkanSurface and SoftwareSurface<br />
   <sub>[#198488](https://github.com/flutter/flutter/pull/198488) opened on on December 11, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198488) 140 additions and 8 deletions in 9 files</sub><br />
 
@@ -331,9 +319,6 @@
 
 * **[Alex Hughes](https://github.com/hughesyadaddy)** &mdash; [macOS] libc++ nothrow operator new in __lcxx_override (x86_64 dyld)<br />
   <sub>[#198740](https://github.com/flutter/flutter/pull/198740) opened on on December 15, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/198740) 132 additions and 0 deletions in 4 files</sub><br />
-
-* **[gaaclarke](https://github.com/gaaclarke)** &mdash; Fix regression in vulkan headless snapshot logic<br />
-  <sub>[#198749](https://github.com/flutter/flutter/pull/198749) opened on on December 15, 2026 &mdash; **Medium:** [6 comments](https://github.com/flutter/flutter/pull/198749) 331 additions and 30 deletions in 7 files</sub><br />
 
 * **[Влад Миннибаев](https://github.com/CreVL)** &mdash; Keep text selection out of covered Overlay entries<br />
   <sub>[#198792](https://github.com/flutter/flutter/pull/198792) opened on on December 16, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198792) 268 additions and 17 deletions in 5 files</sub><br />
@@ -383,9 +368,12 @@
 * **[Matt Boetger](https://github.com/mboetger)** &mdash; [Android] Add DeferredRootSurface for on-demand root surface deferral<br />
   <sub>[#198913](https://github.com/flutter/flutter/pull/198913) opened on on December 17, 2026 &mdash; **Medium:** [0 comments](https://github.com/flutter/flutter/pull/198913) 464 additions and 0 deletions in 5 files</sub><br />
 
-* **[jesswrd](https://github.com/jesswrd)** &mdash; Opt-in flutter/flutter projects to builtInKotlin and newDsl<br />
-  <sub>[#198917](https://github.com/flutter/flutter/pull/198917) opened on on December 17, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198917) 64 additions and 63 deletions in 30 files</sub><br />
-
 * **[Veli Bacik](https://github.com/VB10)** &mdash; [web] Keep the keyboard inset when an iOS device is rotated while editing<br />
   <sub>[#198918](https://github.com/flutter/flutter/pull/198918) opened on on December 17, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198918) 152 additions and 8 deletions in 3 files</sub><br />
+
+* **[Kevin Moore](https://github.com/kevmoo)** &mdash; [flutter_tools] Mark flutter pub global deprecated in help output<br />
+  <sub>[#198928](https://github.com/flutter/flutter/pull/198928) opened on on December 18, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198928) 10 additions and 1 deletion in 2 files</sub><br />
+
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Add tests for semantics object type changes<br />
+  <sub>[#198929](https://github.com/flutter/flutter/pull/198929) opened on on December 18, 2026 &mdash; **Small:** [11 comments](https://github.com/flutter/flutter/pull/198929) 150 additions and 0 deletions in 2 files</sub><br />
 
