@@ -219,7 +219,7 @@
   <sub>[#197765](https://github.com/flutter/flutter/pull/197765) opened on on December 2, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/197765) 110 additions and 25 deletions in 3 files</sub><br />
 
 * **[Pavel Akhrameev](https://github.com/Akhrameev)** &mdash; [iOS] Don't apply Skia's A8 mask gamma on iOS so text weight matches UIKit<br />
-  <sub>[#197778](https://github.com/flutter/flutter/pull/197778) opened on on December 2, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/197778) 7 additions and 1 deletion in 4 files</sub><br />
+  <sub>[#197778](https://github.com/flutter/flutter/pull/197778) opened on on December 2, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197778) 7 additions and 1 deletion in 4 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix PageView jumping when viewportFraction changes during a fling<br />
   <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [26 comments](https://github.com/flutter/flutter/pull/197920) 695 additions and 5 deletions in 2 files</sub><br />
@@ -354,7 +354,7 @@
   <sub>[#198878](https://github.com/flutter/flutter/pull/198878) opened on on December 17, 2026 &mdash; **Medium:** [0 comments](https://github.com/flutter/flutter/pull/198878) 305 additions and 163 deletions in 24 files</sub><br />
 
 * **[Awais Ur Rehman](https://github.com/Awaisdev01)** &mdash; Batch fix typos and doubled words in comments, doc comments, and test names<br />
-  <sub>[#198885](https://github.com/flutter/flutter/pull/198885) opened on on December 17, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198885) 25 additions and 25 deletions in 20 files</sub><br />
+  <sub>[#198885](https://github.com/flutter/flutter/pull/198885) opened on on December 17, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/198885) 23 additions and 23 deletions in 18 files</sub><br />
 
 * **[Miguel Mato](https://github.com/miguelmato)** &mdash; Fix BottomSheet closing when flung upwards below the close threshold<br />
   <sub>[#198888](https://github.com/flutter/flutter/pull/198888) opened on on December 17, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198888) 54 additions and 1 deletion in 2 files</sub><br />
@@ -374,6 +374,12 @@
 * **[Kevin Moore](https://github.com/kevmoo)** &mdash; [flutter_tools] Mark flutter pub global deprecated in help output<br />
   <sub>[#198928](https://github.com/flutter/flutter/pull/198928) opened on on December 18, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198928) 10 additions and 1 deletion in 2 files</sub><br />
 
-* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Add tests for semantics object type changes<br />
-  <sub>[#198929](https://github.com/flutter/flutter/pull/198929) opened on on December 18, 2026 &mdash; **Small:** [11 comments](https://github.com/flutter/flutter/pull/198929) 150 additions and 0 deletions in 2 files</sub><br />
+* **[muralikrishmt](https://github.com/muralikrishmt)** &mdash; Use arrow_back_ios_new for the platform-adaptive back icon in update_icons.dart<br />
+  <sub>[#198943](https://github.com/flutter/flutter/pull/198943) opened on on December 18, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198943) 18 additions and 5 deletions in 2 files</sub><br />
+
+* **[Qinghuan Xia](https://github.com/xiaquwan1001)** &mdash; Forward wrap override in VerboseLogger<br />
+  <sub>[#198945](https://github.com/flutter/flutter/pull/198945) opened on on December 18, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198945) 29 additions and 7 deletions in 2 files</sub><br />
+
+* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Add parity tests for semantics conversion<br />
+  <sub>[#198946](https://github.com/flutter/flutter/pull/198946) opened on on December 18, 2026 &mdash; **Large:** [11 comments](https://github.com/flutter/flutter/pull/198946) 683 additions and 1 deletion in 1 file</sub><br />
 
