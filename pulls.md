@@ -359,15 +359,6 @@
 * **[Miguel Mato](https://github.com/miguelmato)** &mdash; Fix BottomSheet closing when flung upwards below the close threshold<br />
   <sub>[#198888](https://github.com/flutter/flutter/pull/198888) opened on on December 17, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198888) 54 additions and 1 deletion in 2 files</sub><br />
 
-* **[Ben Konyi](https://github.com/bkonyi)** &mdash; [beta] [flutter_tools] Roll `dwds`, `dds`, `devtools_shared`, and `sse`<br />
-  <sub>[#198900](https://github.com/flutter/flutter/pull/198900) opened on on December 17, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198900) 13 additions and 13 deletions in 2 files</sub><br />
-
-* **[Ben Konyi](https://github.com/bkonyi)** &mdash; [stable] [flutter_tools] Roll `dwds`, `dds`, `devtools_shared`, and `sse`<br />
-  <sub>[#198901](https://github.com/flutter/flutter/pull/198901) opened on on December 17, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198901) 17 additions and 17 deletions in 2 files</sub><br />
-
-* **[Matt Boetger](https://github.com/mboetger)** &mdash; [Android] Add DeferredRootSurface for on-demand root surface deferral<br />
-  <sub>[#198913](https://github.com/flutter/flutter/pull/198913) opened on on December 17, 2026 &mdash; **Medium:** [0 comments](https://github.com/flutter/flutter/pull/198913) 464 additions and 0 deletions in 5 files</sub><br />
-
 * **[danielleon-cmd](https://github.com/danielleon-cmd)** &mdash; Fix EditableText laying out on every rebuild at the default text size<br />
   <sub>[#198916](https://github.com/flutter/flutter/pull/198916) opened on on December 17, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198916) 60 additions and 1 deletion in 2 files</sub><br />
 
@@ -402,5 +393,14 @@
   <sub>[#198980](https://github.com/flutter/flutter/pull/198980) opened on on December 18, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198980) 50 additions and 5 deletions in 2 files</sub><br />
 
 * **[gaaclarke](https://github.com/gaaclarke)** &mdash; [et] Default to host_debug_unopt_arm64 on arm64 macOS<br />
-  <sub>[#198989](https://github.com/flutter/flutter/pull/198989) opened on on December 18, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198989) 72 additions and 6 deletions in 3 files</sub><br />
+  <sub>[#198989](https://github.com/flutter/flutter/pull/198989) opened on on December 18, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/198989) 72 additions and 6 deletions in 3 files</sub><br />
+
+* **[Nate Wilson](https://github.com/nate-thegrate)** &mdash; Dot shorthands for `WidgetStateProperty.fromMap()`<br />
+  <sub>[#198991](https://github.com/flutter/flutter/pull/198991) opened on on December 18, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198991) 114 additions and 1 deletion in 2 files</sub><br />
+
+* **[gaaclarke](https://github.com/gaaclarke)** &mdash; [et] Forward arguments after -- to test executables in et test<br />
+  <sub>[#198993](https://github.com/flutter/flutter/pull/198993) opened on on December 18, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198993) 170 additions and 2 deletions in 3 files</sub><br />
+
+* **[gaaclarke](https://github.com/gaaclarke)** &mdash; [et] Fix et query targets crash on root package targets and silence unknown target type warnings<br />
+  <sub>[#199009](https://github.com/flutter/flutter/pull/199009) opened on on December 18, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199009) 186 additions and 8 deletions in 6 files</sub><br />
 
