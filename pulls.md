@@ -378,8 +378,26 @@
   <sub>[#198943](https://github.com/flutter/flutter/pull/198943) opened on on December 18, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198943) 18 additions and 5 deletions in 2 files</sub><br />
 
 * **[Qinghuan Xia](https://github.com/xiaquwan1001)** &mdash; Forward wrap override in VerboseLogger<br />
-  <sub>[#198945](https://github.com/flutter/flutter/pull/198945) opened on on December 18, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198945) 29 additions and 7 deletions in 2 files</sub><br />
+  <sub>[#198945](https://github.com/flutter/flutter/pull/198945) opened on on December 18, 2026 &mdash; **Small:** [20 comments](https://github.com/flutter/flutter/pull/198945) 59 additions and 3 deletions in 2 files</sub><br />
 
 * **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Add parity tests for semantics conversion<br />
   <sub>[#198946](https://github.com/flutter/flutter/pull/198946) opened on on December 18, 2026 &mdash; **Large:** [11 comments](https://github.com/flutter/flutter/pull/198946) 683 additions and 1 deletion in 1 file</sub><br />
+
+* **[Nurullah Türkoğlu](https://github.com/nurullahturkoglu)** &mdash; [tool] Make copied framework dSYMs writable<br />
+  <sub>[#198955](https://github.com/flutter/flutter/pull/198955) opened on on December 18, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198955) 64 additions and 8 deletions in 5 files</sub><br />
+
+* **[Joelle Mahfoud](https://github.com/joellemd)** &mdash; [Impeller] Crop image shader snapshots to the geometry instead of stretching<br />
+  <sub>[#198956](https://github.com/flutter/flutter/pull/198956) opened on on December 18, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198956) 94 additions and 12 deletions in 3 files</sub><br />
+
+* **[Chirag Dhunna](https://github.com/chiragdhunna)** &mdash; [tool] Preserve escaped placeholders in custom device commands<br />
+  <sub>[#198960](https://github.com/flutter/flutter/pull/198960) opened on on December 18, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198960) 14 additions and 5 deletions in 2 files</sub><br />
+
+* **[Vasilii Novozhilov](https://github.com/aNOOBisTheGod)** &mdash; [Engine] Skip the default font lookup in ParagraphStyle::GetTextStyle<br />
+  <sub>[#198961](https://github.com/flutter/flutter/pull/198961) opened on on December 18, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198961) 29 additions and 4 deletions in 4 files</sub><br />
+
+* **[Vasilii Novozhilov](https://github.com/aNOOBisTheGod)** &mdash; Add a UI microbenchmark for building a short paragraph<br />
+  <sub>[#198963](https://github.com/flutter/flutter/pull/198963) opened on on December 18, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198963) 39 additions and 0 deletions in 2 files</sub><br />
+
+* **[Irshad](https://github.com/irshadio)** &mdash; [iOS a11y] Place accessibility scroll views in the FlutterView's coordinate space<br />
+  <sub>[#198967](https://github.com/flutter/flutter/pull/198967) opened on on December 18, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198967) 137 additions and 11 deletions in 2 files</sub><br />
 
