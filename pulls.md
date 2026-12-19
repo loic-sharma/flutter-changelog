@@ -401,3 +401,9 @@
 * **[Naman Goyal](https://github.com/NamanGoyalK)** &mdash; [flutter_tools] Regenerate localizations when ARB files are added<br />
   <sub>[#199044](https://github.com/flutter/flutter/pull/199044) opened on on December 19, 2026 &mdash; **Medium:** [3 comments](https://github.com/flutter/flutter/pull/199044) 371 additions and 11 deletions in 4 files</sub><br />
 
+* **[Mairramer](https://github.com/Mairramer)** &mdash; Report a clear error when findChildIndexCallback returns a duplicate index<br />
+  <sub>[#199048](https://github.com/flutter/flutter/pull/199048) opened on on December 19, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199048) 84 additions and 0 deletions in 2 files</sub><br />
+
+* **[Mairramer](https://github.com/Mairramer)** &mdash; Fix crash in SliverAnimatedList when re-inserting an item with the same key during exit animation<br />
+  <sub>[#199049](https://github.com/flutter/flutter/pull/199049) opened on on December 19, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199049) 135 additions and 1 deletion in 2 files</sub><br />
+
