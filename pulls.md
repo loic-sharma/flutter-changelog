@@ -395,3 +395,6 @@
 * **[gaaclarke](https://github.com/gaaclarke)** &mdash; [et] Forward arguments after -- to test executables in et test<br />
   <sub>[#198993](https://github.com/flutter/flutter/pull/198993) opened on on December 18, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198993) 170 additions and 2 deletions in 3 files</sub><br />
 
+* **[Jason Daly](https://github.com/lyceel)** &mdash; [Impeller] libImpeller: Allow null font on_release callback<br />
+  <sub>[#199033](https://github.com/flutter/flutter/pull/199033) opened on on December 19, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199033) 132 additions and 8 deletions in 2 files</sub><br />
+
