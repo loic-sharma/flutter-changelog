@@ -116,9 +116,6 @@
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [flutter_tools] Isolate wrapper git calls from inherited GIT_* env vars<br />
   <sub>[#196328](https://github.com/flutter/flutter/pull/196328) opened on on November 10, 2026 &mdash; **Medium:** [3 comments](https://github.com/flutter/flutter/pull/196328) 409 additions and 15 deletions in 11 files</sub><br />
 
-* **[Andrew Wilson](https://github.com/apwilson)** &mdash; Fix lost-wakeup deadlock in flutter::Pipeline::ProducerCommit and Consume<br />
-  <sub>[#196410](https://github.com/flutter/flutter/pull/196410) opened on on November 11, 2026 &mdash; **Small:** [14 comments](https://github.com/flutter/flutter/pull/196410) 157 additions and 14 deletions in 2 files</sub><br />
-
 * **[Jeremy Morren](https://github.com/jeremy-morren)** &mdash; Fail instead of hanging when the VM service can't start<br />
   <sub>[#196474](https://github.com/flutter/flutter/pull/196474) opened on on November 12, 2026 &mdash; **Medium:** [11 comments](https://github.com/flutter/flutter/pull/196474) 363 additions and 0 deletions in 4 files</sub><br />
 
@@ -288,7 +285,7 @@
   <sub>[#198488](https://github.com/flutter/flutter/pull/198488) opened on on December 11, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198488) 140 additions and 8 deletions in 9 files</sub><br />
 
 * **[gaaclarke](https://github.com/gaaclarke)** &mdash; [impeller] Adds FlutterContentCoords() and FlutterContentSize() for runtime shaders<br />
-  <sub>[#198490](https://github.com/flutter/flutter/pull/198490) opened on on December 11, 2026 &mdash; **Large:** [5 comments](https://github.com/flutter/flutter/pull/198490) 504 additions and 47 deletions in 24 files</sub><br />
+  <sub>[#198490](https://github.com/flutter/flutter/pull/198490) opened on on December 11, 2026 &mdash; **Large:** [10 comments](https://github.com/flutter/flutter/pull/198490) 504 additions and 47 deletions in 24 files</sub><br />
 
 * **[syed muhammad muhid](https://github.com/thenorthsolo)** &mdash; Test TableBorder borderRadius painting and keep it in scale/lerp<br />
   <sub>[#198525](https://github.com/flutter/flutter/pull/198525) opened on on December 12, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198525) 152 additions and 1 deletion in 2 files</sub><br />
@@ -392,15 +389,9 @@
 * **[Diego Vargas](https://github.com/DiegoYeyoDev)** &mdash; [macOS] Fix crash when a read-only text field's value changes with accessibility on<br />
   <sub>[#198980](https://github.com/flutter/flutter/pull/198980) opened on on December 18, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198980) 50 additions and 5 deletions in 2 files</sub><br />
 
-* **[gaaclarke](https://github.com/gaaclarke)** &mdash; [et] Default to host_debug_unopt_arm64 on arm64 macOS<br />
-  <sub>[#198989](https://github.com/flutter/flutter/pull/198989) opened on on December 18, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/198989) 72 additions and 6 deletions in 3 files</sub><br />
-
 * **[Nate Wilson](https://github.com/nate-thegrate)** &mdash; Dot shorthands for `WidgetStateProperty.fromMap()`<br />
   <sub>[#198991](https://github.com/flutter/flutter/pull/198991) opened on on December 18, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198991) 114 additions and 1 deletion in 2 files</sub><br />
 
 * **[gaaclarke](https://github.com/gaaclarke)** &mdash; [et] Forward arguments after -- to test executables in et test<br />
   <sub>[#198993](https://github.com/flutter/flutter/pull/198993) opened on on December 18, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198993) 170 additions and 2 deletions in 3 files</sub><br />
-
-* **[gaaclarke](https://github.com/gaaclarke)** &mdash; [et] Fix et query targets crash on root package targets and silence unknown target type warnings<br />
-  <sub>[#199009](https://github.com/flutter/flutter/pull/199009) opened on on December 18, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199009) 186 additions and 8 deletions in 6 files</sub><br />
 
