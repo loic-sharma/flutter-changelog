@@ -407,3 +407,6 @@
 * **[Mairramer](https://github.com/Mairramer)** &mdash; Fix crash in SliverAnimatedList when re-inserting an item with the same key during exit animation<br />
   <sub>[#199049](https://github.com/flutter/flutter/pull/199049) opened on on December 19, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199049) 135 additions and 1 deletion in 2 files</sub><br />
 
+* **[Lau Ching Jun](https://github.com/chingjun)** &mdash; [fuchsia] Register dart:io FFI native resolver in dart_runner<br />
+  <sub>[#199055](https://github.com/flutter/flutter/pull/199055) opened on on December 19, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199055) 8 additions and 0 deletions in 2 files</sub><br />
+
