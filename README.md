@@ -1890,7 +1890,7 @@
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Kate Lovett](https://github.com/Piinks), [Mairramer](https://github.com/Mairramer)</sub><br />
 
 * **[Peter Kammer](https://github.com/pjkammer)** &mdash; [cupertino_ui] Migrate ProgressiveBlur from liquid_glass<br />
-  <sub>[#13731](https://github.com/flutter/packages/pull/13731) merged on December 18, 2026 &mdash; **Large:** [41 comments](https://github.com/flutter/packages/pull/13731) over 4 weeks, 875 additions and 0 deletions in 5 files</sub><br />
+  <sub>[#13731](https://github.com/flutter/packages/pull/13731) merged on December 18, 2026 &mdash; **Large:** [42 comments](https://github.com/flutter/packages/pull/13731) over 4 weeks, 875 additions and 0 deletions in 5 files</sub><br />
   <sub>Reviewed by: [Kate Lovett](https://github.com/Piinks), [Rebar Ahmad](https://github.com/Ahmadre), [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Mohammed Al-Samarraie](https://github.com/mohamedalsamrai), [Tong Mu](https://github.com/dkwingsmt)</sub><br />
   <sub><details><summary>2 images...</summary><img width="2176" height="1440" alt="native_top_sigma18" src="https://github.com/user-attachments/assets/480178bf-25ab-4025-bfbf-81101c522d75" /><img width="2176" height="1440" alt="native_progressive_vs_uniform_sigma18" src="https://github.com/user-attachments/assets/f70cbc1b-6ba3-4c08-9c4e-51d20494f660" /></details></sub>
 
