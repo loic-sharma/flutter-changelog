@@ -105,7 +105,7 @@
   <sub>[#195849](https://github.com/flutter/flutter/pull/195849) opened on on November 3, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/195849) 99 additions and 32 deletions in 2 files</sub><br />
 
 * **[NemesisDev](https://github.com/NemesisDevX)** &mdash; [a11y] Remove pinned children pushed out of view by their SliverMainAxisGroup's end from semantics<br />
-  <sub>[#196016](https://github.com/flutter/flutter/pull/196016) opened on on November 5, 2026 &mdash; **Small:** [21 comments](https://github.com/flutter/flutter/pull/196016) 264 additions and 1 deletion in 2 files</sub><br />
+  <sub>[#196016](https://github.com/flutter/flutter/pull/196016) opened on on November 5, 2026 &mdash; **Small:** [22 comments](https://github.com/flutter/flutter/pull/196016) 264 additions and 1 deletion in 2 files</sub><br />
 
 * **[kaluli123123](https://github.com/kaluli123123)** &mdash; Continue route transition animation from current value on predictive back commit<br />
   <sub>[#196173](https://github.com/flutter/flutter/pull/196173) opened on on November 7, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/196173) 41 additions and 2 deletions in 2 files</sub><br />
@@ -333,10 +333,10 @@
   <sub>[#198833](https://github.com/flutter/flutter/pull/198833) opened on on December 16, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198833) 21 additions and 88 deletions in 4 files</sub><br />
 
 * **[Haluk Demirhan](https://github.com/ohalukdemirhan)** &mdash; [tool] Match an iOS device name with non-ASCII letters to its mDNS host name<br />
-  <sub>[#198845](https://github.com/flutter/flutter/pull/198845) opened on on December 16, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198845) 87 additions and 7 deletions in 2 files</sub><br />
+  <sub>[#198845](https://github.com/flutter/flutter/pull/198845) opened on on December 16, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/198845) 87 additions and 7 deletions in 2 files</sub><br />
 
 * **[Haluk Demirhan](https://github.com/ohalukdemirhan)** &mdash; [tool] Explain the macOS codesign failure for a PRODUCT_NAME with accented letters<br />
-  <sub>[#198851](https://github.com/flutter/flutter/pull/198851) opened on on December 16, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198851) 72 additions and 1 deletion in 2 files</sub><br />
+  <sub>[#198851](https://github.com/flutter/flutter/pull/198851) opened on on December 16, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198851) 96 additions and 1 deletion in 2 files</sub><br />
 
 * **[jjjjjjava](https://github.com/jjjjjjava)** &mdash; [Windows] Preserve coalesced pen samples in WM_POINTERUPDATE<br />
   <sub>[#198865](https://github.com/flutter/flutter/pull/198865) opened on on December 17, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198865) 145 additions and 1 deletion in 5 files</sub><br />
@@ -367,9 +367,6 @@
 
 * **[Qinghuan Xia](https://github.com/xiaquwan1001)** &mdash; Forward wrap override in VerboseLogger<br />
   <sub>[#198945](https://github.com/flutter/flutter/pull/198945) opened on on December 18, 2026 &mdash; **Small:** [20 comments](https://github.com/flutter/flutter/pull/198945) 59 additions and 3 deletions in 2 files</sub><br />
-
-* **[Chris Bracken](https://github.com/cbracken)** &mdash; iOS: Add parity tests for semantics conversion<br />
-  <sub>[#198946](https://github.com/flutter/flutter/pull/198946) opened on on December 18, 2026 &mdash; **Large:** [11 comments](https://github.com/flutter/flutter/pull/198946) 683 additions and 1 deletion in 1 file</sub><br />
 
 * **[Nurullah Türkoğlu](https://github.com/nurullahturkoglu)** &mdash; [tool] Make copied framework dSYMs writable<br />
   <sub>[#198955](https://github.com/flutter/flutter/pull/198955) opened on on December 18, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198955) 64 additions and 8 deletions in 5 files</sub><br />
@@ -409,4 +406,7 @@
 
 * **[Lorena Cimpean](https://github.com/lorenacimpean)** &mdash; Dispose image that resolves after OneFrameImageStreamCompleter is disposed<br />
   <sub>[#199087](https://github.com/flutter/flutter/pull/199087) opened on on December 20, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199087) 32 additions and 1 deletion in 2 files</sub><br />
+
+* **[Raymund Lew](https://github.com/18thletter)** &mdash; [web] Copy skwasm's read-back bytes in a synchronous helper<br />
+  <sub>[#199096](https://github.com/flutter/flutter/pull/199096) opened on on December 20, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199096) 42 additions and 17 deletions in 4 files</sub><br />
 
