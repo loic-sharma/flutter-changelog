@@ -236,8 +236,8 @@
 * **[Andrew Beresford](https://github.com/beezly)** &mdash; [Impeller] Use host-cached memory for decodes that convert color spaces<br />
   <sub>[#198008](https://github.com/flutter/flutter/pull/198008) opened on on December 6, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/198008) 80 additions and 4 deletions in 3 files</sub><br />
 
-* **[Anas Saifi](https://github.com/anazr9)** &mdash; Add findChildIndexCallback to AnimatedList and AnimatedGrid<br />
-  <sub>[#198014](https://github.com/flutter/flutter/pull/198014) opened on on December 6, 2026 &mdash; **Large:** [12 comments](https://github.com/flutter/flutter/pull/198014) 555 additions and 0 deletions in 3 files</sub><br />
+* **[Anas Saifi](https://github.com/anazr9)** &mdash; Keep item State in AnimatedList and AnimatedGrid on insert and remove<br />
+  <sub>[#198014](https://github.com/flutter/flutter/pull/198014) opened on on December 6, 2026 &mdash; **Extra large:** [16 comments](https://github.com/flutter/flutter/pull/198014) 1877 additions and 11 deletions in 3 files</sub><br />
 
 * **[RickWhiteley-eng](https://github.com/RickWhiteley-eng)** &mdash; [Windows] Report obscured text fields as protected (IsPassword) to screen readers<br />
   <sub>[#198022](https://github.com/flutter/flutter/pull/198022) opened on on December 6, 2026 &mdash; **Small:** [10 comments](https://github.com/flutter/flutter/pull/198022) 34 additions and 0 deletions in 2 files</sub><br />
@@ -409,4 +409,7 @@
 
 * **[Sasha Denisov](https://github.com/DenisovAV)** &mdash; Do not make a node an accessibility element for a system action alone<br />
   <sub>[#199058](https://github.com/flutter/flutter/pull/199058) opened on on December 19, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199058) 67 additions and 3 deletions in 3 files</sub><br />
+
+* **[Lorena Cimpean](https://github.com/lorenacimpean)** &mdash; Dispose image that resolves after OneFrameImageStreamCompleter is disposed<br />
+  <sub>[#199087](https://github.com/flutter/flutter/pull/199087) opened on on December 20, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199087) 32 additions and 1 deletion in 2 files</sub><br />
 
