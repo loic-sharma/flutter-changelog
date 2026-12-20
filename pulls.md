@@ -273,7 +273,7 @@
   <sub>[#198406](https://github.com/flutter/flutter/pull/198406) opened on on December 11, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/198406) 90 additions and 1 deletion in 2 files</sub><br />
 
 * **[Nidhish K K](https://github.com/nidhishkk)** &mdash; Fix uniform array slot indexing<br />
-  <sub>[#198428](https://github.com/flutter/flutter/pull/198428) opened on on December 11, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198428) 53 additions and 4 deletions in 2 files</sub><br />
+  <sub>[#198428](https://github.com/flutter/flutter/pull/198428) opened on on December 11, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198428) 20 additions and 4 deletions in 2 files</sub><br />
 
 * **[Sasha Denisov](https://github.com/DenisovAV)** &mdash; Fix KeyEvent.deviceType always reporting keyboard<br />
   <sub>[#198446](https://github.com/flutter/flutter/pull/198446) opened on on December 11, 2026 &mdash; **Medium:** [6 comments](https://github.com/flutter/flutter/pull/198446) 336 additions and 28 deletions in 11 files</sub><br />
@@ -402,13 +402,10 @@
   <sub>[#199044](https://github.com/flutter/flutter/pull/199044) opened on on December 19, 2026 &mdash; **Medium:** [3 comments](https://github.com/flutter/flutter/pull/199044) 371 additions and 11 deletions in 4 files</sub><br />
 
 * **[Mairramer](https://github.com/Mairramer)** &mdash; Report a clear error when findChildIndexCallback returns a duplicate index<br />
-  <sub>[#199048](https://github.com/flutter/flutter/pull/199048) opened on on December 19, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199048) 84 additions and 0 deletions in 2 files</sub><br />
+  <sub>[#199048](https://github.com/flutter/flutter/pull/199048) opened on on December 19, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199048) 87 additions and 0 deletions in 2 files</sub><br />
 
-* **[Mairramer](https://github.com/Mairramer)** &mdash; Fix crash in SliverAnimatedList when re-inserting an item with the same key during exit animation<br />
-  <sub>[#199049](https://github.com/flutter/flutter/pull/199049) opened on on December 19, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199049) 135 additions and 1 deletion in 2 files</sub><br />
-
-* **[Sasha Denisov](https://github.com/DenisovAV)** &mdash; Do not make a node an accessibility element for a system action alone<br />
-  <sub>[#199058](https://github.com/flutter/flutter/pull/199058) opened on on December 19, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199058) 67 additions and 3 deletions in 3 files</sub><br />
+* **[Sasha Denisov](https://github.com/DenisovAV)** &mdash; Do not make a node an accessibility element for the focus action alone<br />
+  <sub>[#199058](https://github.com/flutter/flutter/pull/199058) opened on on December 19, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199058) 88 additions and 3 deletions in 3 files</sub><br />
 
 * **[Lorena Cimpean](https://github.com/lorenacimpean)** &mdash; Dispose image that resolves after OneFrameImageStreamCompleter is disposed<br />
   <sub>[#199087](https://github.com/flutter/flutter/pull/199087) opened on on December 20, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199087) 32 additions and 1 deletion in 2 files</sub><br />
