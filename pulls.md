@@ -57,7 +57,7 @@
   <sub>[#193398](https://github.com/flutter/flutter/pull/193398) opened on on September 26, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/193398) 18 additions and 0 deletions in 1 file</sub><br />
 
 * **[Philipp Bauer](https://github.com/ciriousjoker)** &mdash; [Android] Exclude allocation padding when drawing image textures<br />
-  <sub>[#193446](https://github.com/flutter/flutter/pull/193446) opened on on September 28, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/193446) 271 additions and 8 deletions in 15 files</sub><br />
+  <sub>[#193446](https://github.com/flutter/flutter/pull/193446) opened on on September 28, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/193446) 271 additions and 8 deletions in 15 files</sub><br />
 
 * **[Gray Mackall](https://github.com/gmackall)** &mdash; Add wiki page on capturing Flutter startup traces on Android with Perfetto<br />
   <sub>[#193679](https://github.com/flutter/flutter/pull/193679) opened on on October 1, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/193679) 96 additions and 1 deletion in 3 files</sub><br />
@@ -206,8 +206,8 @@
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix live test binding dropping pointer cancel on route push<br />
   <sub>[#197689](https://github.com/flutter/flutter/pull/197689) opened on on December 1, 2026 &mdash; **Medium:** [16 comments](https://github.com/flutter/flutter/pull/197689) 384 additions and 37 deletions in 2 files</sub><br />
 
-* **[Diego Vargas](https://github.com/DiegoYeyoDev)** &mdash; Fix-115361: Appbar pinned and floating behavior when scrolling with scrollbar<br />
-  <sub>[#197727](https://github.com/flutter/flutter/pull/197727) opened on on December 1, 2026 &mdash; **Large:** [7 comments](https://github.com/flutter/flutter/pull/197727) 780 additions and 26 deletions in 3 files</sub><br />
+* **[Diego Vargas](https://github.com/DiegoYeyoDev)** &mdash; Appbar pinned and floating behavior when scrolling with scrollbar<br />
+  <sub>[#197727](https://github.com/flutter/flutter/pull/197727) opened on on December 1, 2026 &mdash; **Large:** [12 comments](https://github.com/flutter/flutter/pull/197727) 780 additions and 26 deletions in 3 files</sub><br />
 
 * **[Andrew Wilson](https://github.com/apwilson)** &mdash; [fuchsia] Fix use-after-free in VsyncWaiter callback during shutdown<br />
   <sub>[#197749](https://github.com/flutter/flutter/pull/197749) opened on on December 2, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197749) 97 additions and 37 deletions in 3 files</sub><br />
@@ -299,9 +299,6 @@
 * **[Muhammad Siraj M M](https://github.com/SirajMM)** &mdash; Explain which Navigator.pop call removed the last route<br />
   <sub>[#198605](https://github.com/flutter/flutter/pull/198605) opened on on December 14, 2026 &mdash; **Medium:** [16 comments](https://github.com/flutter/flutter/pull/198605) 338 additions and 1 deletion in 2 files</sub><br />
 
-* **[Andrew Marshall](https://github.com/planetmarshall)** &mdash; Enable previously disabled image filter tests in dart for impeller<br />
-  <sub>[#198636](https://github.com/flutter/flutter/pull/198636) opened on on December 14, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198636) 0 additions and 20 deletions in 1 file</sub><br />
-
 * **[Lau Ching Jun](https://github.com/chingjun)** &mdash; Remove the post-checkout and post-merge hooks<br />
   <sub>[#198668](https://github.com/flutter/flutter/pull/198668) opened on on December 15, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198668) 0 additions and 169 deletions in 7 files</sub><br />
 
@@ -368,9 +365,6 @@
 * **[Nurullah Türkoğlu](https://github.com/nurullahturkoglu)** &mdash; [tool] Make copied framework dSYMs writable<br />
   <sub>[#198955](https://github.com/flutter/flutter/pull/198955) opened on on December 18, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198955) 64 additions and 8 deletions in 5 files</sub><br />
 
-* **[Joelle Mahfoud](https://github.com/joellemd)** &mdash; [Impeller] Crop image shader snapshots to the geometry instead of stretching<br />
-  <sub>[#198956](https://github.com/flutter/flutter/pull/198956) opened on on December 18, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198956) 94 additions and 12 deletions in 3 files</sub><br />
-
 * **[Chirag Dhunna](https://github.com/chiragdhunna)** &mdash; [tool] Preserve escaped placeholders in custom device commands<br />
   <sub>[#198960](https://github.com/flutter/flutter/pull/198960) opened on on December 18, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198960) 14 additions and 5 deletions in 2 files</sub><br />
 
@@ -386,11 +380,8 @@
 * **[Nate Wilson](https://github.com/nate-thegrate)** &mdash; Dot shorthands for `WidgetStateProperty.fromMap()`<br />
   <sub>[#198991](https://github.com/flutter/flutter/pull/198991) opened on on December 18, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198991) 114 additions and 1 deletion in 2 files</sub><br />
 
-* **[gaaclarke](https://github.com/gaaclarke)** &mdash; [et] Forward arguments after -- to test executables in et test<br />
-  <sub>[#198993](https://github.com/flutter/flutter/pull/198993) opened on on December 18, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198993) 170 additions and 2 deletions in 3 files</sub><br />
-
 * **[Jason Daly](https://github.com/lyceel)** &mdash; [Impeller] libImpeller: Allow null font on_release callback<br />
-  <sub>[#199033](https://github.com/flutter/flutter/pull/199033) opened on on December 19, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/199033) 132 additions and 8 deletions in 2 files</sub><br />
+  <sub>[#199033](https://github.com/flutter/flutter/pull/199033) opened on on December 19, 2026 &mdash; **Small:** [10 comments](https://github.com/flutter/flutter/pull/199033) 132 additions and 8 deletions in 2 files</sub><br />
 
 * **[Naman Goyal](https://github.com/NamanGoyalK)** &mdash; [flutter_tools] Regenerate localizations when ARB files are added<br />
   <sub>[#199044](https://github.com/flutter/flutter/pull/199044) opened on on December 19, 2026 &mdash; **Medium:** [3 comments](https://github.com/flutter/flutter/pull/199044) 371 additions and 11 deletions in 4 files</sub><br />
@@ -407,12 +398,6 @@
 * **[Raymund Lew](https://github.com/18thletter)** &mdash; [web] Fix skwasm's Image.toByteData allocating an object per byte<br />
   <sub>[#199096](https://github.com/flutter/flutter/pull/199096) opened on on December 20, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199096) 42 additions and 17 deletions in 4 files</sub><br />
 
-* **[Giovani Lobato](https://github.com/thize)** &mdash; Fix renderable_state_flags bitmask truncation in ContainerLayer::PrerollChildren<br />
-  <sub>[#199099](https://github.com/flutter/flutter/pull/199099) opened on on December 20, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199099) 76 additions and 3 deletions in 4 files</sub><br />
-
-* **[Giovani Lobato](https://github.com/thize)** &mdash; Fix Paint.strokeMiterLimit getter missing default offset<br />
-  <sub>[#199100](https://github.com/flutter/flutter/pull/199100) opened on on December 20, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199100) 26 additions and 1 deletion in 2 files</sub><br />
-
 * **[Santhosh D](https://github.com/Santhosh-x23)** &mdash; [gen_l10n] Do not double a quote pair that sits next to a quoted section<br />
   <sub>[#199105](https://github.com/flutter/flutter/pull/199105) opened on on December 21, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199105) 18 additions and 1 deletion in 2 files</sub><br />
 
@@ -422,6 +407,15 @@
 * **[Robotcell](https://github.com/Robotcell)** &mdash; docs: remove duplicated word in The-Engine-architecture.md<br />
   <sub>[#199112](https://github.com/flutter/flutter/pull/199112) opened on on December 21, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199112) 1 addition and 1 deletion in 1 file</sub><br />
 
-* **[Robotcell](https://github.com/Robotcell)** &mdash; docs: fix typo in platform_isolate_manager.cc comment<br />
-  <sub>[#199113](https://github.com/flutter/flutter/pull/199113) opened on on December 21, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199113) 1 addition and 1 deletion in 1 file</sub><br />
+* **[Jeongbin Park](https://github.com/pjb7687)** &mdash; [Windows] Fix Hangul syllables lost when the Korean IME overlaps compositions<br />
+  <sub>[#199117](https://github.com/flutter/flutter/pull/199117) opened on on December 21, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199117) 159 additions and 0 deletions in 3 files</sub><br />
+
+* **[Mouad Debbar](https://github.com/mdebbar)** &mdash; [web] Fix Skwasm crash when WebGL2 context is lost<br />
+  <sub>[#199124](https://github.com/flutter/flutter/pull/199124) opened on on December 21, 2026 &mdash; **Medium:** [5 comments](https://github.com/flutter/flutter/pull/199124) 307 additions and 39 deletions in 8 files</sub><br />
+
+* **[Claniel](https://github.com/Claniel)** &mdash; Fix ScrollController.toString crash before the position is laid out<br />
+  <sub>[#199133](https://github.com/flutter/flutter/pull/199133) opened on on December 21, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199133) 64 additions and 1 deletion in 2 files</sub><br />
+
+* **[Trevor Davis](https://github.com/T-Davis)** &mdash; [web] Reuse the flutter-js Trusted Types policy across loads<br />
+  <sub>[#199136](https://github.com/flutter/flutter/pull/199136) opened on on December 21, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199136) 121 additions and 1 deletion in 2 files</sub><br />
 
