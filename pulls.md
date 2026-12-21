@@ -335,9 +335,6 @@
 * **[Haluk Demirhan](https://github.com/ohalukdemirhan)** &mdash; [tool] Match an iOS device name with non-ASCII letters to its mDNS host name<br />
   <sub>[#198845](https://github.com/flutter/flutter/pull/198845) opened on on December 16, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/198845) 87 additions and 7 deletions in 2 files</sub><br />
 
-* **[Haluk Demirhan](https://github.com/ohalukdemirhan)** &mdash; [tool] Explain the macOS codesign failure for a PRODUCT_NAME with accented letters<br />
-  <sub>[#198851](https://github.com/flutter/flutter/pull/198851) opened on on December 16, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198851) 96 additions and 1 deletion in 2 files</sub><br />
-
 * **[jjjjjjava](https://github.com/jjjjjjava)** &mdash; [Windows] Preserve coalesced pen samples in WM_POINTERUPDATE<br />
   <sub>[#198865](https://github.com/flutter/flutter/pull/198865) opened on on December 17, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198865) 145 additions and 1 deletion in 5 files</sub><br />
 
@@ -407,6 +404,12 @@
 * **[Lorena Cimpean](https://github.com/lorenacimpean)** &mdash; Dispose image that resolves after OneFrameImageStreamCompleter is disposed<br />
   <sub>[#199087](https://github.com/flutter/flutter/pull/199087) opened on on December 20, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199087) 32 additions and 1 deletion in 2 files</sub><br />
 
-* **[Raymund Lew](https://github.com/18thletter)** &mdash; [web] Copy skwasm's read-back bytes in a synchronous helper<br />
-  <sub>[#199096](https://github.com/flutter/flutter/pull/199096) opened on on December 20, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199096) 42 additions and 17 deletions in 4 files</sub><br />
+* **[Raymund Lew](https://github.com/18thletter)** &mdash; [web] Fix skwasm's Image.toByteData allocating an object per byte<br />
+  <sub>[#199096](https://github.com/flutter/flutter/pull/199096) opened on on December 20, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199096) 42 additions and 17 deletions in 4 files</sub><br />
+
+* **[Giovani Lobato](https://github.com/thize)** &mdash; Fix renderable_state_flags bitmask truncation in ContainerLayer::PrerollChildren<br />
+  <sub>[#199099](https://github.com/flutter/flutter/pull/199099) opened on on December 20, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199099) 39 additions and 1 deletion in 2 files</sub><br />
+
+* **[Giovani Lobato](https://github.com/thize)** &mdash; Fix Paint.strokeMiterLimit getter missing default offset<br />
+  <sub>[#199100](https://github.com/flutter/flutter/pull/199100) opened on on December 20, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199100) 8 additions and 1 deletion in 2 files</sub><br />
 
