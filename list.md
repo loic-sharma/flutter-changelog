@@ -1342,9 +1342,18 @@
 
 ## flutter/packages
 
+### December 19, 2026 to December 25, 2026
+
+1 commits.
+
+* **[stuartmorgan](https://github.com/stuartmorgan)** &mdash; [file_selector] Convert implementation to Kotlin
+  <sub>[#13953](https://github.com/flutter/packages/pull/13953) merged on December 21, 2026 &mdash; **Large:** [3 comments](https://github.com/flutter/packages/pull/13953) over 1 week, 618 additions and 768 deletions in 11 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Matt Boetger](https://github.com/mboetger)</sub>
+
 ### December 12, 2026 to December 18, 2026
 
-53 commits.
+<details>
+<summary>53 commits...</summary>
 
 * **[Mayur Jain](https://github.com/mjdeveloper1995)** &mdash; [go_router] Document how refreshListenable re-runs redirects
   <sub>[#13856](https://github.com/flutter/packages/pull/13856) merged on December 17, 2026 &mdash; **Small:** [22 comments](https://github.com/flutter/packages/pull/13856) over 2 weeks, 88 additions and 0 deletions in 3 files</sub>
@@ -1560,6 +1569,8 @@
 * **[Mairramer](https://github.com/Mairramer)** &mdash; [camera_avfoundation] Remove VideoStabilizationMode.values and ImageFileFormat.values usage
   <sub>[#13825](https://github.com/flutter/packages/pull/13825) merged on December 14, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/packages/pull/13825) over 1 week, 12 additions and 2 deletions in 2 files</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [hellohuanlin](https://github.com/hellohuanlin)</sub>
+
+</details>
 
 ### December 5, 2026 to December 11, 2026
 

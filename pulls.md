@@ -321,7 +321,7 @@
   <sub>[#198792](https://github.com/flutter/flutter/pull/198792) opened on on December 16, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198792) 268 additions and 17 deletions in 5 files</sub><br />
 
 * **[DD20-dai](https://github.com/DD20-dai)** &mdash; [iOS] Keep VoiceOver focus inside the scrolling list when a child is removed<br />
-  <sub>[#198815](https://github.com/flutter/flutter/pull/198815) opened on on December 16, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198815) 221 additions and 1 deletion in 3 files</sub><br />
+  <sub>[#198815](https://github.com/flutter/flutter/pull/198815) opened on on December 16, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198815) 221 additions and 1 deletion in 3 files</sub><br />
 
 * **[Oleksandr Tykhorskyi](https://github.com/tihorskiialeks)** &mdash; Document FractionallySizedBox behavior in Row and Column<br />
   <sub>[#198821](https://github.com/flutter/flutter/pull/198821) opened on on December 16, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198821) 45 additions and 0 deletions in 1 file</sub><br />
@@ -408,8 +408,14 @@
   <sub>[#199096](https://github.com/flutter/flutter/pull/199096) opened on on December 20, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199096) 42 additions and 17 deletions in 4 files</sub><br />
 
 * **[Giovani Lobato](https://github.com/thize)** &mdash; Fix renderable_state_flags bitmask truncation in ContainerLayer::PrerollChildren<br />
-  <sub>[#199099](https://github.com/flutter/flutter/pull/199099) opened on on December 20, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199099) 39 additions and 1 deletion in 2 files</sub><br />
+  <sub>[#199099](https://github.com/flutter/flutter/pull/199099) opened on on December 20, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199099) 76 additions and 3 deletions in 4 files</sub><br />
 
 * **[Giovani Lobato](https://github.com/thize)** &mdash; Fix Paint.strokeMiterLimit getter missing default offset<br />
-  <sub>[#199100](https://github.com/flutter/flutter/pull/199100) opened on on December 20, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199100) 8 additions and 1 deletion in 2 files</sub><br />
+  <sub>[#199100](https://github.com/flutter/flutter/pull/199100) opened on on December 20, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199100) 26 additions and 1 deletion in 2 files</sub><br />
+
+* **[Santhosh D](https://github.com/Santhosh-x23)** &mdash; [gen_l10n] Do not double a quote pair that sits next to a quoted section<br />
+  <sub>[#199105](https://github.com/flutter/flutter/pull/199105) opened on on December 21, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199105) 18 additions and 1 deletion in 2 files</sub><br />
+
+* **[Satya Prakash](https://github.com/saty-a)** &mdash; Add TableCell.columnSpan so a table cell can span multiple columns<br />
+  <sub>[#199106](https://github.com/flutter/flutter/pull/199106) opened on on December 21, 2026 &mdash; **Large:** [0 comments](https://github.com/flutter/flutter/pull/199106) 590 additions and 166 deletions in 3 files</sub><br />
 
