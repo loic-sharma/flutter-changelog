@@ -569,7 +569,7 @@
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Lau Ching Jun](https://github.com/chingjun), [Daco Harkes](https://github.com/dcharkes)</sub><br />
 
 * **[Lau Ching Jun](https://github.com/chingjun)** &mdash; [fuchsia] Register dart:io FFI native resolver in dart_runner<br />
-  <sub>[#199055](https://github.com/flutter/flutter/pull/199055) merged on December 19, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199055) over 3 hours, 8 additions and 0 deletions in 2 files</sub><br />
+  <sub>[#199055](https://github.com/flutter/flutter/pull/199055) merged on December 19, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199055) over 3 hours, 8 additions and 0 deletions in 2 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Gray Mackall](https://github.com/gmackall)</sub><br />
 
 * **[Lau Ching Jun](https://github.com/chingjun)** &mdash; Report web unit and widget test results to LUCI ResultDB<br />

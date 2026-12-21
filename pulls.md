@@ -150,7 +150,7 @@
   <sub>[#196868](https://github.com/flutter/flutter/pull/196868) opened on on November 18, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/196868) 155 additions and 14 deletions in 2 files</sub><br />
 
 * **[matasb-google](https://github.com/matasb-google)** &mdash; [Android] Yield one VSync to ViewRootImpl traversal after first Flutter frame<br />
-  <sub>[#196890](https://github.com/flutter/flutter/pull/196890) opened on on November 18, 2026 &mdash; **Large:** [23 comments](https://github.com/flutter/flutter/pull/196890) 797 additions and 5 deletions in 14 files</sub><br />
+  <sub>[#196890](https://github.com/flutter/flutter/pull/196890) opened on on November 18, 2026 &mdash; **Large:** [24 comments](https://github.com/flutter/flutter/pull/196890) 797 additions and 5 deletions in 14 files</sub><br />
 
 * **[minwoo0708](https://github.com/minwoo0708)** &mdash; Clarify AccessibilityFeatures.reduceMotion and disableAnimations docs<br />
   <sub>[#196954](https://github.com/flutter/flutter/pull/196954) opened on on November 19, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/196954) 38 additions and 1 deletion in 1 file</sub><br />
@@ -418,4 +418,10 @@
 
 * **[Satya Prakash](https://github.com/saty-a)** &mdash; Add TableCell.columnSpan so a table cell can span multiple columns<br />
   <sub>[#199106](https://github.com/flutter/flutter/pull/199106) opened on on December 21, 2026 &mdash; **Large:** [0 comments](https://github.com/flutter/flutter/pull/199106) 590 additions and 166 deletions in 3 files</sub><br />
+
+* **[Robotcell](https://github.com/Robotcell)** &mdash; docs: remove duplicated word in The-Engine-architecture.md<br />
+  <sub>[#199112](https://github.com/flutter/flutter/pull/199112) opened on on December 21, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199112) 1 addition and 1 deletion in 1 file</sub><br />
+
+* **[Robotcell](https://github.com/Robotcell)** &mdash; docs: fix typo in platform_isolate_manager.cc comment<br />
+  <sub>[#199113](https://github.com/flutter/flutter/pull/199113) opened on on December 21, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199113) 1 addition and 1 deletion in 1 file</sub><br />
 
