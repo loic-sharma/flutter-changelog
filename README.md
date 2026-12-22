@@ -4,7 +4,7 @@
 
 ### December 19, 2026 to December 25, 2026
 
-3 commits.
+4 commits.
 
 * **[Jim Graham](https://github.com/flar)** &mdash; Fix expected copyright header in test for Dart generated code<br />
   <sub>[#199141](https://github.com/flutter/flutter/pull/199141) merged on December 21, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199141) over 37 minutes, 1 addition and 1 deletion in 1 file</sub><br />
@@ -13,6 +13,10 @@
 * **[gaaclarke](https://github.com/gaaclarke)** &mdash; [et] Forward arguments after -- to test executables in et test<br />
   <sub>[#198993](https://github.com/flutter/flutter/pull/198993) merged on December 21, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198993) over 2 days, 170 additions and 2 deletions in 3 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [b-luk](https://github.com/b-luk)</sub><br />
+
+* **[Andy Wolff](https://github.com/andywolff)** &mdash; [Impeller] Make DeviceBufferVK::OnGetContents lock-free with atomic mapped pointer<br />
+  <sub>[#199140](https://github.com/flutter/flutter/pull/199140) merged on December 22, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/199140) over 19 hours, 19 additions and 17 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke)</sub><br />
 
 * **[flutteractionsbot](https://github.com/flutteractionsbot)** &mdash; Sync CHANGELOG.md from stable<br />
   <sub>[#199142](https://github.com/flutter/flutter/pull/199142) merged on December 21, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199142) over 55 minutes, 6 additions and 1 deletion in 1 file</sub><br />
@@ -33,7 +37,7 @@
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Kate Lovett](https://github.com/Piinks)</sub><br />
 
 * **[Andy Wolff](https://github.com/andywolff)** &mdash; Sweep live VMA resources on ContextVK destruction so surviving isolates cannot pin Vulkan devices<br />
-  <sub>[#197345](https://github.com/flutter/flutter/pull/197345) merged on December 18, 2026 &mdash; **Large:** [30 comments](https://github.com/flutter/flutter/pull/197345) over 3 weeks, 1267 additions and 148 deletions in 25 files</sub><br />
+  <sub>[#197345](https://github.com/flutter/flutter/pull/197345) merged on December 18, 2026 &mdash; **Large:** [31 comments](https://github.com/flutter/flutter/pull/197345) over 3 weeks, 1267 additions and 148 deletions in 25 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke)</sub><br />
 
 * **[Ikki Nishihara](https://github.com/haranishi)** &mdash; Fix system back dispatch with RouterConfig<br />
@@ -1363,7 +1367,7 @@
 
 ### December 19, 2026 to December 25, 2026
 
-3 commits.
+4 commits.
 
 * **[Jakub Homlala](https://github.com/jhomlala)** &mdash; [cupertino_ui] Expose disabled state to semantics for CupertinoSlider<br />
   <sub>[#13615](https://github.com/flutter/packages/pull/13615) merged on December 21, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/packages/pull/13615) over 1 month, 37 additions and 4 deletions in 3 files</sub><br />
@@ -1376,6 +1380,10 @@
 * **[stuartmorgan](https://github.com/stuartmorgan)** &mdash; [vector_graphics_compiler] Support xml 7.2.0<br />
   <sub>[#14061](https://github.com/flutter/packages/pull/14061) merged on December 21, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/packages/pull/14061) over 6 days, 8 additions and 4 deletions in 2 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke), [Jim Graham](https://github.com/flar)</sub><br />
+
+* **[engine-flutter-autoroll](https://github.com/engine-flutter-autoroll)** &mdash; Roll Flutter (stable) from 493b58a7f990 to fd84ba6db81a (7 revisions)<br />
+  <sub>[#14127](https://github.com/flutter/packages/pull/14127) merged on December 22, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/packages/pull/14127) over 52 minutes, 1 addition and 1 deletion in 1 file</sub><br />
+  <sub>Reviewed by: [Flutter GitHub Bot](https://github.com/fluttergithubbot)</sub><br />
 
 ### December 12, 2026 to December 18, 2026
 
@@ -1755,7 +1763,7 @@
 
 ### December 19, 2026 to December 25, 2026
 
-6 commits.
+7 commits.
 
 * **[Jess K](https://github.com/jesskuras)** &mdash; Refresh DevTools deep links validator and deep-linking docs<br />
   <sub>[#14149](https://github.com/flutter/website/pull/14149) merged on December 21, 2026 &mdash; **Large:** [19 comments](https://github.com/flutter/website/pull/14149) over 2 weeks, 723 additions and 442 deletions in 11 files</sub><br />
@@ -1772,6 +1780,10 @@
 * **[Vinit Tailor](https://github.com/vinittailor)** &mdash; [www] Enable heading anchor links on blog post pages<br />
   <sub>[#14250](https://github.com/flutter/website/pull/14250) merged on December 22, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14250) over 2 days, 47 additions and 3 deletions in 3 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Parker Lougheed](https://github.com/parlough)</sub><br />
+
+* **[Daniel Luan](https://github.com/daluan217)** &mdash; Fix removed Flutter tool flags and a removed analysis options include<br />
+  <sub>[#14275](https://github.com/flutter/website/pull/14275) merged on December 22, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14275) over 1 hour, 7 additions and 8 deletions in 3 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub><br />
 
 * **[Jess K](https://github.com/jesskuras)** &mdash; Update iOS deployment target guidance in the iOS release guide<br />
   <sub>[#14265](https://github.com/flutter/website/pull/14265) merged on December 21, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/website/pull/14265) over 1 hour, 6 additions and 3 deletions in 1 file</sub><br />

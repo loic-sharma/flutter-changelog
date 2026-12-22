@@ -204,16 +204,13 @@
   <sub>[#197689](https://github.com/flutter/flutter/pull/197689) opened on on December 1, 2026 &mdash; **Large:** [29 comments](https://github.com/flutter/flutter/pull/197689) 505 additions and 40 deletions in 2 files</sub><br />
 
 * **[Diego Vargas](https://github.com/DiegoYeyoDev)** &mdash; Appbar pinned and floating behavior when scrolling with scrollbar<br />
-  <sub>[#197727](https://github.com/flutter/flutter/pull/197727) opened on on December 1, 2026 &mdash; **Large:** [12 comments](https://github.com/flutter/flutter/pull/197727) 780 additions and 26 deletions in 3 files</sub><br />
+  <sub>[#197727](https://github.com/flutter/flutter/pull/197727) opened on on December 1, 2026 &mdash; **Large:** [19 comments](https://github.com/flutter/flutter/pull/197727) 780 additions and 26 deletions in 3 files</sub><br />
 
 * **[Andrew Wilson](https://github.com/apwilson)** &mdash; [fuchsia] Fix use-after-free in VsyncWaiter callback during shutdown<br />
   <sub>[#197749](https://github.com/flutter/flutter/pull/197749) opened on on December 2, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197749) 97 additions and 37 deletions in 3 files</sub><br />
 
 * **[seunggi](https://github.com/dfdgsdfg)** &mdash; [Impeller] Avoid overwriting in-flight HostBuffer arena on Reset allocation failure<br />
   <sub>[#197765](https://github.com/flutter/flutter/pull/197765) opened on on December 2, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/197765) 110 additions and 25 deletions in 3 files</sub><br />
-
-* **[Pavel Akhrameev](https://github.com/Akhrameev)** &mdash; [iOS] Don't apply Skia's A8 mask gamma on iOS so text weight matches UIKit<br />
-  <sub>[#197778](https://github.com/flutter/flutter/pull/197778) opened on on December 2, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197778) 7 additions and 1 deletion in 4 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix PageView jumping when viewportFraction changes during a fling<br />
   <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [34 comments](https://github.com/flutter/flutter/pull/197920) 942 additions and 5 deletions in 2 files</sub><br />
@@ -300,7 +297,7 @@
   <sub>[#198668](https://github.com/flutter/flutter/pull/198668) opened on on December 15, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198668) 0 additions and 169 deletions in 7 files</sub><br />
 
 * **[yexuan-henryye](https://github.com/yexuan910812)** &mdash; [web] Retire Skwasm context loss callbacks with their canvases<br />
-  <sub>[#198693](https://github.com/flutter/flutter/pull/198693) opened on on December 15, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/198693) 213 additions and 13 deletions in 4 files</sub><br />
+  <sub>[#198693](https://github.com/flutter/flutter/pull/198693) opened on on December 15, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198693) 213 additions and 13 deletions in 4 files</sub><br />
 
 * **[yexuan-henryye](https://github.com/yexuan910812)** &mdash; [web] Skip obsolete scenes waiting for a Skwasm surface<br />
   <sub>[#198694](https://github.com/flutter/flutter/pull/198694) opened on on December 15, 2026 &mdash; **Medium:** [9 comments](https://github.com/flutter/flutter/pull/198694) 303 additions and 41 deletions in 7 files</sub><br />
@@ -363,7 +360,7 @@
   <sub>[#198955](https://github.com/flutter/flutter/pull/198955) opened on on December 18, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198955) 64 additions and 8 deletions in 5 files</sub><br />
 
 * **[Chirag Dhunna](https://github.com/chiragdhunna)** &mdash; [tool] Preserve escaped placeholders in custom device commands<br />
-  <sub>[#198960](https://github.com/flutter/flutter/pull/198960) opened on on December 18, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198960) 14 additions and 5 deletions in 2 files</sub><br />
+  <sub>[#198960](https://github.com/flutter/flutter/pull/198960) opened on on December 18, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198960) 28 additions and 9 deletions in 2 files</sub><br />
 
 * **[Vasilii Novozhilov](https://github.com/aNOOBisTheGod)** &mdash; [Engine] Skip the default font lookup in ParagraphStyle::GetTextStyle<br />
   <sub>[#198961](https://github.com/flutter/flutter/pull/198961) opened on on December 18, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198961) 29 additions and 4 deletions in 4 files</sub><br />
@@ -375,7 +372,7 @@
   <sub>[#198980](https://github.com/flutter/flutter/pull/198980) opened on on December 18, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198980) 50 additions and 5 deletions in 2 files</sub><br />
 
 * **[Nate Wilson](https://github.com/nate-thegrate)** &mdash; Dot shorthands for `WidgetStateProperty.fromMap()`<br />
-  <sub>[#198991](https://github.com/flutter/flutter/pull/198991) opened on on December 18, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198991) 114 additions and 1 deletion in 2 files</sub><br />
+  <sub>[#198991](https://github.com/flutter/flutter/pull/198991) opened on on December 18, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198991) 116 additions and 1 deletion in 2 files</sub><br />
 
 * **[Jason Daly](https://github.com/lyceel)** &mdash; [Impeller] libImpeller: Allow null font on_release callback<br />
   <sub>[#199033](https://github.com/flutter/flutter/pull/199033) opened on on December 19, 2026 &mdash; **Small:** [10 comments](https://github.com/flutter/flutter/pull/199033) 132 additions and 8 deletions in 2 files</sub><br />
@@ -435,5 +432,17 @@
   <sub>[#199169](https://github.com/flutter/flutter/pull/199169) opened on on December 22, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/199169) 62 additions and 5 deletions in 4 files</sub><br />
 
 * **[Justin White](https://github.com/Jstuff36)** &mdash; Clear cached _blocksPreviousSibling on dirty ancestors in markNeedsUpdate<br />
-  <sub>[#199186](https://github.com/flutter/flutter/pull/199186) opened on on December 22, 2026 &mdash; **Medium:** [2 comments](https://github.com/flutter/flutter/pull/199186) 320 additions and 0 deletions in 2 files</sub><br />
+  <sub>[#199186](https://github.com/flutter/flutter/pull/199186) opened on on December 22, 2026 &mdash; **Medium:** [3 comments](https://github.com/flutter/flutter/pull/199186) 320 additions and 0 deletions in 2 files</sub><br />
+
+* **[Ibrar Ahmad](https://github.com/IbrarIlyas)** &mdash; Mark inferred selection edge updates as synthesized<br />
+  <sub>[#199189](https://github.com/flutter/flutter/pull/199189) opened on on December 22, 2026 &mdash; **Large:** [4 comments](https://github.com/flutter/flutter/pull/199189) 811 additions and 30 deletions in 5 files</sub><br />
+
+* **[dani](https://github.com/Dan-Crane)** &mdash; [web] Start AppLifecycleState as hidden when the page is loaded hidden<br />
+  <sub>[#199195](https://github.com/flutter/flutter/pull/199195) opened on on December 22, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199195) 74 additions and 0 deletions in 2 files</sub><br />
+
+* **[danielleon-cmd](https://github.com/danielleon-cmd)** &mdash; Fix TextInput keeping a closed page's text field in memory<br />
+  <sub>[#199198](https://github.com/flutter/flutter/pull/199198) opened on on December 22, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199198) 71 additions and 4 deletions in 2 files</sub><br />
+
+* **[Larsson](https://github.com/daf-ep)** &mdash; [tool] Don't copy a plugin's build dir into itself when copying it for SwiftPM<br />
+  <sub>[#199205](https://github.com/flutter/flutter/pull/199205) opened on on December 22, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/199205) 74 additions and 1 deletion in 2 files</sub><br />
 
