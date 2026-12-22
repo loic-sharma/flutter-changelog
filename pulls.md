@@ -56,9 +56,6 @@
 * **[Arno Victor](https://github.com/arnodorian1337)** &mdash; [security test] Validate LUCI commit pinning<br />
   <sub>[#193398](https://github.com/flutter/flutter/pull/193398) opened on on September 26, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/193398) 18 additions and 0 deletions in 1 file</sub><br />
 
-* **[Philipp Bauer](https://github.com/ciriousjoker)** &mdash; [Android] Exclude allocation padding when drawing image textures<br />
-  <sub>[#193446](https://github.com/flutter/flutter/pull/193446) opened on on September 28, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/193446) 271 additions and 8 deletions in 15 files</sub><br />
-
 * **[Gray Mackall](https://github.com/gmackall)** &mdash; Add wiki page on capturing Flutter startup traces on Android with Perfetto<br />
   <sub>[#193679](https://github.com/flutter/flutter/pull/193679) opened on on October 1, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/193679) 96 additions and 1 deletion in 3 files</sub><br />
 
@@ -204,7 +201,7 @@
   <sub>[#197649](https://github.com/flutter/flutter/pull/197649) opened on on November 30, 2026 &mdash; **Small:** [20 comments](https://github.com/flutter/flutter/pull/197649) 207 additions and 15 deletions in 2 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix live test binding dropping pointer cancel on route push<br />
-  <sub>[#197689](https://github.com/flutter/flutter/pull/197689) opened on on December 1, 2026 &mdash; **Medium:** [23 comments](https://github.com/flutter/flutter/pull/197689) 384 additions and 37 deletions in 2 files</sub><br />
+  <sub>[#197689](https://github.com/flutter/flutter/pull/197689) opened on on December 1, 2026 &mdash; **Large:** [29 comments](https://github.com/flutter/flutter/pull/197689) 505 additions and 40 deletions in 2 files</sub><br />
 
 * **[Diego Vargas](https://github.com/DiegoYeyoDev)** &mdash; Appbar pinned and floating behavior when scrolling with scrollbar<br />
   <sub>[#197727](https://github.com/flutter/flutter/pull/197727) opened on on December 1, 2026 &mdash; **Large:** [12 comments](https://github.com/flutter/flutter/pull/197727) 780 additions and 26 deletions in 3 files</sub><br />
@@ -219,7 +216,7 @@
   <sub>[#197778](https://github.com/flutter/flutter/pull/197778) opened on on December 2, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197778) 7 additions and 1 deletion in 4 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix PageView jumping when viewportFraction changes during a fling<br />
-  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [30 comments](https://github.com/flutter/flutter/pull/197920) 695 additions and 5 deletions in 2 files</sub><br />
+  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [34 comments](https://github.com/flutter/flutter/pull/197920) 942 additions and 5 deletions in 2 files</sub><br />
 
 * **[wperchinumio](https://github.com/wperchinumio)** &mdash; [macOS] Keep the role and label of disabled accessibility nodes<br />
   <sub>[#197985](https://github.com/flutter/flutter/pull/197985) opened on on December 5, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197985) 110 additions and 1 deletion in 2 files</sub><br />
@@ -296,8 +293,8 @@
 * **[asci](https://github.com/asci-00)** &mdash; [Android] Fix extra caption bar padding in freeform windows<br />
   <sub>[#198593](https://github.com/flutter/flutter/pull/198593) opened on on December 14, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198593) 151 additions and 22 deletions in 3 files</sub><br />
 
-* **[Muhammad Siraj M M](https://github.com/SirajMM)** &mdash; Explain which Navigator.pop call removed the last route<br />
-  <sub>[#198605](https://github.com/flutter/flutter/pull/198605) opened on on December 14, 2026 &mdash; **Medium:** [19 comments](https://github.com/flutter/flutter/pull/198605) 338 additions and 1 deletion in 2 files</sub><br />
+* **[Muhammad Siraj M M](https://github.com/SirajMM)** &mdash; Explain which Navigator.pop or removeRoute call removed the last route<br />
+  <sub>[#198605](https://github.com/flutter/flutter/pull/198605) opened on on December 14, 2026 &mdash; **Medium:** [21 comments](https://github.com/flutter/flutter/pull/198605) 387 additions and 1 deletion in 2 files</sub><br />
 
 * **[Lau Ching Jun](https://github.com/chingjun)** &mdash; Remove the post-checkout and post-merge hooks<br />
   <sub>[#198668](https://github.com/flutter/flutter/pull/198668) opened on on December 15, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198668) 0 additions and 169 deletions in 7 files</sub><br />
@@ -420,7 +417,7 @@
   <sub>[#199136](https://github.com/flutter/flutter/pull/199136) opened on on December 21, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199136) 121 additions and 1 deletion in 2 files</sub><br />
 
 * **[Mouad Debbar](https://github.com/mdebbar)** &mdash; [web] Open the iOS keyboard on the first tap in an unfocused page<br />
-  <sub>[#199149](https://github.com/flutter/flutter/pull/199149) opened on on December 21, 2026 &mdash; **Extra large:** [2 comments](https://github.com/flutter/flutter/pull/199149) 1688 additions and 15 deletions in 5 files</sub><br />
+  <sub>[#199149](https://github.com/flutter/flutter/pull/199149) opened on on December 21, 2026 &mdash; **Extra large:** [3 comments](https://github.com/flutter/flutter/pull/199149) 1688 additions and 15 deletions in 5 files</sub><br />
 
 * **[Nate Wilson](https://github.com/nate-thegrate)** &mdash; Make `TextInputType.emailAddress` imply `autocorrect: false`<br />
   <sub>[#199151](https://github.com/flutter/flutter/pull/199151) opened on on December 21, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199151) 38 additions and 4 deletions in 2 files</sub><br />
@@ -430,4 +427,13 @@
 
 * **[Rebar Ahmad](https://github.com/Ahmadre)** &mdash; [Impeller] Keep the inverse of an affine matrix affine<br />
   <sub>[#199157](https://github.com/flutter/flutter/pull/199157) opened on on December 22, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199157) 93 additions and 4 deletions in 3 files</sub><br />
+
+* **[Kevin Moore](https://github.com/kevmoo)** &mdash; [web] Hash deferred JS/Wasm outputs into flutter_build/<hash>/<br />
+  <sub>[#199167](https://github.com/flutter/flutter/pull/199167) opened on on December 22, 2026 &mdash; **Extra large:** [3 comments](https://github.com/flutter/flutter/pull/199167) 1265 additions and 832 deletions in 8 files</sub><br />
+
+* **[Aditya Singh](https://github.com/adityasinghin01-hash)** &mdash; [Android] Return null instead of crashing when image decoding throws<br />
+  <sub>[#199169](https://github.com/flutter/flutter/pull/199169) opened on on December 22, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/199169) 62 additions and 5 deletions in 4 files</sub><br />
+
+* **[Justin White](https://github.com/Jstuff36)** &mdash; Clear cached _blocksPreviousSibling on dirty ancestors in markNeedsUpdate<br />
+  <sub>[#199186](https://github.com/flutter/flutter/pull/199186) opened on on December 22, 2026 &mdash; **Medium:** [2 comments](https://github.com/flutter/flutter/pull/199186) 320 additions and 0 deletions in 2 files</sub><br />
 
