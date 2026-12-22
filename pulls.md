@@ -204,7 +204,7 @@
   <sub>[#197689](https://github.com/flutter/flutter/pull/197689) opened on on December 1, 2026 &mdash; **Large:** [29 comments](https://github.com/flutter/flutter/pull/197689) 505 additions and 40 deletions in 2 files</sub><br />
 
 * **[Diego Vargas](https://github.com/DiegoYeyoDev)** &mdash; Appbar pinned and floating behavior when scrolling with scrollbar<br />
-  <sub>[#197727](https://github.com/flutter/flutter/pull/197727) opened on on December 1, 2026 &mdash; **Large:** [19 comments](https://github.com/flutter/flutter/pull/197727) 780 additions and 26 deletions in 3 files</sub><br />
+  <sub>[#197727](https://github.com/flutter/flutter/pull/197727) opened on on December 1, 2026 &mdash; **Large:** [20 comments](https://github.com/flutter/flutter/pull/197727) 780 additions and 26 deletions in 3 files</sub><br />
 
 * **[Andrew Wilson](https://github.com/apwilson)** &mdash; [fuchsia] Fix use-after-free in VsyncWaiter callback during shutdown<br />
   <sub>[#197749](https://github.com/flutter/flutter/pull/197749) opened on on December 2, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197749) 97 additions and 37 deletions in 3 files</sub><br />
@@ -279,7 +279,7 @@
   <sub>[#198488](https://github.com/flutter/flutter/pull/198488) opened on on December 11, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198488) 140 additions and 8 deletions in 9 files</sub><br />
 
 * **[gaaclarke](https://github.com/gaaclarke)** &mdash; [impeller] Adds FlutterContentCoords() and FlutterContentSize() for runtime shaders<br />
-  <sub>[#198490](https://github.com/flutter/flutter/pull/198490) opened on on December 11, 2026 &mdash; **Large:** [10 comments](https://github.com/flutter/flutter/pull/198490) 504 additions and 47 deletions in 24 files</sub><br />
+  <sub>[#198490](https://github.com/flutter/flutter/pull/198490) opened on on December 11, 2026 &mdash; **Large:** [16 comments](https://github.com/flutter/flutter/pull/198490) 510 additions and 47 deletions in 24 files</sub><br />
 
 * **[syed muhammad muhid](https://github.com/thenorthsolo)** &mdash; Test TableBorder borderRadius painting and keep it in scale/lerp<br />
   <sub>[#198525](https://github.com/flutter/flutter/pull/198525) opened on on December 12, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198525) 152 additions and 1 deletion in 2 files</sub><br />
@@ -414,7 +414,7 @@
   <sub>[#199136](https://github.com/flutter/flutter/pull/199136) opened on on December 21, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199136) 121 additions and 1 deletion in 2 files</sub><br />
 
 * **[Mouad Debbar](https://github.com/mdebbar)** &mdash; [web] Open the iOS keyboard on the first tap in an unfocused page<br />
-  <sub>[#199149](https://github.com/flutter/flutter/pull/199149) opened on on December 21, 2026 &mdash; **Extra large:** [3 comments](https://github.com/flutter/flutter/pull/199149) 1688 additions and 15 deletions in 5 files</sub><br />
+  <sub>[#199149](https://github.com/flutter/flutter/pull/199149) opened on on December 21, 2026 &mdash; **Large:** [3 comments](https://github.com/flutter/flutter/pull/199149) 1423 additions and 11 deletions in 5 files</sub><br />
 
 * **[Nate Wilson](https://github.com/nate-thegrate)** &mdash; Make `TextInputType.emailAddress` imply `autocorrect: false`<br />
   <sub>[#199151](https://github.com/flutter/flutter/pull/199151) opened on on December 21, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199151) 38 additions and 4 deletions in 2 files</sub><br />
@@ -423,7 +423,7 @@
   <sub>[#199156](https://github.com/flutter/flutter/pull/199156) opened on on December 22, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199156) 7 additions and 5 deletions in 2 files</sub><br />
 
 * **[Rebar Ahmad](https://github.com/Ahmadre)** &mdash; [Impeller] Keep the inverse of an affine matrix affine<br />
-  <sub>[#199157](https://github.com/flutter/flutter/pull/199157) opened on on December 22, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199157) 93 additions and 4 deletions in 3 files</sub><br />
+  <sub>[#199157](https://github.com/flutter/flutter/pull/199157) opened on on December 22, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/199157) 93 additions and 4 deletions in 3 files</sub><br />
 
 * **[Kevin Moore](https://github.com/kevmoo)** &mdash; [web] Hash deferred JS/Wasm outputs into flutter_build/<hash>/<br />
   <sub>[#199167](https://github.com/flutter/flutter/pull/199167) opened on on December 22, 2026 &mdash; **Extra large:** [3 comments](https://github.com/flutter/flutter/pull/199167) 1265 additions and 832 deletions in 8 files</sub><br />
@@ -445,4 +445,13 @@
 
 * **[Larsson](https://github.com/daf-ep)** &mdash; [tool] Don't copy a plugin's build dir into itself when copying it for SwiftPM<br />
   <sub>[#199205](https://github.com/flutter/flutter/pull/199205) opened on on December 22, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/199205) 74 additions and 1 deletion in 2 files</sub><br />
+
+* **[gaaclarke](https://github.com/gaaclarke)** &mdash; [engine] Update GEMINI.md with et build and test guidance<br />
+  <sub>[#199214](https://github.com/flutter/flutter/pull/199214) opened on on December 22, 2026 &mdash; **Small:** [13 comments](https://github.com/flutter/flutter/pull/199214) 94 additions and 23 deletions in 2 files</sub><br />
+
+* **[M0N7Y5](https://github.com/M0n7y5)** &mdash; [Impeller] Release cached GLES objects on teardown and low memory<br />
+  <sub>[#199217](https://github.com/flutter/flutter/pull/199217) opened on on December 22, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199217) 277 additions and 4 deletions in 10 files</sub><br />
+
+* **[Nogringo](https://github.com/nogringo)** &mdash; [flutter_tools] Keep code assets in place during concurrent `flutter test` runs<br />
+  <sub>[#199229](https://github.com/flutter/flutter/pull/199229) opened on on December 22, 2026 &mdash; **Medium:** [5 comments](https://github.com/flutter/flutter/pull/199229) 290 additions and 51 deletions in 5 files</sub><br />
 
