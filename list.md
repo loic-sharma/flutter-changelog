@@ -4,7 +4,7 @@
 
 ### December 19, 2026 to December 25, 2026
 
-2 commits.
+3 commits.
 
 * **[Jim Graham](https://github.com/flar)** &mdash; Fix expected copyright header in test for Dart generated code
   <sub>[#199141](https://github.com/flutter/flutter/pull/199141) merged on December 21, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199141) over 37 minutes, 1 addition and 1 deletion in 1 file</sub>
@@ -13,6 +13,10 @@
 * **[gaaclarke](https://github.com/gaaclarke)** &mdash; [et] Forward arguments after -- to test executables in et test
   <sub>[#198993](https://github.com/flutter/flutter/pull/198993) merged on December 21, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198993) over 2 days, 170 additions and 2 deletions in 3 files</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [b-luk](https://github.com/b-luk)</sub>
+
+* **[flutteractionsbot](https://github.com/flutteractionsbot)** &mdash; Sync CHANGELOG.md from stable
+  <sub>[#199142](https://github.com/flutter/flutter/pull/199142) merged on December 21, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199142) over 55 minutes, 6 additions and 1 deletion in 1 file</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [LongCatIsLooong](https://github.com/LongCatIsLooong)</sub>
 
 ### December 12, 2026 to December 18, 2026
 
@@ -1359,11 +1363,19 @@
 
 ### December 19, 2026 to December 25, 2026
 
-1 commits.
+3 commits.
+
+* **[Jakub Homlala](https://github.com/jhomlala)** &mdash; [cupertino_ui] Expose disabled state to semantics for CupertinoSlider
+  <sub>[#13615](https://github.com/flutter/packages/pull/13615) merged on December 21, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/packages/pull/13615) over 1 month, 37 additions and 4 deletions in 3 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tong Mu](https://github.com/dkwingsmt), [Hannah Jin](https://github.com/hannah-hyj)</sub>
 
 * **[stuartmorgan](https://github.com/stuartmorgan)** &mdash; [file_selector] Convert implementation to Kotlin
   <sub>[#13953](https://github.com/flutter/packages/pull/13953) merged on December 21, 2026 &mdash; **Large:** [3 comments](https://github.com/flutter/packages/pull/13953) over 1 week, 618 additions and 768 deletions in 11 files</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Matt Boetger](https://github.com/mboetger)</sub>
+
+* **[stuartmorgan](https://github.com/stuartmorgan)** &mdash; [vector_graphics_compiler] Support xml 7.2.0
+  <sub>[#14061](https://github.com/flutter/packages/pull/14061) merged on December 21, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/packages/pull/14061) over 6 days, 8 additions and 4 deletions in 2 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke), [Jim Graham](https://github.com/flar)</sub>
 
 ### December 12, 2026 to December 18, 2026
 
@@ -1743,7 +1755,7 @@
 
 ### December 19, 2026 to December 25, 2026
 
-5 commits.
+6 commits.
 
 * **[Jess K](https://github.com/jesskuras)** &mdash; Refresh DevTools deep links validator and deep-linking docs
   <sub>[#14149](https://github.com/flutter/website/pull/14149) merged on December 21, 2026 &mdash; **Large:** [19 comments](https://github.com/flutter/website/pull/14149) over 2 weeks, 723 additions and 442 deletions in 11 files</sub>
@@ -1755,6 +1767,10 @@
 
 * **[Cyprien Oudart](https://github.com/cyprienoudart)** &mdash; Fix the dead lints link in the flutter_lints migration guide
   <sub>[#14264](https://github.com/flutter/website/pull/14264) merged on December 21, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14264) over 21 hours, 1 addition and 2 deletions in 1 file</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Parker Lougheed](https://github.com/parlough)</sub>
+
+* **[Vinit Tailor](https://github.com/vinittailor)** &mdash; [www] Enable heading anchor links on blog post pages
+  <sub>[#14250](https://github.com/flutter/website/pull/14250) merged on December 22, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14250) over 2 days, 47 additions and 3 deletions in 3 files</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Parker Lougheed](https://github.com/parlough)</sub>
 
 * **[Jess K](https://github.com/jesskuras)** &mdash; Update iOS deployment target guidance in the iOS release guide
