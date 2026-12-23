@@ -4,15 +4,27 @@
 
 ### December 19, 2026 to December 25, 2026
 
-7 commits.
+12 commits.
+
+* **[NemesisDev](https://github.com/NemesisDevX)** &mdash; [a11y] Remove pinned children pushed out of view by their SliverMainAxisGroup's end from semantics
+  <sub>[#196016](https://github.com/flutter/flutter/pull/196016) merged on December 22, 2026 &mdash; **Small:** [22 comments](https://github.com/flutter/flutter/pull/196016) over 1 month, 264 additions and 1 deletion in 2 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Victor Sanni](https://github.com/victorsanni), [Hannah Jin](https://github.com/hannah-hyj)</sub>
 
 * **[gaaclarke](https://github.com/gaaclarke)** &mdash; [et] Better handling of malformed and unmatched target patterns
   <sub>[#199209](https://github.com/flutter/flutter/pull/199209) merged on December 22, 2026 &mdash; **Large:** [9 comments](https://github.com/flutter/flutter/pull/199209) over 2 hours, 547 additions and 42 deletions in 14 files</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Andy Wolff](https://github.com/andywolff)</sub>
 
+* **[Andy Wolff](https://github.com/andywolff)** &mdash; [Impeller] Document DisplayList execution, FlipBackdrop pass splits, and clip replay
+  <sub>[#199128](https://github.com/flutter/flutter/pull/199128) merged on December 22, 2026 &mdash; **Small:** [20 comments](https://github.com/flutter/flutter/pull/199128) over 1 day, 282 additions and 16 deletions in 5 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jim Graham](https://github.com/flar), [gaaclarke](https://github.com/gaaclarke)</sub>
+
 * **[Burak Karahan](https://github.com/MarlonJD)** &mdash; [cross_imports] Remove Material dependency from painting color tests
   <sub>[#192716](https://github.com/flutter/flutter/pull/192716) merged on December 22, 2026 &mdash; **Small:** [13 comments](https://github.com/flutter/flutter/pull/192716) over 3 months, 1 addition and 19 deletions in 2 files</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Justin McCandless](https://github.com/justinmc), [Renzo Olivares](https://github.com/Renzo-Olivares), [Navaron Bracke](https://github.com/navaronbracke)</sub>
+
+* **[gaaclarke](https://github.com/gaaclarke)** &mdash; [engine] Update GEMINI.md with et build and test guidance
+  <sub>[#199214](https://github.com/flutter/flutter/pull/199214) merged on December 22, 2026 &mdash; **Small:** [13 comments](https://github.com/flutter/flutter/pull/199214) over 4 hours, 94 additions and 23 deletions in 2 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Andy Wolff](https://github.com/andywolff)</sub>
 
 * **[Jim Graham](https://github.com/flar)** &mdash; Fix expected copyright header in test for Dart generated code
   <sub>[#199141](https://github.com/flutter/flutter/pull/199141) merged on December 21, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199141) over 37 minutes, 1 addition and 1 deletion in 1 file</sub>
@@ -22,6 +34,10 @@
   <sub>[#198993](https://github.com/flutter/flutter/pull/198993) merged on December 21, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198993) over 2 days, 170 additions and 2 deletions in 3 files</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [b-luk](https://github.com/b-luk)</sub>
 
+* **[Andy Wolff](https://github.com/andywolff)** &mdash; [Impeller] Add RAII FrameScope to GPUTracerVK and own it in SurfaceVK
+  <sub>[#198370](https://github.com/flutter/flutter/pull/198370) merged on December 23, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/198370) over 1 week, 205 additions and 19 deletions in 9 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke)</sub>
+
 * **[Andy Wolff](https://github.com/andywolff)** &mdash; [Impeller] Move FrameDataCache lookup onto FrameDataCache::Find
   <sub>[#199126](https://github.com/flutter/flutter/pull/199126) merged on December 22, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/199126) over 1 day, 109 additions and 63 deletions in 2 files</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke)</sub>
@@ -29,6 +45,10 @@
 * **[Andy Wolff](https://github.com/andywolff)** &mdash; [Impeller] Make DeviceBufferVK::OnGetContents lock-free with atomic mapped pointer
   <sub>[#199140](https://github.com/flutter/flutter/pull/199140) merged on December 22, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/199140) over 19 hours, 19 additions and 17 deletions in 2 files</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke)</sub>
+
+* **[chunhtai](https://github.com/chunhtai)** &mdash; Reland 194580: Do not rebuild Image when TickerMode changes- #194580
+  <sub>[#198258](https://github.com/flutter/flutter/pull/198258) merged on December 22, 2026 &mdash; **Large:** [7 comments](https://github.com/flutter/flutter/pull/198258) over 1 week, 687 additions and 26 deletions in 2 files</sub>
+  <sub>Reviewed by: [YeungKC](https://github.com/YeungKC), [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tong Mu](https://github.com/dkwingsmt)</sub>
 
 * **[flutteractionsbot](https://github.com/flutteractionsbot)** &mdash; Sync CHANGELOG.md from stable
   <sub>[#199142](https://github.com/flutter/flutter/pull/199142) merged on December 21, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199142) over 55 minutes, 6 additions and 1 deletion in 1 file</sub>
@@ -1379,7 +1399,7 @@
 
 ### December 19, 2026 to December 25, 2026
 
-5 commits.
+6 commits.
 
 * **[Mairramer](https://github.com/Mairramer)** &mdash; [material_ui] Fix OutlineInputBorder corner arcs when floating label gap lies within corner radius
   <sub>[#13794](https://github.com/flutter/packages/pull/13794) merged on December 22, 2026 &mdash; **Small:** [16 comments](https://github.com/flutter/packages/pull/13794) over 3 weeks, 116 additions and 2 deletions in 3 files</sub>
@@ -1397,6 +1417,10 @@
 * **[stuartmorgan](https://github.com/stuartmorgan)** &mdash; [vector_graphics_compiler] Support xml 7.2.0
   <sub>[#14061](https://github.com/flutter/packages/pull/14061) merged on December 21, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/packages/pull/14061) over 6 days, 8 additions and 4 deletions in 2 files</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke), [Jim Graham](https://github.com/flar)</sub>
+
+* **[Tong Mu](https://github.com/dkwingsmt)** &mdash; [cupertino_ui] Add internal `StyleVariant` and `StyleVariantScope` for Liquid Glass
+  <sub>[#14092](https://github.com/flutter/packages/pull/14092) merged on December 23, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/packages/pull/14092) over 5 days, 284 additions and 0 deletions in 2 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Peter Kammer](https://github.com/pjkammer)</sub>
 
 * **[engine-flutter-autoroll](https://github.com/engine-flutter-autoroll)** &mdash; Roll Flutter (stable) from 493b58a7f990 to fd84ba6db81a (7 revisions)
   <sub>[#14127](https://github.com/flutter/packages/pull/14127) merged on December 22, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/packages/pull/14127) over 52 minutes, 1 addition and 1 deletion in 1 file</sub>
@@ -1780,7 +1804,7 @@
 
 ### December 19, 2026 to December 25, 2026
 
-11 commits.
+14 commits.
 
 * **[Jess K](https://github.com/jesskuras)** &mdash; Refresh DevTools deep links validator and deep-linking docs
   <sub>[#14149](https://github.com/flutter/website/pull/14149) merged on December 21, 2026 &mdash; **Large:** [19 comments](https://github.com/flutter/website/pull/14149) over 2 weeks, 723 additions and 442 deletions in 11 files</sub>
@@ -1794,9 +1818,21 @@
   <sub>[#14264](https://github.com/flutter/website/pull/14264) merged on December 21, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14264) over 21 hours, 1 addition and 2 deletions in 1 file</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Parker Lougheed](https://github.com/parlough)</sub>
 
+* **[Akinwumi Michael](https://github.com/9jaDevo)** &mdash; Clarify Ruby requirements for CocoaPods installation
+  <sub>[#14276](https://github.com/flutter/website/pull/14276) merged on December 23, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/website/pull/14276) over 4 hours, 8 additions and 0 deletions in 2 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub>
+
 * **[Vinit Tailor](https://github.com/vinittailor)** &mdash; [www] Enable heading anchor links on blog post pages
   <sub>[#14250](https://github.com/flutter/website/pull/14250) merged on December 22, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14250) over 2 days, 47 additions and 3 deletions in 3 files</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Parker Lougheed](https://github.com/parlough)</sub>
+
+* **[Rexios](https://github.com/Rexios80)** &mdash; Cover local object and key-value databases in the Flutter database guide
+  <sub>[#14253](https://github.com/flutter/website/pull/14253) merged on December 23, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/website/pull/14253) over 2 days, 33 additions and 17 deletions in 2 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub>
+
+* **[marwan2585](https://github.com/marwan2585)** &mdash; docs: explain stack traces and reporting with Result errors
+  <sub>[#14218](https://github.com/flutter/website/pull/14218) merged on December 22, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/website/pull/14218) over 1 week, 12 additions and 0 deletions in 1 file</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub>
 
 * **[marwan2585](https://github.com/marwan2585)** &mdash; Make the Flutter Android flavor snippet pasteable
   <sub>[#14216](https://github.com/flutter/website/pull/14216) merged on December 22, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/website/pull/14216) over 1 week, 11 additions and 23 deletions in 1 file</sub>
