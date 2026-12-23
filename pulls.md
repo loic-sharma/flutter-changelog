@@ -134,8 +134,8 @@
 * **[Kevin Moore](https://github.com/kevmoo)** &mdash; [flutter_tools] Support flutter test --platform=firefox<br />
   <sub>[#196730](https://github.com/flutter/flutter/pull/196730) opened on on November 16, 2026 &mdash; **Extra large:** [149 comments](https://github.com/flutter/flutter/pull/196730) 4510 additions and 265 deletions in 38 files</sub><br />
 
-* **[Mozixun](https://github.com/LFRon)** &mdash; Drive frames at the display refresh rate<br />
-  <sub>[#196776](https://github.com/flutter/flutter/pull/196776) opened on on November 17, 2026 &mdash; **Extra large:** [19 comments](https://github.com/flutter/flutter/pull/196776) 2116 additions and 8 deletions in 21 files</sub><br />
+* **[Mozixun](https://github.com/LFRon)** &mdash; [Linux] Drive frames at the display refresh rate<br />
+  <sub>[#196776](https://github.com/flutter/flutter/pull/196776) opened on on November 17, 2026 &mdash; **Medium:** [22 comments](https://github.com/flutter/flutter/pull/196776) 389 additions and 8 deletions in 5 files</sub><br />
 
 * **[Bilal Aksoy](https://github.com/BiAksoy)** &mdash; [Android] Reply to flutter/platform calls when no Activity is attached<br />
   <sub>[#196785](https://github.com/flutter/flutter/pull/196785) opened on on November 17, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/196785) 200 additions and 13 deletions in 2 files</sub><br />
@@ -175,9 +175,6 @@
 
 * **[Tolga Sözbir](https://github.com/tolgasozbir)** &mdash; [material_ui] Fix ShapedInputBorder painting a line through the floating label<br />
   <sub>[#197447](https://github.com/flutter/flutter/pull/197447) opened on on November 26, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/197447) 58 additions and 36 deletions in 2 files</sub><br />
-
-* **[Mohellebi Abdessalem](https://github.com/AbdeMohlbi)** &mdash; Update `InheritedWidget` docs to explain more about its usage <br />
-  <sub>[#197463](https://github.com/flutter/flutter/pull/197463) opened on on November 26, 2026 &mdash; **Small:** [14 comments](https://github.com/flutter/flutter/pull/197463) 169 additions and 6 deletions in 3 files</sub><br />
 
 * **[Bilal Khan](https://github.com/BilalWalker)** &mdash; [flutter_tools] Remove unused filesystem root/scheme plumbing from the Gradle build<br />
   <sub>[#197546](https://github.com/flutter/flutter/pull/197546) opened on on November 28, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/197546) 5 additions and 52 deletions in 6 files</sub><br />
@@ -300,7 +297,7 @@
   <sub>[#198694](https://github.com/flutter/flutter/pull/198694) opened on on December 15, 2026 &mdash; **Medium:** [9 comments](https://github.com/flutter/flutter/pull/198694) 303 additions and 41 deletions in 7 files</sub><br />
 
 * **[Joelle Mahfoud](https://github.com/joellemd)** &mdash; [Impeller] Apply an image shader's color filter exactly once<br />
-  <sub>[#198701](https://github.com/flutter/flutter/pull/198701) opened on on December 15, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198701) 186 additions and 15 deletions in 5 files</sub><br />
+  <sub>[#198701](https://github.com/flutter/flutter/pull/198701) opened on on December 15, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198701) 184 additions and 15 deletions in 5 files</sub><br />
 
 * **[Alex Hughes](https://github.com/hughesyadaddy)** &mdash; [macOS] libc++ nothrow operator new in __lcxx_override (x86_64 dyld)<br />
   <sub>[#198740](https://github.com/flutter/flutter/pull/198740) opened on on December 15, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/198740) 132 additions and 0 deletions in 4 files</sub><br />
@@ -369,7 +366,7 @@
   <sub>[#198980](https://github.com/flutter/flutter/pull/198980) opened on on December 18, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198980) 50 additions and 5 deletions in 2 files</sub><br />
 
 * **[Nate Wilson](https://github.com/nate-thegrate)** &mdash; Dot shorthands for `WidgetStateProperty.fromMap()`<br />
-  <sub>[#198991](https://github.com/flutter/flutter/pull/198991) opened on on December 18, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198991) 116 additions and 1 deletion in 2 files</sub><br />
+  <sub>[#198991](https://github.com/flutter/flutter/pull/198991) opened on on December 18, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/198991) 116 additions and 1 deletion in 2 files</sub><br />
 
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [stable] [flutter_tools] Handle stdin write errors when starting the resident compiler<br />
   <sub>[#199011](https://github.com/flutter/flutter/pull/199011) opened on on December 18, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199011) 106 additions and 5 deletions in 2 files</sub><br />
@@ -455,9 +452,21 @@
 * **[M0N7Y5](https://github.com/M0n7y5)** &mdash; [Impeller] Release cached GLES objects on teardown and low memory<br />
   <sub>[#199217](https://github.com/flutter/flutter/pull/199217) opened on on December 22, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199217) 277 additions and 4 deletions in 10 files</sub><br />
 
-* **[Nogringo](https://github.com/nogringo)** &mdash; [flutter_tools] Keep code assets in place during concurrent `flutter test` runs<br />
-  <sub>[#199229](https://github.com/flutter/flutter/pull/199229) opened on on December 22, 2026 &mdash; **Medium:** [5 comments](https://github.com/flutter/flutter/pull/199229) 290 additions and 51 deletions in 5 files</sub><br />
-
 * **[LongCatIsLooong](https://github.com/LongCatIsLooong)** &mdash; Pin iOS `local_engine` builds to `arm64`<br />
   <sub>[#199231](https://github.com/flutter/flutter/pull/199231) opened on on December 22, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199231) 12 additions and 6 deletions in 2 files</sub><br />
+
+* **[Abuzar Rasool](https://github.com/abuzar-rasool)** &mdash; [flutter_tools] Stop forwarding unsupported debug flags to Android<br />
+  <sub>[#199251](https://github.com/flutter/flutter/pull/199251) opened on on December 23, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199251) 0 additions and 18 deletions in 3 files</sub><br />
+
+* **[Leo Farias](https://github.com/leoafarias)** &mdash; [flutter_tools] Clean up when the terminal closes<br />
+  <sub>[#199252](https://github.com/flutter/flutter/pull/199252) opened on on December 23, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199252) 224 additions and 5 deletions in 7 files</sub><br />
+
+* **[Leo Farias](https://github.com/leoafarias)** &mdash; [flutter_tools] Exit with 143 instead of 0 on SIGTERM<br />
+  <sub>[#199253](https://github.com/flutter/flutter/pull/199253) opened on on December 23, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199253) 95 additions and 2 deletions in 6 files</sub><br />
+
+* **[Olayinka Vaughan](https://github.com/Builder106)** &mdash; [flutter_tools] Find host app files in renamed Xcode projects<br />
+  <sub>[#199257](https://github.com/flutter/flutter/pull/199257) opened on on December 23, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199257) 83 additions and 8 deletions in 2 files</sub><br />
+
+* **[Jenil D Gohel](https://github.com/TheJenilDGohel)** &mdash; Fix Windows numpad Enter in widget test event simulation<br />
+  <sub>[#199258](https://github.com/flutter/flutter/pull/199258) opened on on December 23, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/199258) 68 additions and 0 deletions in 2 files</sub><br />
 
