@@ -198,7 +198,7 @@
   <sub>[#197649](https://github.com/flutter/flutter/pull/197649) opened on on November 30, 2026 &mdash; **Small:** [20 comments](https://github.com/flutter/flutter/pull/197649) 207 additions and 15 deletions in 2 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix live test binding dropping pointer cancel on route push<br />
-  <sub>[#197689](https://github.com/flutter/flutter/pull/197689) opened on on December 1, 2026 &mdash; **Large:** [32 comments](https://github.com/flutter/flutter/pull/197689) 505 additions and 40 deletions in 2 files</sub><br />
+  <sub>[#197689](https://github.com/flutter/flutter/pull/197689) opened on on December 1, 2026 &mdash; **Large:** [34 comments](https://github.com/flutter/flutter/pull/197689) 563 additions and 40 deletions in 2 files</sub><br />
 
 * **[Diego Vargas](https://github.com/DiegoYeyoDev)** &mdash; Appbar pinned and floating behavior when scrolling with scrollbar<br />
   <sub>[#197727](https://github.com/flutter/flutter/pull/197727) opened on on December 1, 2026 &mdash; **Large:** [20 comments](https://github.com/flutter/flutter/pull/197727) 780 additions and 26 deletions in 3 files</sub><br />
@@ -210,7 +210,7 @@
   <sub>[#197765](https://github.com/flutter/flutter/pull/197765) opened on on December 2, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/197765) 110 additions and 25 deletions in 3 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix PageView jumping when viewportFraction changes during a fling<br />
-  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [36 comments](https://github.com/flutter/flutter/pull/197920) 942 additions and 5 deletions in 2 files</sub><br />
+  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [38 comments](https://github.com/flutter/flutter/pull/197920) 998 additions and 5 deletions in 2 files</sub><br />
 
 * **[wperchinumio](https://github.com/wperchinumio)** &mdash; [macOS] Keep the role and label of disabled accessibility nodes<br />
   <sub>[#197985](https://github.com/flutter/flutter/pull/197985) opened on on December 5, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197985) 110 additions and 1 deletion in 2 files</sub><br />
