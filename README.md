@@ -1399,12 +1399,16 @@
 
 ### December 19, 2026 to December 25, 2026
 
-6 commits.
+8 commits.
 
 * **[Mairramer](https://github.com/Mairramer)** &mdash; [material_ui] Fix OutlineInputBorder corner arcs when floating label gap lies within corner radius<br />
   <sub>[#13794](https://github.com/flutter/packages/pull/13794) merged on December 22, 2026 &mdash; **Small:** [16 comments](https://github.com/flutter/packages/pull/13794) over 3 weeks, 116 additions and 2 deletions in 3 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tong Mu](https://github.com/dkwingsmt)</sub><br />
   <sub><details><summary>1 image...</summary><img width="634" height="256" alt="fixed-behavior" src="https://github.com/user-attachments/assets/80085271-888f-47df-bae8-26be6c9621d1" /></details></sub>
+
+* **[Paul Shin](https://github.com/toyaji)** &mdash; [camera_android_camerax] Fix zero-shutter-lag having no effect with ResolutionPreset.max<br />
+  <sub>[#13467](https://github.com/flutter/packages/pull/13467) merged on December 23, 2026 &mdash; **Large:** [35 comments](https://github.com/flutter/packages/pull/13467) over 1 month, 544 additions and 112 deletions in 5 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Camille Simon](https://github.com/camsim99), [Elijah Okoroh](https://github.com/okorohelijah)</sub><br />
 
 * **[Jakub Homlala](https://github.com/jhomlala)** &mdash; [cupertino_ui] Expose disabled state to semantics for CupertinoSlider<br />
   <sub>[#13615](https://github.com/flutter/packages/pull/13615) merged on December 21, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/packages/pull/13615) over 1 month, 37 additions and 4 deletions in 3 files</sub><br />
@@ -1417,6 +1421,10 @@
 * **[stuartmorgan](https://github.com/stuartmorgan)** &mdash; [vector_graphics_compiler] Support xml 7.2.0<br />
   <sub>[#14061](https://github.com/flutter/packages/pull/14061) merged on December 21, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/packages/pull/14061) over 6 days, 8 additions and 4 deletions in 2 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [gaaclarke](https://github.com/gaaclarke), [Jim Graham](https://github.com/flar)</sub><br />
+
+* **[Elijah Okoroh](https://github.com/okorohelijah)** &mdash; [image_picker] Set URI grant flags on Android camera intents<br />
+  <sub>[#14076](https://github.com/flutter/packages/pull/14076) merged on December 23, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/packages/pull/14076) over 1 week, 54 additions and 4 deletions in 4 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Camille Simon](https://github.com/camsim99)</sub><br />
 
 * **[Tong Mu](https://github.com/dkwingsmt)** &mdash; [cupertino_ui] Add internal `StyleVariant` and `StyleVariantScope` for Liquid Glass<br />
   <sub>[#14092](https://github.com/flutter/packages/pull/14092) merged on December 23, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/packages/pull/14092) over 5 days, 284 additions and 0 deletions in 2 files</sub><br />
@@ -1804,7 +1812,12 @@
 
 ### December 19, 2026 to December 25, 2026
 
-14 commits.
+19 commits.
+
+* **[Kevin Winardi](https://github.com/KevinWinardi)** &mdash; Reorganize project creation instructions in documentation<br />
+  <sub>[#14246](https://github.com/flutter/website/pull/14246) merged on December 23, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/website/pull/14246) over 5 days, 14 additions and 14 deletions in 1 file</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub><br />
+  <sub><details><summary>1 image...</summary><img width="943" height="164" alt="image" src="https://github.com/user-attachments/assets/ce9f253b-dbef-4adf-a055-b0df2949ca7a" /></details></sub>
 
 * **[Jess K](https://github.com/jesskuras)** &mdash; Refresh DevTools deep links validator and deep-linking docs<br />
   <sub>[#14149](https://github.com/flutter/website/pull/14149) merged on December 21, 2026 &mdash; **Large:** [19 comments](https://github.com/flutter/website/pull/14149) over 2 weeks, 723 additions and 442 deletions in 11 files</sub><br />
@@ -1814,9 +1827,21 @@
   <sub>[#14234](https://github.com/flutter/website/pull/14234) merged on December 21, 2026 &mdash; **Extra large:** [3 comments](https://github.com/flutter/website/pull/14234) over 5 days, 15483 additions and 15363 deletions in 111 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Parker Lougheed](https://github.com/parlough), [Connie Ooi ](https://github.com/conooi)</sub><br />
 
+* **[Abdeldjalil Chougui](https://github.com/AbdeldjalilChougui)** &mdash; Document setting DevTools tracing options from code<br />
+  <sub>[#14219](https://github.com/flutter/website/pull/14219) merged on December 23, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/website/pull/14219) over 1 week, 49 additions and 0 deletions in 1 file</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub><br />
+
 * **[Cyprien Oudart](https://github.com/cyprienoudart)** &mdash; Fix the dead lints link in the flutter_lints migration guide<br />
   <sub>[#14264](https://github.com/flutter/website/pull/14264) merged on December 21, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14264) over 21 hours, 1 addition and 2 deletions in 1 file</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Parker Lougheed](https://github.com/parlough)</sub><br />
+
+* **[Parker Lougheed](https://github.com/parlough)** &mdash; Update stage/deploy image to use Dart 3.14.4<br />
+  <sub>[#14245](https://github.com/flutter/website/pull/14245) merged on December 23, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/website/pull/14245) over 5 days, 1 addition and 1 deletion in 1 file</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub><br />
+
+* **[Parker Lougheed](https://github.com/parlough)** &mdash; Fix refresh-excerpts skipping all pages under hidden directories<br />
+  <sub>[#14269](https://github.com/flutter/website/pull/14269) merged on December 23, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14269) over 1 day, 132 additions and 10 deletions in 5 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub><br />
 
 * **[Akinwumi Michael](https://github.com/9jaDevo)** &mdash; Clarify Ruby requirements for CocoaPods installation<br />
   <sub>[#14276](https://github.com/flutter/website/pull/14276) merged on December 23, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/website/pull/14276) over 4 hours, 8 additions and 0 deletions in 2 files</sub><br />
@@ -1825,6 +1850,10 @@
 * **[Vinit Tailor](https://github.com/vinittailor)** &mdash; [www] Enable heading anchor links on blog post pages<br />
   <sub>[#14250](https://github.com/flutter/website/pull/14250) merged on December 22, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14250) over 2 days, 47 additions and 3 deletions in 3 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Parker Lougheed](https://github.com/parlough)</sub><br />
+
+* **[Vinit Tailor](https://github.com/vinittailor)** &mdash; Document Linux Android Studio path and first-launch requirements for flutter doctor<br />
+  <sub>[#14263](https://github.com/flutter/website/pull/14263) merged on December 23, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/website/pull/14263) over 3 days, 15 additions and 0 deletions in 1 file</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub><br />
 
 * **[Rexios](https://github.com/Rexios80)** &mdash; Cover local object and key-value databases in the Flutter database guide<br />
   <sub>[#14253](https://github.com/flutter/website/pull/14253) merged on December 23, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/website/pull/14253) over 2 days, 33 additions and 17 deletions in 2 files</sub><br />

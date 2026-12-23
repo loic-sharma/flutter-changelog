@@ -155,6 +155,9 @@
 * **[Bruno Corona](https://github.com/mbcorona)** &mdash; Show a slow warning when adb getprop hangs on an unresponsive device<br />
   <sub>[#196984](https://github.com/flutter/flutter/pull/196984) opened on on November 19, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/196984) 64 additions and 1 deletion in 2 files</sub><br />
 
+* **[Andy Wolff](https://github.com/andywolff)** &mdash; Add animated engine teardown test to android_hardware_smoke_test<br />
+  <sub>[#197002](https://github.com/flutter/flutter/pull/197002) opened on on November 19, 2026 &mdash; **Medium:** [2 comments](https://github.com/flutter/flutter/pull/197002) 426 additions and 21 deletions in 9 files</sub><br />
+
 * **[Chebel Seif ](https://github.com/phantome001)** &mdash; Add default duration and curve to PageController animations<br />
   <sub>[#197215](https://github.com/flutter/flutter/pull/197215) opened on on November 23, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197215) 94 additions and 36 deletions in 2 files</sub><br />
 
@@ -205,6 +208,9 @@
 
 * **[seunggi](https://github.com/dfdgsdfg)** &mdash; [Impeller] Avoid overwriting in-flight HostBuffer arena on Reset allocation failure<br />
   <sub>[#197765](https://github.com/flutter/flutter/pull/197765) opened on on December 2, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/197765) 110 additions and 25 deletions in 3 files</sub><br />
+
+* **[Gray Mackall](https://github.com/gmackall)** &mdash; [Android] Fix remaining predictive back state gaps for retained and pre-warmed FlutterEngines<br />
+  <sub>[#197818](https://github.com/flutter/flutter/pull/197818) opened on on December 3, 2026 &mdash; **Extra large:** [0 comments](https://github.com/flutter/flutter/pull/197818) 1867 additions and 107 deletions in 11 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix PageView jumping when viewportFraction changes during a fling<br />
   <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [38 comments](https://github.com/flutter/flutter/pull/197920) 998 additions and 5 deletions in 2 files</sub><br />
@@ -429,7 +435,7 @@
   <sub>[#199156](https://github.com/flutter/flutter/pull/199156) opened on on December 22, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199156) 7 additions and 5 deletions in 2 files</sub><br />
 
 * **[Rebar Ahmad](https://github.com/Ahmadre)** &mdash; [Impeller] Keep the inverse of an affine matrix affine<br />
-  <sub>[#199157](https://github.com/flutter/flutter/pull/199157) opened on on December 22, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/199157) 93 additions and 4 deletions in 3 files</sub><br />
+  <sub>[#199157](https://github.com/flutter/flutter/pull/199157) opened on on December 22, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/199157) 93 additions and 4 deletions in 3 files</sub><br />
 
 * **[Aditya Singh](https://github.com/adityasinghin01-hash)** &mdash; [Android] Return null instead of crashing when image decoding throws<br />
   <sub>[#199169](https://github.com/flutter/flutter/pull/199169) opened on on December 22, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/199169) 62 additions and 5 deletions in 4 files</sub><br />
@@ -438,7 +444,7 @@
   <sub>[#199186](https://github.com/flutter/flutter/pull/199186) opened on on December 22, 2026 &mdash; **Medium:** [3 comments](https://github.com/flutter/flutter/pull/199186) 320 additions and 0 deletions in 2 files</sub><br />
 
 * **[Ibrar Ahmad](https://github.com/IbrarIlyas)** &mdash; Mark inferred selection edge updates as synthesized<br />
-  <sub>[#199189](https://github.com/flutter/flutter/pull/199189) opened on on December 22, 2026 &mdash; **Large:** [4 comments](https://github.com/flutter/flutter/pull/199189) 811 additions and 30 deletions in 5 files</sub><br />
+  <sub>[#199189](https://github.com/flutter/flutter/pull/199189) opened on on December 22, 2026 &mdash; **Large:** [7 comments](https://github.com/flutter/flutter/pull/199189) 812 additions and 34 deletions in 5 files</sub><br />
 
 * **[dani](https://github.com/Dan-Crane)** &mdash; [web] Start AppLifecycleState as hidden when the page is loaded hidden<br />
   <sub>[#199195](https://github.com/flutter/flutter/pull/199195) opened on on December 22, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199195) 74 additions and 0 deletions in 2 files</sub><br />
@@ -465,8 +471,14 @@
   <sub>[#199253](https://github.com/flutter/flutter/pull/199253) opened on on December 23, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199253) 95 additions and 2 deletions in 6 files</sub><br />
 
 * **[Olayinka Vaughan](https://github.com/Builder106)** &mdash; [flutter_tools] Find host app files in renamed Xcode projects<br />
-  <sub>[#199257](https://github.com/flutter/flutter/pull/199257) opened on on December 23, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199257) 83 additions and 8 deletions in 2 files</sub><br />
+  <sub>[#199257](https://github.com/flutter/flutter/pull/199257) opened on on December 23, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199257) 83 additions and 8 deletions in 2 files</sub><br />
 
 * **[Jenil D Gohel](https://github.com/TheJenilDGohel)** &mdash; Fix Windows numpad Enter in widget test event simulation<br />
   <sub>[#199258](https://github.com/flutter/flutter/pull/199258) opened on on December 23, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/199258) 68 additions and 0 deletions in 2 files</sub><br />
+
+* **[Alexey Katsuro](https://github.com/AlexeyKatsuro)** &mdash; Keep selection edges anchored when a selection container moves<br />
+  <sub>[#199263](https://github.com/flutter/flutter/pull/199263) opened on on December 23, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199263) 145 additions and 35 deletions in 3 files</sub><br />
+
+* **[Faisal Ahmed](https://github.com/NerdFaisal404)** &mdash; Resolve symlinked workspace members for native assets builds<br />
+  <sub>[#199268](https://github.com/flutter/flutter/pull/199268) opened on on December 23, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199268) 148 additions and 81 deletions in 5 files</sub><br />
 
