@@ -435,7 +435,7 @@
   <sub>[#199156](https://github.com/flutter/flutter/pull/199156) opened on on December 22, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199156) 7 additions and 5 deletions in 2 files</sub><br />
 
 * **[Rebar Ahmad](https://github.com/Ahmadre)** &mdash; [Impeller] Keep the inverse of an affine matrix affine<br />
-  <sub>[#199157](https://github.com/flutter/flutter/pull/199157) opened on on December 22, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/199157) 107 additions and 4 deletions in 3 files</sub><br />
+  <sub>[#199157](https://github.com/flutter/flutter/pull/199157) opened on on December 22, 2026 &mdash; **Small:** [10 comments](https://github.com/flutter/flutter/pull/199157) 107 additions and 4 deletions in 3 files</sub><br />
 
 * **[Aditya Singh](https://github.com/adityasinghin01-hash)** &mdash; [Android] Return null instead of crashing when image decoding throws<br />
   <sub>[#199169](https://github.com/flutter/flutter/pull/199169) opened on on December 22, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/199169) 62 additions and 5 deletions in 4 files</sub><br />
@@ -486,11 +486,17 @@
   <sub>[#199290](https://github.com/flutter/flutter/pull/199290) opened on on December 23, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199290) 148 additions and 9 deletions in 2 files</sub><br />
 
 * **[Christopher Banck](https://github.com/vchrisb)** &mdash; [Android] Remove the pointer when a stylus or mouse stops hovering<br />
-  <sub>[#199291](https://github.com/flutter/flutter/pull/199291) opened on on December 24, 2026 &mdash; **Large:** [10 comments](https://github.com/flutter/flutter/pull/199291) 710 additions and 13 deletions in 6 files</sub><br />
+  <sub>[#199291](https://github.com/flutter/flutter/pull/199291) opened on on December 24, 2026 &mdash; **Large:** [12 comments](https://github.com/flutter/flutter/pull/199291) 710 additions and 13 deletions in 6 files</sub><br />
 
 * **[Jenil D Gohel](https://github.com/TheJenilDGohel)** &mdash; [Linux] Respect obscureText and autocorrect in text input configuration<br />
   <sub>[#199293](https://github.com/flutter/flutter/pull/199293) opened on on December 24, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199293) 160 additions and 7 deletions in 2 files</sub><br />
 
 * **[Robotcell](https://github.com/Robotcell)** &mdash; docs: remove duplicated word in standalone_gles.md<br />
   <sub>[#199305](https://github.com/flutter/flutter/pull/199305) opened on on December 24, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199305) 1 addition and 1 deletion in 1 file</sub><br />
+
+* **[Leo](https://github.com/LouisLou2)** &mdash; Avoid rebuilding AnimatedList and AnimatedGrid items when viewInsets change<br />
+  <sub>[#199306](https://github.com/flutter/flutter/pull/199306) opened on on December 24, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199306) 87 additions and 11 deletions in 3 files</sub><br />
+
+* **[sathis2003](https://github.com/sathis2003)** &mdash; [integration_test] Fix convertFlutterSurfaceToImage doc comment<br />
+  <sub>[#199320](https://github.com/flutter/flutter/pull/199320) opened on on December 24, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199320) 2 additions and 2 deletions in 1 file</sub><br />
 
