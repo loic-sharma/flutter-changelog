@@ -1399,7 +1399,7 @@
 
 ### December 19, 2026 to December 25, 2026
 
-10 commits.
+11 commits.
 
 * **[Mairramer](https://github.com/Mairramer)** &mdash; [material_ui] Fix OutlineInputBorder corner arcs when floating label gap lies within corner radius
   <sub>[#13794](https://github.com/flutter/packages/pull/13794) merged on December 22, 2026 &mdash; **Small:** [16 comments](https://github.com/flutter/packages/pull/13794) over 3 weeks, 116 additions and 2 deletions in 3 files</sub>
@@ -1419,6 +1419,11 @@
 * **[Paul Shin](https://github.com/toyaji)** &mdash; [camera_android_camerax] Fix zero-shutter-lag having no effect with ResolutionPreset.max
   <sub>[#13467](https://github.com/flutter/packages/pull/13467) merged on December 23, 2026 &mdash; **Large:** [35 comments](https://github.com/flutter/packages/pull/13467) over 1 month, 544 additions and 112 deletions in 5 files</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Camille Simon](https://github.com/camsim99), [Elijah Okoroh](https://github.com/okorohelijah)</sub>
+
+* **[jcheng](https://github.com/StanleyCocos)** &mdash; [cupertino_ui] Resolve custom dynamic colors in CupertinoActivityIndicator
+  <sub>[#13850](https://github.com/flutter/packages/pull/13850) merged on December 24, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/packages/pull/13850) over 3 weeks, 27 additions and 1 deletion in 3 files</sub>
+  <sub>Reviewed by: [Tong Mu](https://github.com/dkwingsmt), [Peter Kammer](https://github.com/pjkammer)</sub>
+  <sub><details><summary>1 image...</summary>![Before the fix in dark mode](https://github.com/user-attachments/assets/0af16472-5bf3-45e3-9bd0-345dbd2295fc) | ![After the fix in dark mode](https://github.com/user-attachments/assets/288b3955-dbfa-4a38-9211-c285149cd257)</details></sub>
 
 * **[Jakub Homlala](https://github.com/jhomlala)** &mdash; [cupertino_ui] Expose disabled state to semantics for CupertinoSlider
   <sub>[#13615](https://github.com/flutter/packages/pull/13615) merged on December 21, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/packages/pull/13615) over 1 month, 37 additions and 4 deletions in 3 files</sub>
@@ -1822,7 +1827,7 @@
 
 ### December 19, 2026 to December 25, 2026
 
-20 commits.
+22 commits.
 
 * **[Kevin Winardi](https://github.com/KevinWinardi)** &mdash; Reorganize project creation instructions in documentation
   <sub>[#14246](https://github.com/flutter/website/pull/14246) merged on December 23, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/website/pull/14246) over 5 days, 14 additions and 14 deletions in 1 file</sub>
@@ -1860,6 +1865,14 @@
 * **[Vinit Tailor](https://github.com/vinittailor)** &mdash; [www] Enable heading anchor links on blog post pages
   <sub>[#14250](https://github.com/flutter/website/pull/14250) merged on December 22, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14250) over 2 days, 47 additions and 3 deletions in 3 files</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Parker Lougheed](https://github.com/parlough)</sub>
+
+* **[Omigie Eghosa Maxwell ](https://github.com/Joyboymax)** &mdash; Clarify Flutter tutorial prerequisites
+  <sub>[#14286](https://github.com/flutter/website/pull/14286) merged on December 24, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14286) over 5 hours, 4 additions and 3 deletions in 1 file</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub>
+
+* **[Abdelrahman Essam](https://github.com/Abdelrahmanessam1254)** &mdash; Clarify how to switch to a specific Flutter version
+  <sub>[#14279](https://github.com/flutter/website/pull/14279) merged on December 24, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/website/pull/14279) over 7 hours, 14 additions and 2 deletions in 1 file</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub>
 
 * **[Abdallah Shaban](https://github.com/abdallahshaban557)** &mdash; Remove Romwe Fashion (SHEIN) showcase page and assets
   <sub>[#14287](https://github.com/flutter/website/pull/14287) merged on December 23, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/website/pull/14287) over 10 minutes, 0 additions and 49 deletions in 4 files</sub>

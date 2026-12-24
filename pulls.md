@@ -198,7 +198,7 @@
   <sub>[#197649](https://github.com/flutter/flutter/pull/197649) opened on on November 30, 2026 &mdash; **Small:** [20 comments](https://github.com/flutter/flutter/pull/197649) 207 additions and 15 deletions in 2 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix live test binding dropping pointer cancel on route push<br />
-  <sub>[#197689](https://github.com/flutter/flutter/pull/197689) opened on on December 1, 2026 &mdash; **Large:** [38 comments](https://github.com/flutter/flutter/pull/197689) 563 additions and 40 deletions in 2 files</sub><br />
+  <sub>[#197689](https://github.com/flutter/flutter/pull/197689) opened on on December 1, 2026 &mdash; **Large:** [41 comments](https://github.com/flutter/flutter/pull/197689) 621 additions and 40 deletions in 2 files</sub><br />
 
 * **[Diego Vargas](https://github.com/DiegoYeyoDev)** &mdash; Appbar pinned and floating behavior when scrolling with scrollbar<br />
   <sub>[#197727](https://github.com/flutter/flutter/pull/197727) opened on on December 1, 2026 &mdash; **Large:** [20 comments](https://github.com/flutter/flutter/pull/197727) 780 additions and 26 deletions in 3 files</sub><br />
@@ -213,7 +213,7 @@
   <sub>[#197818](https://github.com/flutter/flutter/pull/197818) opened on on December 3, 2026 &mdash; **Extra large:** [0 comments](https://github.com/flutter/flutter/pull/197818) 1867 additions and 107 deletions in 11 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix PageView jumping when viewportFraction changes during a fling<br />
-  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [44 comments](https://github.com/flutter/flutter/pull/197920) 998 additions and 5 deletions in 2 files</sub><br />
+  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [49 comments](https://github.com/flutter/flutter/pull/197920) 1200 additions and 5 deletions in 2 files</sub><br />
 
 * **[wperchinumio](https://github.com/wperchinumio)** &mdash; [macOS] Keep the role and label of disabled accessibility nodes<br />
   <sub>[#197985](https://github.com/flutter/flutter/pull/197985) opened on on December 5, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197985) 110 additions and 1 deletion in 2 files</sub><br />
@@ -435,7 +435,7 @@
   <sub>[#199156](https://github.com/flutter/flutter/pull/199156) opened on on December 22, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199156) 7 additions and 5 deletions in 2 files</sub><br />
 
 * **[Rebar Ahmad](https://github.com/Ahmadre)** &mdash; [Impeller] Keep the inverse of an affine matrix affine<br />
-  <sub>[#199157](https://github.com/flutter/flutter/pull/199157) opened on on December 22, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/199157) 93 additions and 4 deletions in 3 files</sub><br />
+  <sub>[#199157](https://github.com/flutter/flutter/pull/199157) opened on on December 22, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/199157) 107 additions and 4 deletions in 3 files</sub><br />
 
 * **[Aditya Singh](https://github.com/adityasinghin01-hash)** &mdash; [Android] Return null instead of crashing when image decoding throws<br />
   <sub>[#199169](https://github.com/flutter/flutter/pull/199169) opened on on December 22, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/199169) 62 additions and 5 deletions in 4 files</sub><br />
@@ -477,7 +477,7 @@
   <sub>[#199258](https://github.com/flutter/flutter/pull/199258) opened on on December 23, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/199258) 68 additions and 0 deletions in 2 files</sub><br />
 
 * **[Alexey Katsuro](https://github.com/AlexeyKatsuro)** &mdash; Keep selection edges anchored when a selection container moves<br />
-  <sub>[#199263](https://github.com/flutter/flutter/pull/199263) opened on on December 23, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199263) 145 additions and 35 deletions in 3 files</sub><br />
+  <sub>[#199263](https://github.com/flutter/flutter/pull/199263) opened on on December 23, 2026 &mdash; **Medium:** [8 comments](https://github.com/flutter/flutter/pull/199263) 340 additions and 51 deletions in 5 files</sub><br />
 
 * **[Faisal Ahmed](https://github.com/NerdFaisal404)** &mdash; Resolve symlinked workspace members for native assets builds<br />
   <sub>[#199268](https://github.com/flutter/flutter/pull/199268) opened on on December 23, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199268) 148 additions and 81 deletions in 5 files</sub><br />
@@ -487,4 +487,10 @@
 
 * **[Christopher Banck](https://github.com/vchrisb)** &mdash; [Android] Remove the pointer when a stylus or mouse stops hovering<br />
   <sub>[#199291](https://github.com/flutter/flutter/pull/199291) opened on on December 24, 2026 &mdash; **Large:** [10 comments](https://github.com/flutter/flutter/pull/199291) 710 additions and 13 deletions in 6 files</sub><br />
+
+* **[Jenil D Gohel](https://github.com/TheJenilDGohel)** &mdash; [Linux] Respect obscureText and autocorrect in text input configuration<br />
+  <sub>[#199293](https://github.com/flutter/flutter/pull/199293) opened on on December 24, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199293) 160 additions and 7 deletions in 2 files</sub><br />
+
+* **[Robotcell](https://github.com/Robotcell)** &mdash; docs: remove duplicated word in standalone_gles.md<br />
+  <sub>[#199305](https://github.com/flutter/flutter/pull/199305) opened on on December 24, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199305) 1 addition and 1 deletion in 1 file</sub><br />
 
