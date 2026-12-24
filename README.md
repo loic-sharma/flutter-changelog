@@ -1399,12 +1399,22 @@
 
 ### December 19, 2026 to December 25, 2026
 
-8 commits.
+10 commits.
 
 * **[Mairramer](https://github.com/Mairramer)** &mdash; [material_ui] Fix OutlineInputBorder corner arcs when floating label gap lies within corner radius<br />
   <sub>[#13794](https://github.com/flutter/packages/pull/13794) merged on December 22, 2026 &mdash; **Small:** [16 comments](https://github.com/flutter/packages/pull/13794) over 3 weeks, 116 additions and 2 deletions in 3 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tong Mu](https://github.com/dkwingsmt)</sub><br />
   <sub><details><summary>1 image...</summary><img width="634" height="256" alt="fixed-behavior" src="https://github.com/user-attachments/assets/80085271-888f-47df-bae8-26be6c9621d1" /></details></sub>
+
+* **[Rebar Ahmad](https://github.com/Ahmadre)** &mdash; [cupertino_ui] Fix the grid and edge lines in ProgressiveBlur<br />
+  <sub>[#14113](https://github.com/flutter/packages/pull/14113) merged on December 24, 2026 &mdash; **Small:** [14 comments](https://github.com/flutter/packages/pull/14113) over 2 days, 171 additions and 18 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tong Mu](https://github.com/dkwingsmt), [Peter Kammer](https://github.com/pjkammer)</sub><br />
+  <sub><details><summary>2 images...</summary>![The grid before and after](https://raw.githubusercontent.com/Ahmadre/packages/pr-assets-progressive-blur-half-resolution/fixes-grid.png)![Rows at the edge before and after](https://raw.githubusercontent.com/Ahmadre/packages/pr-assets-progressive-blur-half-resolution/fixes-edge-rows.png)</details></sub>
+
+* **[jcheng](https://github.com/StanleyCocos)** &mdash; [cupertino_ui] Fix dark mode colors for CupertinoLinearActivityIndicator<br />
+  <sub>[#13833](https://github.com/flutter/packages/pull/13833) merged on December 23, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/packages/pull/13833) over 3 weeks, 77 additions and 11 deletions in 3 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tong Mu](https://github.com/dkwingsmt), [Peter Kammer](https://github.com/pjkammer)</sub><br />
+  <sub><details><summary>1 image...</summary>![Before the fix](https://github.com/user-attachments/assets/ace77b63-71f8-4a47-a327-046b6de42f6d) | ![After the fix](https://github.com/user-attachments/assets/d343cf9e-20d1-48c6-80d3-165476629a96)</details></sub>
 
 * **[Paul Shin](https://github.com/toyaji)** &mdash; [camera_android_camerax] Fix zero-shutter-lag having no effect with ResolutionPreset.max<br />
   <sub>[#13467](https://github.com/flutter/packages/pull/13467) merged on December 23, 2026 &mdash; **Large:** [35 comments](https://github.com/flutter/packages/pull/13467) over 1 month, 544 additions and 112 deletions in 5 files</sub><br />
@@ -1812,7 +1822,7 @@
 
 ### December 19, 2026 to December 25, 2026
 
-19 commits.
+20 commits.
 
 * **[Kevin Winardi](https://github.com/KevinWinardi)** &mdash; Reorganize project creation instructions in documentation<br />
   <sub>[#14246](https://github.com/flutter/website/pull/14246) merged on December 23, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/website/pull/14246) over 5 days, 14 additions and 14 deletions in 1 file</sub><br />
@@ -1849,6 +1859,10 @@
 
 * **[Vinit Tailor](https://github.com/vinittailor)** &mdash; [www] Enable heading anchor links on blog post pages<br />
   <sub>[#14250](https://github.com/flutter/website/pull/14250) merged on December 22, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14250) over 2 days, 47 additions and 3 deletions in 3 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Parker Lougheed](https://github.com/parlough)</sub><br />
+
+* **[Abdallah Shaban](https://github.com/abdallahshaban557)** &mdash; Remove Romwe Fashion (SHEIN) showcase page and assets<br />
+  <sub>[#14287](https://github.com/flutter/website/pull/14287) merged on December 23, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/website/pull/14287) over 10 minutes, 0 additions and 49 deletions in 4 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Parker Lougheed](https://github.com/parlough)</sub><br />
 
 * **[Vinit Tailor](https://github.com/vinittailor)** &mdash; Document Linux Android Studio path and first-launch requirements for flutter doctor<br />

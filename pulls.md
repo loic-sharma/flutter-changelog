@@ -132,7 +132,7 @@
   <sub>[#196720](https://github.com/flutter/flutter/pull/196720) opened on on November 16, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/196720) 79 additions and 0 deletions in 2 files</sub><br />
 
 * **[Kevin Moore](https://github.com/kevmoo)** &mdash; [flutter_tools] Support flutter test --platform=firefox<br />
-  <sub>[#196730](https://github.com/flutter/flutter/pull/196730) opened on on November 16, 2026 &mdash; **Extra large:** [149 comments](https://github.com/flutter/flutter/pull/196730) 4510 additions and 265 deletions in 38 files</sub><br />
+  <sub>[#196730](https://github.com/flutter/flutter/pull/196730) opened on on November 16, 2026 &mdash; **Extra large:** [149 comments](https://github.com/flutter/flutter/pull/196730) 4562 additions and 264 deletions in 38 files</sub><br />
 
 * **[Mozixun](https://github.com/LFRon)** &mdash; [Linux] Drive frames at the display refresh rate<br />
   <sub>[#196776](https://github.com/flutter/flutter/pull/196776) opened on on November 17, 2026 &mdash; **Medium:** [22 comments](https://github.com/flutter/flutter/pull/196776) 389 additions and 8 deletions in 5 files</sub><br />
@@ -198,7 +198,7 @@
   <sub>[#197649](https://github.com/flutter/flutter/pull/197649) opened on on November 30, 2026 &mdash; **Small:** [20 comments](https://github.com/flutter/flutter/pull/197649) 207 additions and 15 deletions in 2 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix live test binding dropping pointer cancel on route push<br />
-  <sub>[#197689](https://github.com/flutter/flutter/pull/197689) opened on on December 1, 2026 &mdash; **Large:** [34 comments](https://github.com/flutter/flutter/pull/197689) 563 additions and 40 deletions in 2 files</sub><br />
+  <sub>[#197689](https://github.com/flutter/flutter/pull/197689) opened on on December 1, 2026 &mdash; **Large:** [38 comments](https://github.com/flutter/flutter/pull/197689) 563 additions and 40 deletions in 2 files</sub><br />
 
 * **[Diego Vargas](https://github.com/DiegoYeyoDev)** &mdash; Appbar pinned and floating behavior when scrolling with scrollbar<br />
   <sub>[#197727](https://github.com/flutter/flutter/pull/197727) opened on on December 1, 2026 &mdash; **Large:** [20 comments](https://github.com/flutter/flutter/pull/197727) 780 additions and 26 deletions in 3 files</sub><br />
@@ -213,7 +213,7 @@
   <sub>[#197818](https://github.com/flutter/flutter/pull/197818) opened on on December 3, 2026 &mdash; **Extra large:** [0 comments](https://github.com/flutter/flutter/pull/197818) 1867 additions and 107 deletions in 11 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix PageView jumping when viewportFraction changes during a fling<br />
-  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [38 comments](https://github.com/flutter/flutter/pull/197920) 998 additions and 5 deletions in 2 files</sub><br />
+  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [44 comments](https://github.com/flutter/flutter/pull/197920) 998 additions and 5 deletions in 2 files</sub><br />
 
 * **[wperchinumio](https://github.com/wperchinumio)** &mdash; [macOS] Keep the role and label of disabled accessibility nodes<br />
   <sub>[#197985](https://github.com/flutter/flutter/pull/197985) opened on on December 5, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197985) 110 additions and 1 deletion in 2 files</sub><br />
@@ -344,11 +344,11 @@
 * **[Miguel Mato](https://github.com/miguelmato)** &mdash; Fix BottomSheet closing when flung upwards below the close threshold<br />
   <sub>[#198888](https://github.com/flutter/flutter/pull/198888) opened on on December 17, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198888) 54 additions and 1 deletion in 2 files</sub><br />
 
-* **[danielleon-cmd](https://github.com/danielleon-cmd)** &mdash; Fix EditableText laying out on every rebuild at the default text size<br />
-  <sub>[#198916](https://github.com/flutter/flutter/pull/198916) opened on on December 17, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198916) 60 additions and 1 deletion in 2 files</sub><br />
-
 * **[Veli Bacik](https://github.com/VB10)** &mdash; [web] Keep the keyboard inset when an iOS device is rotated while editing<br />
   <sub>[#198918](https://github.com/flutter/flutter/pull/198918) opened on on December 17, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198918) 152 additions and 8 deletions in 3 files</sub><br />
+
+* **[Gray Mackall](https://github.com/gmackall)** &mdash; [Android] Wire dual-session ADPF performance hints and opt-out flag<br />
+  <sub>[#198936](https://github.com/flutter/flutter/pull/198936) opened on on December 18, 2026 &mdash; **Large:** [0 comments](https://github.com/flutter/flutter/pull/198936) 1118 additions and 51 deletions in 19 files</sub><br />
 
 * **[muralikrishmt](https://github.com/muralikrishmt)** &mdash; Use arrow_back_ios_new for the platform-adaptive back icon in update_icons.dart<br />
   <sub>[#198943](https://github.com/flutter/flutter/pull/198943) opened on on December 18, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198943) 18 additions and 5 deletions in 2 files</sub><br />
@@ -481,4 +481,10 @@
 
 * **[Faisal Ahmed](https://github.com/NerdFaisal404)** &mdash; Resolve symlinked workspace members for native assets builds<br />
   <sub>[#199268](https://github.com/flutter/flutter/pull/199268) opened on on December 23, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199268) 148 additions and 81 deletions in 5 files</sub><br />
+
+* **[Veli Bacik](https://github.com/VB10)** &mdash; [web] Remove stale ids from aria-owns when a semantics node is removed<br />
+  <sub>[#199290](https://github.com/flutter/flutter/pull/199290) opened on on December 23, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199290) 148 additions and 9 deletions in 2 files</sub><br />
+
+* **[Christopher Banck](https://github.com/vchrisb)** &mdash; [Android] Remove the pointer when a stylus or mouse stops hovering<br />
+  <sub>[#199291](https://github.com/flutter/flutter/pull/199291) opened on on December 24, 2026 &mdash; **Large:** [10 comments](https://github.com/flutter/flutter/pull/199291) 710 additions and 13 deletions in 6 files</sub><br />
 
