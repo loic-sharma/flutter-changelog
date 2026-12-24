@@ -500,3 +500,9 @@
 * **[sathis2003](https://github.com/sathis2003)** &mdash; [integration_test] Fix convertFlutterSurfaceToImage doc comment<br />
   <sub>[#199320](https://github.com/flutter/flutter/pull/199320) opened on on December 24, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199320) 2 additions and 2 deletions in 1 file</sub><br />
 
+* **[sathis2003](https://github.com/sathis2003)** &mdash; Fix Hero assertion when a Hero is replaced before a push is popped<br />
+  <sub>[#199333](https://github.com/flutter/flutter/pull/199333) opened on on December 24, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199333) 49 additions and 2 deletions in 2 files</sub><br />
+
+* **[Aryan Deshmukh](https://github.com/A-RYAN-1)** &mdash; Enable notifications and push messaging in headed Chrome mode<br />
+  <sub>[#199344](https://github.com/flutter/flutter/pull/199344) opened on on December 24, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199344) 36 additions and 4 deletions in 2 files</sub><br />
+
