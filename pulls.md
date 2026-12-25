@@ -500,6 +500,9 @@
 * **[sathis2003](https://github.com/sathis2003)** &mdash; Fix Hero assertion when a Hero is replaced before a push is popped<br />
   <sub>[#199333](https://github.com/flutter/flutter/pull/199333) opened on on December 24, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199333) 49 additions and 2 deletions in 2 files</sub><br />
 
+* **[Ali Ammar](https://github.com/Ali1Ammar)** &mdash; [flutter_tools] Support running iOS apps on Apple silicon Macs<br />
+  <sub>[#199350](https://github.com/flutter/flutter/pull/199350) opened on on December 24, 2026 &mdash; **Extra large:** [6 comments](https://github.com/flutter/flutter/pull/199350) 1597 additions and 122 deletions in 13 files</sub><br />
+
 * **[Andrea Sbrogiò](https://github.com/AndreSbro03)** &mdash; [Android] Hold one fewer image in ImageReaderSurfaceProducer<br />
   <sub>[#199357](https://github.com/flutter/flutter/pull/199357) opened on on December 24, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199357) 190 additions and 15 deletions in 13 files</sub><br />
 
@@ -508,4 +511,7 @@
 
 * **[Bhushan Chaudhari](https://github.com/Bhush2003)** &mdash; Fix NavigationToolbar middle spacing<br />
   <sub>[#199373](https://github.com/flutter/flutter/pull/199373) opened on on December 25, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199373) 52 additions and 1 deletion in 2 files</sub><br />
+
+* **[Chirag Dhunna](https://github.com/chiragdhunna)** &mdash; [web] Reuse ellipsis TextSpan in WebParagraph<br />
+  <sub>[#199389](https://github.com/flutter/flutter/pull/199389) opened on on December 25, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/199389) 36 additions and 22 deletions in 3 files</sub><br />
 
