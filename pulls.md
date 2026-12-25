@@ -128,9 +128,6 @@
 * **[Jhin Lee](https://github.com/leehack)** &mdash; Release Linux presentation renderables on the GTK main thread<br />
   <sub>[#196680](https://github.com/flutter/flutter/pull/196680) opened on on November 16, 2026 &mdash; **Large:** [4 comments](https://github.com/flutter/flutter/pull/196680) 812 additions and 4 deletions in 4 files</sub><br />
 
-* **[Jesse Lucas](https://github.com/jesselucas)** &mdash; [iOS] Skip focus blocked nodes when using VoiceOver<br />
-  <sub>[#196720](https://github.com/flutter/flutter/pull/196720) opened on on November 16, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/196720) 79 additions and 0 deletions in 2 files</sub><br />
-
 * **[Kevin Moore](https://github.com/kevmoo)** &mdash; [flutter_tools] Support flutter test --platform=firefox<br />
   <sub>[#196730](https://github.com/flutter/flutter/pull/196730) opened on on November 16, 2026 &mdash; **Extra large:** [149 comments](https://github.com/flutter/flutter/pull/196730) 4562 additions and 264 deletions in 38 files</sub><br />
 
@@ -503,6 +500,6 @@
 * **[sathis2003](https://github.com/sathis2003)** &mdash; Fix Hero assertion when a Hero is replaced before a push is popped<br />
   <sub>[#199333](https://github.com/flutter/flutter/pull/199333) opened on on December 24, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199333) 49 additions and 2 deletions in 2 files</sub><br />
 
-* **[Aryan Deshmukh](https://github.com/A-RYAN-1)** &mdash; Enable notifications and push messaging in headed Chrome mode<br />
-  <sub>[#199344](https://github.com/flutter/flutter/pull/199344) opened on on December 24, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199344) 36 additions and 4 deletions in 2 files</sub><br />
+* **[Andrea Sbrogiò](https://github.com/AndreSbro03)** &mdash; [Android] Hold one fewer image in ImageReaderSurfaceProducer<br />
+  <sub>[#199357](https://github.com/flutter/flutter/pull/199357) opened on on December 24, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199357) 190 additions and 15 deletions in 13 files</sub><br />
 
