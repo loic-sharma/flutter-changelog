@@ -510,7 +510,7 @@
   <sub>[#199366](https://github.com/flutter/flutter/pull/199366) opened on on December 25, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199366) 109 additions and 3 deletions in 2 files</sub><br />
 
 * **[Bhushan Chaudhari](https://github.com/Bhush2003)** &mdash; Fix NavigationToolbar middle spacing<br />
-  <sub>[#199373](https://github.com/flutter/flutter/pull/199373) opened on on December 25, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199373) 52 additions and 1 deletion in 2 files</sub><br />
+  <sub>[#199373](https://github.com/flutter/flutter/pull/199373) opened on on December 25, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199373) 52 additions and 1 deletion in 2 files</sub><br />
 
 * **[Chirag Dhunna](https://github.com/chiragdhunna)** &mdash; [web] Reuse ellipsis TextSpan in WebParagraph<br />
   <sub>[#199389](https://github.com/flutter/flutter/pull/199389) opened on on December 25, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/199389) 36 additions and 22 deletions in 3 files</sub><br />
