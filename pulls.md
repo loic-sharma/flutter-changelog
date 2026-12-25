@@ -503,3 +503,9 @@
 * **[Andrea Sbrogiò](https://github.com/AndreSbro03)** &mdash; [Android] Hold one fewer image in ImageReaderSurfaceProducer<br />
   <sub>[#199357](https://github.com/flutter/flutter/pull/199357) opened on on December 24, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199357) 190 additions and 15 deletions in 13 files</sub><br />
 
+* **[iaiao](https://github.com/wer-mathurin)** &mdash; Drain _dirtyNodes safely in FocusManager.applyFocusChangesIfNeeded<br />
+  <sub>[#199366](https://github.com/flutter/flutter/pull/199366) opened on on December 25, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199366) 109 additions and 3 deletions in 2 files</sub><br />
+
+* **[Bhushan Chaudhari](https://github.com/Bhush2003)** &mdash; Fix NavigationToolbar middle spacing<br />
+  <sub>[#199373](https://github.com/flutter/flutter/pull/199373) opened on on December 25, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199373) 52 additions and 1 deletion in 2 files</sub><br />
+
