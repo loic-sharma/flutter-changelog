@@ -539,3 +539,6 @@
 * **[mhmd aghajani](https://github.com/mhmd435)** &mdash; Clarify GestureDetector hit testing in padding<br />
   <sub>[#199421](https://github.com/flutter/flutter/pull/199421) opened on on December 26, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199421) 41 additions and 2 deletions in 2 files</sub><br />
 
+* **[Anas Saifi](https://github.com/anazr9)** &mdash; Don't build the gap to a far kept-alive child in SliverList<br />
+  <sub>[#199425](https://github.com/flutter/flutter/pull/199425) opened on on December 26, 2026 &mdash; **Large:** [6 comments](https://github.com/flutter/flutter/pull/199425) 884 additions and 9 deletions in 2 files</sub><br />
+
