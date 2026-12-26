@@ -530,3 +530,12 @@
 * **[Loïc Sharma](https://github.com/loic-sharma)** &mdash; [macOS] Error at startup when merged threads is disabled<br />
   <sub>[#199404](https://github.com/flutter/flutter/pull/199404) opened on on December 26, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199404) 85 additions and 25 deletions in 2 files</sub><br />
 
+* **[Reynaldo](https://github.com/reynaldots)** &mdash; fix(tool): Keep custom Chrome user-data-dir profiles intact<br />
+  <sub>[#199410](https://github.com/flutter/flutter/pull/199410) opened on on December 26, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/199410) 157 additions and 15 deletions in 2 files</sub><br />
+
+* **[mhmd aghajani](https://github.com/mhmd435)** &mdash; Migrate the zero-size surface test from TestSemantics to isSemantics<br />
+  <sub>[#199418](https://github.com/flutter/flutter/pull/199418) opened on on December 26, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199418) 16 additions and 22 deletions in 1 file</sub><br />
+
+* **[mhmd aghajani](https://github.com/mhmd435)** &mdash; Clarify GestureDetector hit testing in padding<br />
+  <sub>[#199421](https://github.com/flutter/flutter/pull/199421) opened on on December 26, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199421) 41 additions and 2 deletions in 2 files</sub><br />
+
