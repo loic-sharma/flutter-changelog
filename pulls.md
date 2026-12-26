@@ -65,6 +65,9 @@
 * **[Jackson Gardner](https://github.com/eyebrowsoffire)** &mdash; Compute engine content hash from HEAD and only fall back to merge-base on download failure<br />
   <sub>[#194029](https://github.com/flutter/flutter/pull/194029) opened on on October 8, 2026 &mdash; **Large:** [21 comments](https://github.com/flutter/flutter/pull/194029) 736 additions and 194 deletions in 12 files</sub><br />
 
+* **[Ikki Nishihara](https://github.com/haranishi)** &mdash; Fix TreeSliver painting during rapid toggles<br />
+  <sub>[#194172](https://github.com/flutter/flutter/pull/194172) opened on on October 11, 2026 &mdash; **Medium:** [12 comments](https://github.com/flutter/flutter/pull/194172) 348 additions and 1 deletion in 3 files</sub><br />
+
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [android_views] Make child window and view touch tests deterministic<br />
   <sub>[#194458](https://github.com/flutter/flutter/pull/194458) opened on on October 15, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/194458) 103 additions and 54 deletions in 5 files</sub><br />
 
@@ -523,4 +526,7 @@
 
 * **[Loïc Sharma](https://github.com/loic-sharma)** &mdash; [Windows] Error at startup when merged threads is disabled<br />
   <sub>[#199401](https://github.com/flutter/flutter/pull/199401) opened on on December 25, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/199401) 112 additions and 16 deletions in 8 files</sub><br />
+
+* **[Loïc Sharma](https://github.com/loic-sharma)** &mdash; [macOS] Error at startup when merged threads is disabled<br />
+  <sub>[#199404](https://github.com/flutter/flutter/pull/199404) opened on on December 26, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199404) 85 additions and 25 deletions in 2 files</sub><br />
 
