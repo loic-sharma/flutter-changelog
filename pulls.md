@@ -480,7 +480,7 @@
   <sub>[#199268](https://github.com/flutter/flutter/pull/199268) opened on on December 23, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199268) 148 additions and 81 deletions in 5 files</sub><br />
 
 * **[Veli Bacik](https://github.com/VB10)** &mdash; [web] Remove stale ids from aria-owns when a semantics node is removed<br />
-  <sub>[#199290](https://github.com/flutter/flutter/pull/199290) opened on on December 23, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199290) 148 additions and 9 deletions in 2 files</sub><br />
+  <sub>[#199290](https://github.com/flutter/flutter/pull/199290) opened on on December 23, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199290) 148 additions and 9 deletions in 2 files</sub><br />
 
 * **[Christopher Banck](https://github.com/vchrisb)** &mdash; [Android] Remove the pointer when a stylus or mouse stops hovering<br />
   <sub>[#199291](https://github.com/flutter/flutter/pull/199291) opened on on December 24, 2026 &mdash; **Large:** [12 comments](https://github.com/flutter/flutter/pull/199291) 710 additions and 13 deletions in 6 files</sub><br />
@@ -514,4 +514,13 @@
 
 * **[Chirag Dhunna](https://github.com/chiragdhunna)** &mdash; [web] Reuse ellipsis TextSpan in WebParagraph<br />
   <sub>[#199389](https://github.com/flutter/flutter/pull/199389) opened on on December 25, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/199389) 36 additions and 22 deletions in 3 files</sub><br />
+
+* **[Loïc Sharma](https://github.com/loic-sharma)** &mdash; [Linux] Log warning when merged threads is disabled<br />
+  <sub>[#199397](https://github.com/flutter/flutter/pull/199397) opened on on December 25, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199397) 136 additions and 33 deletions in 7 files</sub><br />
+
+* **[Loïc Sharma](https://github.com/loic-sharma)** &mdash; [macOS] Fix right control modifier flag mask<br />
+  <sub>[#199398](https://github.com/flutter/flutter/pull/199398) opened on on December 25, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199398) 220 additions and 12 deletions in 4 files</sub><br />
+
+* **[Loïc Sharma](https://github.com/loic-sharma)** &mdash; [Windows] Error at startup when merged threads is disabled<br />
+  <sub>[#199401](https://github.com/flutter/flutter/pull/199401) opened on on December 25, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/199401) 112 additions and 16 deletions in 8 files</sub><br />
 
