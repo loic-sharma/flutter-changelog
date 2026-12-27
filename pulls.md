@@ -542,3 +542,6 @@
 * **[Anas Saifi](https://github.com/anazr9)** &mdash; Don't build the gap to a far kept-alive child in SliverList<br />
   <sub>[#199425](https://github.com/flutter/flutter/pull/199425) opened on on December 26, 2026 &mdash; **Large:** [6 comments](https://github.com/flutter/flutter/pull/199425) 884 additions and 9 deletions in 2 files</sub><br />
 
+* **[Mouradd74](https://github.com/Mouradd74)** &mdash; [web] Preserve native keyboard input in HtmlElementView fields<br />
+  <sub>[#199447](https://github.com/flutter/flutter/pull/199447) opened on on December 27, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199447) 72 additions and 10 deletions in 2 files</sub><br />
+
