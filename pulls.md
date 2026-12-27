@@ -306,7 +306,7 @@
   <sub>[#198701](https://github.com/flutter/flutter/pull/198701) opened on on December 15, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198701) 184 additions and 15 deletions in 5 files</sub><br />
 
 * **[Alex Hughes](https://github.com/hughesyadaddy)** &mdash; [macOS] libc++ nothrow operator new in __lcxx_override (x86_64 dyld)<br />
-  <sub>[#198740](https://github.com/flutter/flutter/pull/198740) opened on on December 15, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/198740) 132 additions and 0 deletions in 4 files</sub><br />
+  <sub>[#198740](https://github.com/flutter/flutter/pull/198740) opened on on December 15, 2026 &mdash; **Small:** [10 comments](https://github.com/flutter/flutter/pull/198740) 237 additions and 0 deletions in 5 files</sub><br />
 
 * **[Влад Миннибаев](https://github.com/CreVL)** &mdash; Keep text selection out of covered Overlay entries<br />
   <sub>[#198792](https://github.com/flutter/flutter/pull/198792) opened on on December 16, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198792) 268 additions and 17 deletions in 5 files</sub><br />
