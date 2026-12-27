@@ -305,9 +305,6 @@
 * **[Joelle Mahfoud](https://github.com/joellemd)** &mdash; [Impeller] Apply an image shader's color filter exactly once<br />
   <sub>[#198701](https://github.com/flutter/flutter/pull/198701) opened on on December 15, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198701) 184 additions and 15 deletions in 5 files</sub><br />
 
-* **[Alex Hughes](https://github.com/hughesyadaddy)** &mdash; [macOS] libc++ nothrow operator new in __lcxx_override (x86_64 dyld)<br />
-  <sub>[#198740](https://github.com/flutter/flutter/pull/198740) opened on on December 15, 2026 &mdash; **Small:** [10 comments](https://github.com/flutter/flutter/pull/198740) 237 additions and 0 deletions in 5 files</sub><br />
-
 * **[Влад Миннибаев](https://github.com/CreVL)** &mdash; Keep text selection out of covered Overlay entries<br />
   <sub>[#198792](https://github.com/flutter/flutter/pull/198792) opened on on December 16, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198792) 268 additions and 17 deletions in 5 files</sub><br />
 
@@ -360,7 +357,7 @@
   <sub>[#198955](https://github.com/flutter/flutter/pull/198955) opened on on December 18, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/198955) 64 additions and 8 deletions in 5 files</sub><br />
 
 * **[Chirag Dhunna](https://github.com/chiragdhunna)** &mdash; [tool] Preserve escaped placeholders in custom device commands<br />
-  <sub>[#198960](https://github.com/flutter/flutter/pull/198960) opened on on December 18, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/198960) 28 additions and 9 deletions in 2 files</sub><br />
+  <sub>[#198960](https://github.com/flutter/flutter/pull/198960) opened on on December 18, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/198960) 28 additions and 9 deletions in 2 files</sub><br />
 
 * **[Vasilii Novozhilov](https://github.com/aNOOBisTheGod)** &mdash; [Engine] Skip the default font lookup in ParagraphStyle::GetTextStyle<br />
   <sub>[#198961](https://github.com/flutter/flutter/pull/198961) opened on on December 18, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198961) 29 additions and 4 deletions in 4 files</sub><br />
@@ -516,7 +513,7 @@
   <sub>[#199373](https://github.com/flutter/flutter/pull/199373) opened on on December 25, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199373) 52 additions and 1 deletion in 2 files</sub><br />
 
 * **[Chirag Dhunna](https://github.com/chiragdhunna)** &mdash; [web] Reuse ellipsis TextSpan in WebParagraph<br />
-  <sub>[#199389](https://github.com/flutter/flutter/pull/199389) opened on on December 25, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/199389) 36 additions and 22 deletions in 3 files</sub><br />
+  <sub>[#199389](https://github.com/flutter/flutter/pull/199389) opened on on December 25, 2026 &mdash; **Small:** [10 comments](https://github.com/flutter/flutter/pull/199389) 36 additions and 22 deletions in 3 files</sub><br />
 
 * **[Loïc Sharma](https://github.com/loic-sharma)** &mdash; [Linux] Log warning when merged threads is disabled<br />
   <sub>[#199397](https://github.com/flutter/flutter/pull/199397) opened on on December 25, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/flutter/pull/199397) 136 additions and 33 deletions in 7 files</sub><br />
@@ -544,4 +541,10 @@
 
 * **[Mouradd74](https://github.com/Mouradd74)** &mdash; [web] Preserve native keyboard input in HtmlElementView fields<br />
   <sub>[#199447](https://github.com/flutter/flutter/pull/199447) opened on on December 27, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199447) 72 additions and 10 deletions in 2 files</sub><br />
+
+* **[Mouradd74](https://github.com/Mouradd74)** &mdash; [Engine] Preserve difference blending when raster caching display lists<br />
+  <sub>[#199460](https://github.com/flutter/flutter/pull/199460) opened on on December 27, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199460) 35 additions and 0 deletions in 2 files</sub><br />
+
+* **[Abin V S](https://github.com/abinvs-2019)** &mdash; Dispose undelivered frames in MultiFrameImageStreamCompleter<br />
+  <sub>[#199466](https://github.com/flutter/flutter/pull/199466) opened on on December 27, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199466) 116 additions and 12 deletions in 2 files</sub><br />
 
