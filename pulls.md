@@ -548,3 +548,9 @@
 * **[Abin V S](https://github.com/abinvs-2019)** &mdash; Dispose undelivered frames in MultiFrameImageStreamCompleter<br />
   <sub>[#199466](https://github.com/flutter/flutter/pull/199466) opened on on December 27, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199466) 116 additions and 12 deletions in 2 files</sub><br />
 
+* **[T Shivanesh Kumar](https://github.com/tshivaneshk)** &mdash; Preserve ListView and GridView State during viewport offset correction<br />
+  <sub>[#199470](https://github.com/flutter/flutter/pull/199470) opened on on December 27, 2026 &mdash; **Extra large:** [0 comments](https://github.com/flutter/flutter/pull/199470) 1603 additions and 44 deletions in 4 files</sub><br />
+
+* **[neo1777](https://github.com/neo1777)** &mdash; [Flutter GPU] Load vertex shaders that have no inputs<br />
+  <sub>[#199476](https://github.com/flutter/flutter/pull/199476) opened on on December 27, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199476) 40 additions and 3 deletions in 2 files</sub><br />
+
