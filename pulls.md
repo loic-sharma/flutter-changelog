@@ -72,7 +72,7 @@
   <sub>[#194458](https://github.com/flutter/flutter/pull/194458) opened on on October 15, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/194458) 103 additions and 54 deletions in 5 files</sub><br />
 
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [flutter_tools] Build asset bundle for target member package when testing from workspace root<br />
-  <sub>[#194495](https://github.com/flutter/flutter/pull/194495) opened on on October 15, 2026 &mdash; **Large:** [6 comments](https://github.com/flutter/flutter/pull/194495) 631 additions and 42 deletions in 5 files</sub><br />
+  <sub>[#194495](https://github.com/flutter/flutter/pull/194495) opened on on October 15, 2026 &mdash; **Large:** [7 comments](https://github.com/flutter/flutter/pull/194495) 631 additions and 42 deletions in 5 files</sub><br />
 
 * **[Brandon Dick](https://github.com/brandonp2412)** &mdash; Add --no-uninstall to flutter run for Android<br />
   <sub>[#194531](https://github.com/flutter/flutter/pull/194531) opened on on October 16, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/194531) 69 additions and 0 deletions in 4 files</sub><br />
@@ -345,7 +345,7 @@
   <sub>[#198918](https://github.com/flutter/flutter/pull/198918) opened on on December 17, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198918) 152 additions and 8 deletions in 3 files</sub><br />
 
 * **[Gray Mackall](https://github.com/gmackall)** &mdash; [Android] Wire dual-session ADPF performance hints and opt-out flag<br />
-  <sub>[#198936](https://github.com/flutter/flutter/pull/198936) opened on on December 18, 2026 &mdash; **Large:** [0 comments](https://github.com/flutter/flutter/pull/198936) 1118 additions and 51 deletions in 19 files</sub><br />
+  <sub>[#198936](https://github.com/flutter/flutter/pull/198936) opened on on December 18, 2026 &mdash; **Large:** [0 comments](https://github.com/flutter/flutter/pull/198936) 1033 additions and 51 deletions in 19 files</sub><br />
 
 * **[muralikrishmt](https://github.com/muralikrishmt)** &mdash; Use arrow_back_ios_new for the platform-adaptive back icon in update_icons.dart<br />
   <sub>[#198943](https://github.com/flutter/flutter/pull/198943) opened on on December 18, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198943) 18 additions and 5 deletions in 2 files</sub><br />
@@ -556,4 +556,7 @@
 
 * **[kevin](https://github.com/kevin9327)** &mdash; Clear the Linux exit-application call after responding<br />
   <sub>[#199498](https://github.com/flutter/flutter/pull/199498) opened on on December 28, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199498) 2 additions and 0 deletions in 1 file</sub><br />
+
+* **[Sannidhya](https://github.com/TheGuyDangerous)** &mdash; [web] Size the scroll overflow before setting the scroll position<br />
+  <sub>[#199507](https://github.com/flutter/flutter/pull/199507) opened on on December 28, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199507) 71 additions and 10 deletions in 2 files</sub><br />
 

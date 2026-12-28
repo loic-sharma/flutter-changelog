@@ -768,9 +768,18 @@
 
 ## flutter/packages
 
+### December 26, 2026 to January 1, 2027
+
+1 commits.
+
+* **[Alex Frei](https://github.com/hm21)** &mdash; [material_ui] Make the DataTable semantics rect test independent of the transform<br />
+  <sub>[#14090](https://github.com/flutter/packages/pull/14090) merged on December 28, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/packages/pull/14090) over 1 week, 12 additions and 3 deletions in 1 file</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Elliott Brooks](https://github.com/elliette), [chunhtai](https://github.com/chunhtai)</sub><br />
+
 ### December 19, 2026 to December 25, 2026
 
-11 commits.
+<details>
+<summary>11 commits...</summary>
 
 * **[Mairramer](https://github.com/Mairramer)** &mdash; [material_ui] Fix OutlineInputBorder corner arcs when floating label gap lies within corner radius<br />
   <sub>[#13794](https://github.com/flutter/packages/pull/13794) merged on December 22, 2026 &mdash; **Small:** [16 comments](https://github.com/flutter/packages/pull/13794) over 3 weeks, 116 additions and 2 deletions in 3 files</sub><br />
@@ -819,6 +828,8 @@
 * **[engine-flutter-autoroll](https://github.com/engine-flutter-autoroll)** &mdash; Roll Flutter (stable) from 493b58a7f990 to fd84ba6db81a (7 revisions)<br />
   <sub>[#14127](https://github.com/flutter/packages/pull/14127) merged on December 22, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/packages/pull/14127) over 52 minutes, 1 addition and 1 deletion in 1 file</sub><br />
   <sub>Reviewed by: [Flutter GitHub Bot](https://github.com/fluttergithubbot)</sub><br />
+
+</details>
 
 ### December 12, 2026 to December 18, 2026
 
@@ -1060,9 +1071,23 @@
 
 ## flutter/website
 
+### December 26, 2026 to January 1, 2027
+
+2 commits.
+
+* **[Parker Lougheed](https://github.com/parlough)** &mdash; Redesign asides to better match both sites and improve accessibility<br />
+  <sub>[#14280](https://github.com/flutter/website/pull/14280) merged on December 28, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14280) over 5 days, 174 additions and 59 deletions in 7 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub><br />
+  <sub><details><summary>1 image...</summary><img width="620" height="592" alt="The ten redesigned aside types shown side by side in light and dark mode, each a rounded card tinted in its type's color." src="https://github.com/user-attachments/assets/8fd319dc-d903-4bde-9b29-c7f48202fb56" /></details></sub>
+
+* **[Ivan Morgillo](https://github.com/hamen)** &mdash; Update suboptimal Firebase links on GenUI get-started page<br />
+  <sub>[#14277](https://github.com/flutter/website/pull/14277) merged on December 28, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/website/pull/14277) over 5 days, 4 additions and 4 deletions in 1 file</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub><br />
+
 ### December 19, 2026 to December 25, 2026
 
-22 commits.
+<details>
+<summary>22 commits...</summary>
 
 * **[Kevin Winardi](https://github.com/KevinWinardi)** &mdash; Reorganize project creation instructions in documentation<br />
   <sub>[#14246](https://github.com/flutter/website/pull/14246) merged on December 23, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/website/pull/14246) over 5 days, 14 additions and 14 deletions in 1 file</sub><br />
@@ -1152,6 +1177,8 @@
 * **[Jess K](https://github.com/jesskuras)** &mdash; Note that Linux prerequisite package names vary by distro<br />
   <sub>[#14266](https://github.com/flutter/website/pull/14266) merged on December 21, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14266) over 52 minutes, 4 additions and 0 deletions in 2 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Abdallah Shaban](https://github.com/abdallahshaban557)</sub><br />
+
+</details>
 
 ### December 12, 2026 to December 18, 2026
 
