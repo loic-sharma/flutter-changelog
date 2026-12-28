@@ -297,7 +297,7 @@
   <sub>[#198668](https://github.com/flutter/flutter/pull/198668) opened on on December 15, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/198668) 0 additions and 169 deletions in 7 files</sub><br />
 
 * **[yexuan-henryye](https://github.com/yexuan910812)** &mdash; [web] Retire Skwasm context loss callbacks with their canvases<br />
-  <sub>[#198693](https://github.com/flutter/flutter/pull/198693) opened on on December 15, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198693) 213 additions and 13 deletions in 4 files</sub><br />
+  <sub>[#198693](https://github.com/flutter/flutter/pull/198693) opened on on December 15, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/198693) 213 additions and 13 deletions in 4 files</sub><br />
 
 * **[yexuan-henryye](https://github.com/yexuan910812)** &mdash; [web] Skip obsolete scenes waiting for a Skwasm surface<br />
   <sub>[#198694](https://github.com/flutter/flutter/pull/198694) opened on on December 15, 2026 &mdash; **Medium:** [9 comments](https://github.com/flutter/flutter/pull/198694) 303 additions and 41 deletions in 7 files</sub><br />
@@ -553,4 +553,7 @@
 
 * **[neo1777](https://github.com/neo1777)** &mdash; [Flutter GPU] Load vertex shaders that have no inputs<br />
   <sub>[#199476](https://github.com/flutter/flutter/pull/199476) opened on on December 27, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199476) 40 additions and 3 deletions in 2 files</sub><br />
+
+* **[kevin](https://github.com/kevin9327)** &mdash; Clear the Linux exit-application call after responding<br />
+  <sub>[#199498](https://github.com/flutter/flutter/pull/199498) opened on on December 28, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199498) 2 additions and 0 deletions in 1 file</sub><br />
 
