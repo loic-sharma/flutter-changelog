@@ -51,7 +51,7 @@
   <sub>[#193308](https://github.com/flutter/flutter/pull/193308) opened on on September 24, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/193308) 1 addition and 1 deletion in 1 file</sub><br />
 
 * **[Rahul Shah](https://github.com/rahulshahDEV)** &mdash; Preserve Android status bar theme brightness on startup<br />
-  <sub>[#193386](https://github.com/flutter/flutter/pull/193386) opened on on September 26, 2026 &mdash; **Small:** [13 comments](https://github.com/flutter/flutter/pull/193386) 75 additions and 2 deletions in 4 files</sub><br />
+  <sub>[#193386](https://github.com/flutter/flutter/pull/193386) opened on on September 26, 2026 &mdash; **Small:** [14 comments](https://github.com/flutter/flutter/pull/193386) 75 additions and 2 deletions in 4 files</sub><br />
 
 * **[Arno Victor](https://github.com/arnodorian1337)** &mdash; [security test] Validate LUCI commit pinning<br />
   <sub>[#193398](https://github.com/flutter/flutter/pull/193398) opened on on September 26, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/193398) 18 additions and 0 deletions in 1 file</sub><br />
@@ -66,7 +66,7 @@
   <sub>[#194029](https://github.com/flutter/flutter/pull/194029) opened on on October 8, 2026 &mdash; **Large:** [21 comments](https://github.com/flutter/flutter/pull/194029) 736 additions and 194 deletions in 12 files</sub><br />
 
 * **[Ikki Nishihara](https://github.com/haranishi)** &mdash; Fix TreeSliver painting during rapid toggles<br />
-  <sub>[#194172](https://github.com/flutter/flutter/pull/194172) opened on on October 11, 2026 &mdash; **Medium:** [14 comments](https://github.com/flutter/flutter/pull/194172) 348 additions and 1 deletion in 3 files</sub><br />
+  <sub>[#194172](https://github.com/flutter/flutter/pull/194172) opened on on October 11, 2026 &mdash; **Medium:** [16 comments](https://github.com/flutter/flutter/pull/194172) 422 additions and 4 deletions in 3 files</sub><br />
 
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [android_views] Make child window and view touch tests deterministic<br />
   <sub>[#194458](https://github.com/flutter/flutter/pull/194458) opened on on October 15, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/194458) 103 additions and 54 deletions in 5 files</sub><br />
@@ -278,8 +278,8 @@
 * **[gaaclarke](https://github.com/gaaclarke)** &mdash; [impeller] Adds FlutterContentCoords() and FlutterContentSize() for runtime shaders<br />
   <sub>[#198490](https://github.com/flutter/flutter/pull/198490) opened on on December 11, 2026 &mdash; **Large:** [16 comments](https://github.com/flutter/flutter/pull/198490) 510 additions and 47 deletions in 24 files</sub><br />
 
-* **[syed muhammad muhid](https://github.com/thenorthsolo)** &mdash; Test TableBorder borderRadius painting and keep it in scale/lerp<br />
-  <sub>[#198525](https://github.com/flutter/flutter/pull/198525) opened on on December 12, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198525) 152 additions and 1 deletion in 2 files</sub><br />
+* **[syed muhammad muhid](https://github.com/thenorthsolo)** &mdash; Add paint tests for rounded TableBorder corners<br />
+  <sub>[#198525](https://github.com/flutter/flutter/pull/198525) opened on on December 12, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/198525) 130 additions and 13 deletions in 1 file</sub><br />
 
 * **[Prasad  Navale](https://github.com/prasad2512)** &mdash; [Web] Detect and update alwaysUse24HourFormat on languagechange in web PlatformDispatcher<br />
   <sub>[#198590](https://github.com/flutter/flutter/pull/198590) opened on on December 14, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/198590) 141 additions and 0 deletions in 3 files</sub><br />
@@ -557,9 +557,18 @@
 * **[Sannidhya](https://github.com/TheGuyDangerous)** &mdash; [web] Size the scroll overflow before setting the scroll position<br />
   <sub>[#199507](https://github.com/flutter/flutter/pull/199507) opened on on December 28, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199507) 71 additions and 10 deletions in 2 files</sub><br />
 
+* **[Diego Vargas](https://github.com/DiegoYeyoDev)** &mdash; [iOS] Show the number pad for credit card number fields<br />
+  <sub>[#199534](https://github.com/flutter/flutter/pull/199534) opened on on December 28, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199534) 107 additions and 2 deletions in 2 files</sub><br />
+
 * **[Wonjeong Kim](https://github.com/awaykim)** &mdash; [a11y] Only mark semantics nodes as selectable if they have a selected state<br />
   <sub>[#199542](https://github.com/flutter/flutter/pull/199542) opened on on December 29, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199542) 14 additions and 6 deletions in 2 files</sub><br />
 
 * **[caimengnan-ops](https://github.com/caimengnan-ops)** &mdash; [flutter_tools] Cancel device log subscriptions when flutter drive fails to attach or start tests<br />
   <sub>[#199554](https://github.com/flutter/flutter/pull/199554) opened on on December 29, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199554) 96 additions and 10 deletions in 4 files</sub><br />
+
+* **[석정음 SEOK Jeongeum](https://github.com/seokjeongeum)** &mdash; [flutter_tools] Avoid caching stale missing-depfile input hashes<br />
+  <sub>[#199561](https://github.com/flutter/flutter/pull/199561) opened on on December 29, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199561) 144 additions and 1 deletion in 2 files</sub><br />
+
+* **[轩辕](https://github.com/zgzczzw)** &mdash; Clarify how Stack is sized when all children are positioned<br />
+  <sub>[#199566](https://github.com/flutter/flutter/pull/199566) opened on on December 29, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199566) 7 additions and 0 deletions in 1 file</sub><br />
 
