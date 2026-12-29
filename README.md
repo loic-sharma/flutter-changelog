@@ -785,7 +785,11 @@
 
 ### December 26, 2026 to January 1, 2027
 
-1 commits.
+2 commits.
+
+* **[khb-works](https://github.com/khb-works)** &mdash; [pigeon] Adds data class default values to Kotlin and Swift<br />
+  <sub>[#13561](https://github.com/flutter/packages/pull/13561) merged on December 29, 2026 &mdash; **Large:** [39 comments](https://github.com/flutter/packages/pull/13561) over 1 month, 978 additions and 113 deletions in 23 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tong Mu](https://github.com/dkwingsmt), [Tarrin Neal](https://github.com/tarrinneal)</sub><br />
 
 * **[Alex Frei](https://github.com/hm21)** &mdash; [material_ui] Make the DataTable semantics rect test independent of the transform<br />
   <sub>[#14090](https://github.com/flutter/packages/pull/14090) merged on December 28, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/packages/pull/14090) over 1 week, 12 additions and 3 deletions in 1 file</sub><br />

@@ -80,9 +80,6 @@
 * **[Sankalp Thakur](https://github.com/sankalpsthakur)** &mdash; Remove the remaining `X-UA-Compatible` meta tags<br />
   <sub>[#194687](https://github.com/flutter/flutter/pull/194687) opened on on October 18, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/194687) 0 additions and 4 deletions in 4 files</sub><br />
 
-* **[Kyrylo K.](https://github.com/krll-kov)** &mdash; Add --windows-aot-format to optionally build Windows x64 AOT snapshots as ELF again instead of PE/COFF<br />
-  <sub>[#194854](https://github.com/flutter/flutter/pull/194854) opened on on October 20, 2026 &mdash; **Medium:** [13 comments](https://github.com/flutter/flutter/pull/194854) 372 additions and 37 deletions in 15 files</sub><br />
-
 * **[LongCatIsLooong](https://github.com/LongCatIsLooong)** &mdash; Prevents private members on "open" classes from leaking into public API implementations<br />
   <sub>[#194898](https://github.com/flutter/flutter/pull/194898) opened on on October 20, 2026 &mdash; **Large:** [4 comments](https://github.com/flutter/flutter/pull/194898) 324 additions and 299 deletions in 43 files</sub><br />
 
@@ -213,7 +210,7 @@
   <sub>[#197818](https://github.com/flutter/flutter/pull/197818) opened on on December 3, 2026 &mdash; **Extra large:** [0 comments](https://github.com/flutter/flutter/pull/197818) 1867 additions and 107 deletions in 11 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix PageView jumping when viewportFraction changes during a fling<br />
-  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [51 comments](https://github.com/flutter/flutter/pull/197920) 1200 additions and 5 deletions in 2 files</sub><br />
+  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [53 comments](https://github.com/flutter/flutter/pull/197920) 1362 additions and 9 deletions in 2 files</sub><br />
 
 * **[wperchinumio](https://github.com/wperchinumio)** &mdash; [macOS] Keep the role and label of disabled accessibility nodes<br />
   <sub>[#197985](https://github.com/flutter/flutter/pull/197985) opened on on December 5, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197985) 110 additions and 1 deletion in 2 files</sub><br />
@@ -562,4 +559,7 @@
 
 * **[Wonjeong Kim](https://github.com/awaykim)** &mdash; [a11y] Only mark semantics nodes as selectable if they have a selected state<br />
   <sub>[#199542](https://github.com/flutter/flutter/pull/199542) opened on on December 29, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199542) 14 additions and 6 deletions in 2 files</sub><br />
+
+* **[caimengnan-ops](https://github.com/caimengnan-ops)** &mdash; [flutter_tools] Cancel device log subscriptions when flutter drive fails to attach or start tests<br />
+  <sub>[#199554](https://github.com/flutter/flutter/pull/199554) opened on on December 29, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199554) 96 additions and 10 deletions in 4 files</sub><br />
 
