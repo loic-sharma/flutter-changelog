@@ -2,9 +2,22 @@
 
 ## flutter/flutter
 
+### December 26, 2026 to January 1, 2027
+
+2 commits.
+
+* **[Bruno Viana de Siqueira](https://github.com/brunovsiqueira)** &mdash; [iOS] Map credit card and birthday AutofillHints to UITextContentType
+  <sub>[#197611](https://github.com/flutter/flutter/pull/197611) merged on December 28, 2026 &mdash; **Small:** [23 comments](https://github.com/flutter/flutter/pull/197611) over 4 weeks, 127 additions and 28 deletions in 3 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [LongCatIsLooong](https://github.com/LongCatIsLooong), [LouiseHsu](https://github.com/LouiseHsu)</sub>
+
+* **[Kevin Moore](https://github.com/kevmoo)** &mdash; [flutter_tools] Mark flutter pub global deprecated in help output
+  <sub>[#198928](https://github.com/flutter/flutter/pull/198928) merged on December 28, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/198928) over 1 week, 6 additions and 1 deletion in 2 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Michael Thomsen](https://github.com/mit-mit)</sub>
+
 ### December 19, 2026 to December 25, 2026
 
-12 commits.
+<details>
+<summary>12 commits...</summary>
 
 * **[NemesisDev](https://github.com/NemesisDevX)** &mdash; [a11y] Remove pinned children pushed out of view by their SliverMainAxisGroup's end from semantics
   <sub>[#196016](https://github.com/flutter/flutter/pull/196016) merged on December 22, 2026 &mdash; **Small:** [22 comments](https://github.com/flutter/flutter/pull/196016) over 1 month, 264 additions and 1 deletion in 2 files</sub>
@@ -53,6 +66,8 @@
 * **[flutteractionsbot](https://github.com/flutteractionsbot)** &mdash; Sync CHANGELOG.md from stable
   <sub>[#199142](https://github.com/flutter/flutter/pull/199142) merged on December 21, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199142) over 55 minutes, 6 additions and 1 deletion in 1 file</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [LongCatIsLooong](https://github.com/LongCatIsLooong)</sub>
+
+</details>
 
 ### December 12, 2026 to December 18, 2026
 
@@ -1073,12 +1088,46 @@
 
 ### December 26, 2026 to January 1, 2027
 
-2 commits.
+10 commits.
+
+* **[Parker Lougheed](https://github.com/parlough)** &mdash; Improve Flutter Bench methodology cards and responsive layout
+  <sub>[#14268](https://github.com/flutter/website/pull/14268) merged on December 28, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/website/pull/14268) over 6 days, 127 additions and 77 deletions in 4 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Connie Ooi ](https://github.com/conooi)</sub>
+  <sub><details><summary>3 images...</summary><img height="240" alt="Before and after screenshot of launch suite spectrum" src="https://github.com/user-attachments/assets/1db4360a-228f-401f-abf7-74bce5b48526" /><img height="240" alt="Before and after screenshot of result scale" src="https://github.com/user-attachments/assets/429781c0-5027-4754-a23a-c73f12a71a8a" /><img height="240" alt="Before and after screenshot of file tree" src="https://github.com/user-attachments/assets/74cec3aa-c58e-4b87-aa1b-99a72b617953" /></details></sub>
+
+* **[Parker Lougheed](https://github.com/parlough)** &mdash; Improve Flutter Bench filter layout and contrast
+  <sub>[#14267](https://github.com/flutter/website/pull/14267) merged on December 28, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/website/pull/14267) over 6 days, 89 additions and 119 deletions in 2 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Connie Ooi ](https://github.com/conooi)</sub>
+  <sub><details><summary>3 images...</summary><img height="240" alt="Before and after screenshot of unselected filters" src="https://github.com/user-attachments/assets/58f4de5e-7ece-4c14-bc0d-abab03f7b30c" /><img height="240" alt="Before and after screenshot of selected filters" src="https://github.com/user-attachments/assets/a3915916-cf39-425f-9c3d-633d25e5aad6" /><img height="240" alt="Before and after screenshot of chart axis selectors" src="https://github.com/user-attachments/assets/3ab33042-177b-49ef-aebb-a37fbf5ca9b0" /></details></sub>
 
 * **[Parker Lougheed](https://github.com/parlough)** &mdash; Redesign asides to better match both sites and improve accessibility
   <sub>[#14280](https://github.com/flutter/website/pull/14280) merged on December 28, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14280) over 5 days, 174 additions and 59 deletions in 7 files</sub>
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub>
   <sub><details><summary>1 image...</summary><img width="620" height="592" alt="The ten redesigned aside types shown side by side in light and dark mode, each a rounded card tinted in its type's color." src="https://github.com/user-attachments/assets/8fd319dc-d903-4bde-9b29-c7f48202fb56" /></details></sub>
+
+* **[Parker Lougheed](https://github.com/parlough)** &mdash; Clean up the aside parser and rename alerts to asides
+  <sub>[#14281](https://github.com/flutter/website/pull/14281) merged on December 28, 2026 &mdash; **Large:** [3 comments](https://github.com/flutter/website/pull/14281) over 5 days, 489 additions and 373 deletions in 16 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Connie Ooi ](https://github.com/conooi)</sub>
+
+* **[Parker Lougheed](https://github.com/parlough)** &mdash; Make warning asides look more severe than cautions
+  <sub>[#14282](https://github.com/flutter/website/pull/14282) merged on December 28, 2026 &mdash; **Small:** [14 comments](https://github.com/flutter/website/pull/14282) over 5 days, 70 additions and 64 deletions in 44 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub>
+
+* **[Parker Lougheed](https://github.com/parlough)** &mdash; Fix and improve existing asides
+  <sub>[#14284](https://github.com/flutter/website/pull/14284) merged on December 29, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/website/pull/14284) over 5 days, 60 additions and 65 deletions in 47 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Connie Ooi ](https://github.com/conooi)</sub>
+
+* **[Parker Lougheed](https://github.com/parlough)** &mdash; Add contributor docs for asides
+  <sub>[#14283](https://github.com/flutter/website/pull/14283) merged on December 28, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14283) over 5 days, 298 additions and 0 deletions in 4 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Connie Ooi ](https://github.com/conooi)</sub>
+
+* **[Parker Lougheed](https://github.com/parlough)** &mdash; Update sites to use Dart Sass 2
+  <sub>[#14293](https://github.com/flutter/website/pull/14293) merged on December 28, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/website/pull/14293) over 1 hour, 3 additions and 3 deletions in 2 files</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Connie Ooi ](https://github.com/conooi)</sub>
+
+* **[Ivan Morgillo](https://github.com/hamen)** &mdash; Fix R8 flag contradiction and manifest table on Android deployment page
+  <sub>[#14292](https://github.com/flutter/website/pull/14292) merged on December 28, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/website/pull/14292) over 7 hours, 6 additions and 7 deletions in 1 file</sub>
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Connie Ooi ](https://github.com/conooi)</sub>
 
 * **[Ivan Morgillo](https://github.com/hamen)** &mdash; Update suboptimal Firebase links on GenUI get-started page
   <sub>[#14277](https://github.com/flutter/website/pull/14277) merged on December 28, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/website/pull/14277) over 5 days, 4 additions and 4 deletions in 1 file</sub>

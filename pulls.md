@@ -66,7 +66,7 @@
   <sub>[#194029](https://github.com/flutter/flutter/pull/194029) opened on on October 8, 2026 &mdash; **Large:** [21 comments](https://github.com/flutter/flutter/pull/194029) 736 additions and 194 deletions in 12 files</sub><br />
 
 * **[Ikki Nishihara](https://github.com/haranishi)** &mdash; Fix TreeSliver painting during rapid toggles<br />
-  <sub>[#194172](https://github.com/flutter/flutter/pull/194172) opened on on October 11, 2026 &mdash; **Medium:** [12 comments](https://github.com/flutter/flutter/pull/194172) 348 additions and 1 deletion in 3 files</sub><br />
+  <sub>[#194172](https://github.com/flutter/flutter/pull/194172) opened on on October 11, 2026 &mdash; **Medium:** [14 comments](https://github.com/flutter/flutter/pull/194172) 348 additions and 1 deletion in 3 files</sub><br />
 
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [android_views] Make child window and view touch tests deterministic<br />
   <sub>[#194458](https://github.com/flutter/flutter/pull/194458) opened on on October 15, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/194458) 103 additions and 54 deletions in 5 files</sub><br />
@@ -213,7 +213,7 @@
   <sub>[#197818](https://github.com/flutter/flutter/pull/197818) opened on on December 3, 2026 &mdash; **Extra large:** [0 comments](https://github.com/flutter/flutter/pull/197818) 1867 additions and 107 deletions in 11 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix PageView jumping when viewportFraction changes during a fling<br />
-  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [49 comments](https://github.com/flutter/flutter/pull/197920) 1200 additions and 5 deletions in 2 files</sub><br />
+  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [51 comments](https://github.com/flutter/flutter/pull/197920) 1200 additions and 5 deletions in 2 files</sub><br />
 
 * **[wperchinumio](https://github.com/wperchinumio)** &mdash; [macOS] Keep the role and label of disabled accessibility nodes<br />
   <sub>[#197985](https://github.com/flutter/flutter/pull/197985) opened on on December 5, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197985) 110 additions and 1 deletion in 2 files</sub><br />
@@ -555,8 +555,11 @@
   <sub>[#199476](https://github.com/flutter/flutter/pull/199476) opened on on December 27, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199476) 40 additions and 3 deletions in 2 files</sub><br />
 
 * **[kevin](https://github.com/kevin9327)** &mdash; Clear the Linux exit-application call after responding<br />
-  <sub>[#199498](https://github.com/flutter/flutter/pull/199498) opened on on December 28, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199498) 2 additions and 0 deletions in 1 file</sub><br />
+  <sub>[#199498](https://github.com/flutter/flutter/pull/199498) opened on on December 28, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199498) 98 additions and 0 deletions in 2 files</sub><br />
 
 * **[Sannidhya](https://github.com/TheGuyDangerous)** &mdash; [web] Size the scroll overflow before setting the scroll position<br />
   <sub>[#199507](https://github.com/flutter/flutter/pull/199507) opened on on December 28, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199507) 71 additions and 10 deletions in 2 files</sub><br />
+
+* **[Wonjeong Kim](https://github.com/awaykim)** &mdash; [a11y] Only mark semantics nodes as selectable if they have a selected state<br />
+  <sub>[#199542](https://github.com/flutter/flutter/pull/199542) opened on on December 29, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199542) 14 additions and 6 deletions in 2 files</sub><br />
 
