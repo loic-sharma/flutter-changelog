@@ -155,6 +155,9 @@
 * **[Andy Wolff](https://github.com/andywolff)** &mdash; Add animated engine teardown test to android_hardware_smoke_test<br />
   <sub>[#197002](https://github.com/flutter/flutter/pull/197002) opened on on November 19, 2026 &mdash; **Medium:** [2 comments](https://github.com/flutter/flutter/pull/197002) 426 additions and 21 deletions in 9 files</sub><br />
 
+* **[SaiTatter](https://github.com/saitatter)** &mdash; [display_list] Only promote stroked single-line paths to DrawLine<br />
+  <sub>[#197089](https://github.com/flutter/flutter/pull/197089) opened on on November 20, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/197089) 27 additions and 7 deletions in 2 files</sub><br />
+
 * **[Chebel Seif ](https://github.com/phantome001)** &mdash; Add default duration and curve to PageController animations<br />
   <sub>[#197215](https://github.com/flutter/flutter/pull/197215) opened on on November 23, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197215) 94 additions and 36 deletions in 2 files</sub><br />
 
@@ -347,7 +350,7 @@
 * **[muralikrishmt](https://github.com/muralikrishmt)** &mdash; Use arrow_back_ios_new for the platform-adaptive back icon in update_icons.dart<br />
   <sub>[#198943](https://github.com/flutter/flutter/pull/198943) opened on on December 18, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198943) 18 additions and 5 deletions in 2 files</sub><br />
 
-* **[Qinghuan Xia](https://github.com/xiaquwan1001)** &mdash; Forward wrap override in VerboseLogger<br />
+* **[Qinghuan Xia](https://github.com/xuqianhui1001)** &mdash; Forward wrap override in VerboseLogger<br />
   <sub>[#198945](https://github.com/flutter/flutter/pull/198945) opened on on December 18, 2026 &mdash; **Small:** [20 comments](https://github.com/flutter/flutter/pull/198945) 59 additions and 3 deletions in 2 files</sub><br />
 
 * **[Nurullah Türkoğlu](https://github.com/nurullahturkoglu)** &mdash; [tool] Make copied framework dSYMs writable<br />
@@ -567,7 +570,7 @@
   <sub>[#199554](https://github.com/flutter/flutter/pull/199554) opened on on December 29, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199554) 96 additions and 10 deletions in 4 files</sub><br />
 
 * **[석정음 SEOK Jeongeum](https://github.com/seokjeongeum)** &mdash; [flutter_tools] Avoid caching stale missing-depfile input hashes<br />
-  <sub>[#199561](https://github.com/flutter/flutter/pull/199561) opened on on December 29, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199561) 144 additions and 1 deletion in 2 files</sub><br />
+  <sub>[#199561](https://github.com/flutter/flutter/pull/199561) opened on on December 29, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199561) 144 additions and 1 deletion in 2 files</sub><br />
 
 * **[轩辕](https://github.com/zgzczzw)** &mdash; Clarify how Stack is sized when all children are positioned<br />
   <sub>[#199566](https://github.com/flutter/flutter/pull/199566) opened on on December 29, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199566) 7 additions and 0 deletions in 1 file</sub><br />
@@ -592,4 +595,7 @@
 
 * **[Kevin Moore](https://github.com/kevmoo)** &mdash; [web] Guard felt Firefox install on LUCI and skip macOS bundle policy<br />
   <sub>[#199602](https://github.com/flutter/flutter/pull/199602) opened on on December 30, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/199602) 154 additions and 28 deletions in 3 files</sub><br />
+
+* **[鲸落.](https://github.com/xiaojunnanya)** &mdash; Report render object widget builds to debug rebuild hooks<br />
+  <sub>[#199614](https://github.com/flutter/flutter/pull/199614) opened on on December 30, 2026 &mdash; **Medium:** [2 comments](https://github.com/flutter/flutter/pull/199614) 350 additions and 17 deletions in 3 files</sub><br />
 

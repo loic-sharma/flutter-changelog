@@ -1224,11 +1224,11 @@
   <sub>[#14253](https://github.com/flutter/website/pull/14253) merged on December 23, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/website/pull/14253) over 2 days, 33 additions and 17 deletions in 2 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub><br />
 
-* **[marwan2585](https://github.com/marwan2585)** &mdash; docs: explain stack traces and reporting with Result errors<br />
+* **[Marwan Mahmoud](https://github.com/marwan2585)** &mdash; docs: explain stack traces and reporting with Result errors<br />
   <sub>[#14218](https://github.com/flutter/website/pull/14218) merged on December 22, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/website/pull/14218) over 1 week, 12 additions and 0 deletions in 1 file</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub><br />
 
-* **[marwan2585](https://github.com/marwan2585)** &mdash; Make the Flutter Android flavor snippet pasteable<br />
+* **[Marwan Mahmoud](https://github.com/marwan2585)** &mdash; Make the Flutter Android flavor snippet pasteable<br />
   <sub>[#14216](https://github.com/flutter/website/pull/14216) merged on December 22, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/website/pull/14216) over 1 week, 11 additions and 23 deletions in 1 file</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub><br />
 
