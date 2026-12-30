@@ -572,3 +572,24 @@
 * **[轩辕](https://github.com/zgzczzw)** &mdash; Clarify how Stack is sized when all children are positioned<br />
   <sub>[#199566](https://github.com/flutter/flutter/pull/199566) opened on on December 29, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199566) 7 additions and 0 deletions in 1 file</sub><br />
 
+* **[Mohellebi Abdessalem](https://github.com/AbdeMohlbi)** &mdash; Better for in loops in the framework<br />
+  <sub>[#199580](https://github.com/flutter/flutter/pull/199580) opened on on December 29, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199580) 14 additions and 17 deletions in 6 files</sub><br />
+
+* **[aydin guven](https://github.com/eskimetalci)** &mdash; Clear FocusNode.context when its attachment is detached<br />
+  <sub>[#199587](https://github.com/flutter/flutter/pull/199587) opened on on December 29, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/199587) 111 additions and 3 deletions in 5 files</sub><br />
+
+* **[bobathanbanks](https://github.com/bobathanbanks)** &mdash; [web] Keep the trackpad hovering while a mouse button is down<br />
+  <sub>[#199588](https://github.com/flutter/flutter/pull/199588) opened on on December 29, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199588) 97 additions and 2 deletions in 2 files</sub><br />
+
+* **[Jerry Bool](https://github.com/jerry-bool)** &mdash; [Impeller] Match rounded clip coverage in FirstPassDispatcher<br />
+  <sub>[#199591](https://github.com/flutter/flutter/pull/199591) opened on on December 29, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199591) 179 additions and 21 deletions in 4 files</sub><br />
+
+* **[Hannah Jin](https://github.com/hannah-hyj)** &mdash; TextStyle.merge, copyWith and apply: a later color replaces an earlier Paint<br />
+  <sub>[#199594](https://github.com/flutter/flutter/pull/199594) opened on on December 29, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199594) 78 additions and 48 deletions in 2 files</sub><br />
+
+* **[Abdelrahman Essam](https://github.com/Abdelrahmanessam1254)** &mdash; [flutter_tools] Say in the --trace-to-file help that the path is on the device<br />
+  <sub>[#199601](https://github.com/flutter/flutter/pull/199601) opened on on December 30, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199601) 18 additions and 4 deletions in 3 files</sub><br />
+
+* **[Kevin Moore](https://github.com/kevmoo)** &mdash; [web] Guard felt Firefox install on LUCI and skip macOS bundle policy<br />
+  <sub>[#199602](https://github.com/flutter/flutter/pull/199602) opened on on December 30, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/199602) 154 additions and 28 deletions in 3 files</sub><br />
+

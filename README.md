@@ -4,11 +4,20 @@
 
 ### December 26, 2026 to January 1, 2027
 
-2 commits.
+4 commits.
+
+* **[Alex Frei](https://github.com/hm21)** &mdash;  feat(table): add support for colSpan and rowSpan in TableCell<br />
+  <sub>[#177102](https://github.com/flutter/flutter/pull/177102) merged on December 29, 2026 &mdash; **Extra large:** [373 comments](https://github.com/flutter/flutter/pull/177102) over 14 months, 4368 additions and 193 deletions in 8 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [chunhtai](https://github.com/chunhtai), [Victor Sanni](https://github.com/victorsanni), [Kate Lovett](https://github.com/Piinks)</sub><br />
+  <sub><details><summary>2 images...</summary><img width="350" alt="image" src="https://github.com/user-attachments/assets/eaa2a0fc-2c75-41f7-829d-02f355608ecc" /><img width="350" alt="image" src="https://github.com/user-attachments/assets/96d385dd-0082-46f7-aa28-e20db47abef8" /></details></sub>
 
 * **[Bruno Viana de Siqueira](https://github.com/brunovsiqueira)** &mdash; [iOS] Map credit card and birthday AutofillHints to UITextContentType<br />
   <sub>[#197611](https://github.com/flutter/flutter/pull/197611) merged on December 28, 2026 &mdash; **Small:** [23 comments](https://github.com/flutter/flutter/pull/197611) over 4 weeks, 127 additions and 28 deletions in 3 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [LongCatIsLooong](https://github.com/LongCatIsLooong), [LouiseHsu](https://github.com/LouiseHsu)</sub><br />
+
+* **[SaiTatter](https://github.com/saitatter)** &mdash; Graft an OverlayPortal's overlay child only to its own traversal parent<br />
+  <sub>[#196504](https://github.com/flutter/flutter/pull/196504) merged on December 29, 2026 &mdash; **Medium:** [16 comments](https://github.com/flutter/flutter/pull/196504) over 1 month, 298 additions and 6 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [Victor Sanni](https://github.com/victorsanni), [gemini-code-assist](https://github.com/apps/gemini-code-assist), [chunhtai](https://github.com/chunhtai), [Hannah Jin](https://github.com/hannah-hyj)</sub><br />
 
 * **[Kevin Moore](https://github.com/kevmoo)** &mdash; [flutter_tools] Mark flutter pub global deprecated in help output<br />
   <sub>[#198928](https://github.com/flutter/flutter/pull/198928) merged on December 28, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/198928) over 1 week, 6 additions and 1 deletion in 2 files</sub><br />
@@ -785,11 +794,19 @@
 
 ### December 26, 2026 to January 1, 2027
 
-2 commits.
+4 commits.
 
 * **[khb-works](https://github.com/khb-works)** &mdash; [pigeon] Adds data class default values to Kotlin and Swift<br />
   <sub>[#13561](https://github.com/flutter/packages/pull/13561) merged on December 29, 2026 &mdash; **Large:** [39 comments](https://github.com/flutter/packages/pull/13561) over 1 month, 978 additions and 113 deletions in 23 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tong Mu](https://github.com/dkwingsmt), [Tarrin Neal](https://github.com/tarrinneal)</sub><br />
+
+* **[Renzo Olivares](https://github.com/Renzo-Olivares)** &mdash; [video_player_android] Avoid eager player class loading in plugin constructor<br />
+  <sub>[#14068](https://github.com/flutter/packages/pull/14068) merged on December 29, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/packages/pull/14068) over 1 week, 108 additions and 16 deletions in 4 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Gray Mackall](https://github.com/gmackall)</sub><br />
+
+* **[Renzo Olivares](https://github.com/Renzo-Olivares)** &mdash; [url_launcher_android] Avoid eager Kotlin setOf() initialization on startup<br />
+  <sub>[#14067](https://github.com/flutter/packages/pull/14067) merged on December 29, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/packages/pull/14067) over 1 week, 37 additions and 5 deletions in 4 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Gray Mackall](https://github.com/gmackall)</sub><br />
 
 * **[Alex Frei](https://github.com/hm21)** &mdash; [material_ui] Make the DataTable semantics rect test independent of the transform<br />
   <sub>[#14090](https://github.com/flutter/packages/pull/14090) merged on December 28, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/packages/pull/14090) over 1 week, 12 additions and 3 deletions in 1 file</sub><br />
@@ -1092,7 +1109,7 @@
 
 ### December 26, 2026 to January 1, 2027
 
-10 commits.
+12 commits.
 
 * **[Parker Lougheed](https://github.com/parlough)** &mdash; Improve Flutter Bench methodology cards and responsive layout<br />
   <sub>[#14268](https://github.com/flutter/website/pull/14268) merged on December 28, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/website/pull/14268) over 6 days, 127 additions and 77 deletions in 4 files</sub><br />
@@ -1127,6 +1144,14 @@
 
 * **[Parker Lougheed](https://github.com/parlough)** &mdash; Update sites to use Dart Sass 2<br />
   <sub>[#14293](https://github.com/flutter/website/pull/14293) merged on December 28, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/website/pull/14293) over 1 hour, 3 additions and 3 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Connie Ooi ](https://github.com/conooi)</sub><br />
+
+* **[Kevin Moore](https://github.com/kevmoo)** &mdash; Add metric-matched font fallbacks in `site_shared` to eliminate CLS<br />
+  <sub>[#14294](https://github.com/flutter/website/pull/14294) merged on December 29, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/website/pull/14294) over 17 hours, 234 additions and 3 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Connie Ooi ](https://github.com/conooi)</sub><br />
+
+* **[boztopuz](https://github.com/boztopuz)** &mdash; Update Appcircle blog link in testing overview<br />
+  <sub>[#14295](https://github.com/flutter/website/pull/14295) merged on December 29, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/website/pull/14295) over 8 hours, 1 addition and 1 deletion in 1 file</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Connie Ooi ](https://github.com/conooi)</sub><br />
 
 * **[Ivan Morgillo](https://github.com/hamen)** &mdash; Fix R8 flag contradiction and manifest table on Android deployment page<br />
