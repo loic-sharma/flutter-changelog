@@ -350,7 +350,7 @@
 * **[muralikrishmt](https://github.com/muralikrishmt)** &mdash; Use arrow_back_ios_new for the platform-adaptive back icon in update_icons.dart<br />
   <sub>[#198943](https://github.com/flutter/flutter/pull/198943) opened on on December 18, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/198943) 18 additions and 5 deletions in 2 files</sub><br />
 
-* **[Qinghuan Xia](https://github.com/xuqianhui1001)** &mdash; Forward wrap override in VerboseLogger<br />
+* **[xuqianhui](https://github.com/xuqianhui1001)** &mdash; Forward wrap override in VerboseLogger<br />
   <sub>[#198945](https://github.com/flutter/flutter/pull/198945) opened on on December 18, 2026 &mdash; **Small:** [20 comments](https://github.com/flutter/flutter/pull/198945) 59 additions and 3 deletions in 2 files</sub><br />
 
 * **[Nurullah Türkoğlu](https://github.com/nurullahturkoglu)** &mdash; [tool] Make copied framework dSYMs writable<br />
@@ -579,7 +579,7 @@
   <sub>[#199580](https://github.com/flutter/flutter/pull/199580) opened on on December 29, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199580) 14 additions and 17 deletions in 6 files</sub><br />
 
 * **[aydin guven](https://github.com/eskimetalci)** &mdash; Clear FocusNode.context when its attachment is detached<br />
-  <sub>[#199587](https://github.com/flutter/flutter/pull/199587) opened on on December 29, 2026 &mdash; **Small:** [6 comments](https://github.com/flutter/flutter/pull/199587) 111 additions and 3 deletions in 5 files</sub><br />
+  <sub>[#199587](https://github.com/flutter/flutter/pull/199587) opened on on December 29, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/199587) 111 additions and 3 deletions in 5 files</sub><br />
 
 * **[bobathanbanks](https://github.com/bobathanbanks)** &mdash; [web] Keep the trackpad hovering while a mouse button is down<br />
   <sub>[#199588](https://github.com/flutter/flutter/pull/199588) opened on on December 29, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199588) 97 additions and 2 deletions in 2 files</sub><br />
@@ -598,4 +598,10 @@
 
 * **[鲸落.](https://github.com/xiaojunnanya)** &mdash; Report render object widget builds to debug rebuild hooks<br />
   <sub>[#199614](https://github.com/flutter/flutter/pull/199614) opened on on December 30, 2026 &mdash; **Medium:** [2 comments](https://github.com/flutter/flutter/pull/199614) 350 additions and 17 deletions in 3 files</sub><br />
+
+* **[Unknown420-alt](https://github.com/Unknown420-alt)** &mdash; Don't update hover while a touch pointer is down<br />
+  <sub>[#199635](https://github.com/flutter/flutter/pull/199635) opened on on December 30, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199635) 102 additions and 0 deletions in 2 files</sub><br />
+
+* **[Unknown420-alt](https://github.com/Unknown420-alt)** &mdash; fix(material): animateToItem respects index when builder itemCount is omitted<br />
+  <sub>[#199640](https://github.com/flutter/flutter/pull/199640) opened on on December 30, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199640) 37 additions and 2 deletions in 2 files</sub><br />
 
