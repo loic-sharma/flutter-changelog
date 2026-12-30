@@ -462,10 +462,10 @@
   <sub>[#199251](https://github.com/flutter/flutter/pull/199251) opened on on December 23, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199251) 0 additions and 18 deletions in 3 files</sub><br />
 
 * **[Leo Farias](https://github.com/leoafarias)** &mdash; [flutter_tools] Clean up when the terminal closes<br />
-  <sub>[#199252](https://github.com/flutter/flutter/pull/199252) opened on on December 23, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199252) 224 additions and 5 deletions in 7 files</sub><br />
+  <sub>[#199252](https://github.com/flutter/flutter/pull/199252) opened on on December 23, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199252) 224 additions and 5 deletions in 7 files</sub><br />
 
 * **[Leo Farias](https://github.com/leoafarias)** &mdash; [flutter_tools] Exit with 143 instead of 0 on SIGTERM<br />
-  <sub>[#199253](https://github.com/flutter/flutter/pull/199253) opened on on December 23, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199253) 95 additions and 2 deletions in 6 files</sub><br />
+  <sub>[#199253](https://github.com/flutter/flutter/pull/199253) opened on on December 23, 2026 &mdash; **Small:** [7 comments](https://github.com/flutter/flutter/pull/199253) 95 additions and 2 deletions in 6 files</sub><br />
 
 * **[Olayinka Vaughan](https://github.com/Builder106)** &mdash; [flutter_tools] Find host app files in renamed Xcode projects<br />
   <sub>[#199257](https://github.com/flutter/flutter/pull/199257) opened on on December 23, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199257) 83 additions and 8 deletions in 2 files</sub><br />
@@ -602,6 +602,18 @@
 * **[Unknown420-alt](https://github.com/Unknown420-alt)** &mdash; Don't update hover while a touch pointer is down<br />
   <sub>[#199635](https://github.com/flutter/flutter/pull/199635) opened on on December 30, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199635) 102 additions and 0 deletions in 2 files</sub><br />
 
+* **[Jean-Marie Geffroy](https://github.com/jmgeffroy)** &mdash; [macOS] Route semantics updates and actions to their view<br />
+  <sub>[#199639](https://github.com/flutter/flutter/pull/199639) opened on on December 30, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/199639) 114 additions and 16 deletions in 5 files</sub><br />
+
 * **[Unknown420-alt](https://github.com/Unknown420-alt)** &mdash; fix(material): animateToItem respects index when builder itemCount is omitted<br />
   <sub>[#199640](https://github.com/flutter/flutter/pull/199640) opened on on December 30, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199640) 37 additions and 2 deletions in 2 files</sub><br />
+
+* **[chunhtai](https://github.com/chunhtai)** &mdash; RenderObject should only return laid out children for semantics<br />
+  <sub>[#199646](https://github.com/flutter/flutter/pull/199646) opened on on December 30, 2026 &mdash; **Large:** [8 comments](https://github.com/flutter/flutter/pull/199646) 1440 additions and 42 deletions in 17 files</sub><br />
+
+* **[Will](https://github.com/Xlythe)** &mdash; Support rich clipboard data in Flutter framework services<br />
+  <sub>[#199653](https://github.com/flutter/flutter/pull/199653) opened on on December 30, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199653) 238 additions and 31 deletions in 4 files</sub><br />
+
+* **[Konstantin Scheglov](https://github.com/scheglov)** &mdash; Remove unused _AdjustSliderIntent constructor<br />
+  <sub>[#199654](https://github.com/flutter/flutter/pull/199654) opened on on December 30, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199654) 0 additions and 2 deletions in 1 file</sub><br />
 

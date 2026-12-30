@@ -794,11 +794,15 @@
 
 ### December 26, 2026 to January 1, 2027
 
-4 commits.
+5 commits.
 
 * **[khb-works](https://github.com/khb-works)** &mdash; [pigeon] Adds data class default values to Kotlin and Swift<br />
   <sub>[#13561](https://github.com/flutter/packages/pull/13561) merged on December 29, 2026 &mdash; **Large:** [39 comments](https://github.com/flutter/packages/pull/13561) over 1 month, 978 additions and 113 deletions in 23 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tong Mu](https://github.com/dkwingsmt), [Tarrin Neal](https://github.com/tarrinneal)</sub><br />
+
+* **[Mairramer](https://github.com/Mairramer)** &mdash; [camera_avfoundation] Abstract UIKit dependencies for macOS support (Part 2)<br />
+  <sub>[#14118](https://github.com/flutter/packages/pull/14118) merged on December 30, 2026 &mdash; **Large:** [10 comments](https://github.com/flutter/packages/pull/14118) over 1 week, 595 additions and 496 deletions in 16 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [stuartmorgan](https://github.com/stuartmorgan)</sub><br />
 
 * **[Renzo Olivares](https://github.com/Renzo-Olivares)** &mdash; [video_player_android] Avoid eager player class loading in plugin constructor<br />
   <sub>[#14068](https://github.com/flutter/packages/pull/14068) merged on December 29, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/packages/pull/14068) over 1 week, 108 additions and 16 deletions in 4 files</sub><br />
@@ -1109,7 +1113,7 @@
 
 ### December 26, 2026 to January 1, 2027
 
-12 commits.
+13 commits.
 
 * **[Parker Lougheed](https://github.com/parlough)** &mdash; Improve Flutter Bench methodology cards and responsive layout<br />
   <sub>[#14268](https://github.com/flutter/website/pull/14268) merged on December 28, 2026 &mdash; **Small:** [5 comments](https://github.com/flutter/website/pull/14268) over 6 days, 127 additions and 77 deletions in 4 files</sub><br />
@@ -1133,6 +1137,10 @@
 * **[Parker Lougheed](https://github.com/parlough)** &mdash; Make warning asides look more severe than cautions<br />
   <sub>[#14282](https://github.com/flutter/website/pull/14282) merged on December 28, 2026 &mdash; **Small:** [14 comments](https://github.com/flutter/website/pull/14282) over 5 days, 70 additions and 64 deletions in 44 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Jess K](https://github.com/jesskuras)</sub><br />
+
+* **[Akinwumi Michael](https://github.com/9jaDevo)** &mdash; Replace the widget catalog warning-style placeholder<br />
+  <sub>[#14278](https://github.com/flutter/website/pull/14278) merged on December 30, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/website/pull/14278) over 1 week, 25 additions and 7 deletions in 2 files</sub><br />
+  <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Parker Lougheed](https://github.com/parlough), [Connie Ooi ](https://github.com/conooi)</sub><br />
 
 * **[Parker Lougheed](https://github.com/parlough)** &mdash; Fix and improve existing asides<br />
   <sub>[#14284](https://github.com/flutter/website/pull/14284) merged on December 29, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/website/pull/14284) over 5 days, 60 additions and 65 deletions in 47 files</sub><br />
