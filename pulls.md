@@ -593,9 +593,6 @@
 * **[Abdelrahman Essam](https://github.com/Abdelrahmanessam1254)** &mdash; [flutter_tools] Say in the --trace-to-file help that the path is on the device<br />
   <sub>[#199601](https://github.com/flutter/flutter/pull/199601) opened on on December 30, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199601) 18 additions and 4 deletions in 3 files</sub><br />
 
-* **[Kevin Moore](https://github.com/kevmoo)** &mdash; [web] Guard felt Firefox install on LUCI and skip macOS bundle policy<br />
-  <sub>[#199602](https://github.com/flutter/flutter/pull/199602) opened on on December 30, 2026 &mdash; **Small:** [9 comments](https://github.com/flutter/flutter/pull/199602) 154 additions and 28 deletions in 3 files</sub><br />
-
 * **[鲸落.](https://github.com/xiaojunnanya)** &mdash; Report render object widget builds to debug rebuild hooks<br />
   <sub>[#199614](https://github.com/flutter/flutter/pull/199614) opened on on December 30, 2026 &mdash; **Medium:** [2 comments](https://github.com/flutter/flutter/pull/199614) 350 additions and 17 deletions in 3 files</sub><br />
 
