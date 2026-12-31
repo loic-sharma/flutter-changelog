@@ -66,7 +66,7 @@
   <sub>[#194029](https://github.com/flutter/flutter/pull/194029) opened on on October 8, 2026 &mdash; **Large:** [21 comments](https://github.com/flutter/flutter/pull/194029) 736 additions and 194 deletions in 12 files</sub><br />
 
 * **[Ikki Nishihara](https://github.com/haranishi)** &mdash; Fix TreeSliver painting during rapid toggles<br />
-  <sub>[#194172](https://github.com/flutter/flutter/pull/194172) opened on on October 11, 2026 &mdash; **Medium:** [16 comments](https://github.com/flutter/flutter/pull/194172) 422 additions and 4 deletions in 3 files</sub><br />
+  <sub>[#194172](https://github.com/flutter/flutter/pull/194172) opened on on October 11, 2026 &mdash; **Medium:** [17 comments](https://github.com/flutter/flutter/pull/194172) 422 additions and 4 deletions in 3 files</sub><br />
 
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [android_views] Make child window and view touch tests deterministic<br />
   <sub>[#194458](https://github.com/flutter/flutter/pull/194458) opened on on October 15, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/194458) 103 additions and 54 deletions in 5 files</sub><br />
@@ -213,7 +213,7 @@
   <sub>[#197818](https://github.com/flutter/flutter/pull/197818) opened on on December 3, 2026 &mdash; **Extra large:** [0 comments](https://github.com/flutter/flutter/pull/197818) 1867 additions and 107 deletions in 11 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix PageView jumping when viewportFraction changes during a fling<br />
-  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [53 comments](https://github.com/flutter/flutter/pull/197920) 1362 additions and 9 deletions in 2 files</sub><br />
+  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [56 comments](https://github.com/flutter/flutter/pull/197920) 1362 additions and 9 deletions in 2 files</sub><br />
 
 * **[wperchinumio](https://github.com/wperchinumio)** &mdash; [macOS] Keep the role and label of disabled accessibility nodes<br />
   <sub>[#197985](https://github.com/flutter/flutter/pull/197985) opened on on December 5, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197985) 110 additions and 1 deletion in 2 files</sub><br />
@@ -609,11 +609,17 @@
   <sub>[#199640](https://github.com/flutter/flutter/pull/199640) opened on on December 30, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199640) 37 additions and 2 deletions in 2 files</sub><br />
 
 * **[chunhtai](https://github.com/chunhtai)** &mdash; RenderObject should only return laid out children for semantics<br />
-  <sub>[#199646](https://github.com/flutter/flutter/pull/199646) opened on on December 30, 2026 &mdash; **Large:** [8 comments](https://github.com/flutter/flutter/pull/199646) 1440 additions and 42 deletions in 17 files</sub><br />
+  <sub>[#199646](https://github.com/flutter/flutter/pull/199646) opened on on December 30, 2026 &mdash; **Large:** [8 comments](https://github.com/flutter/flutter/pull/199646) 1297 additions and 40 deletions in 16 files</sub><br />
 
 * **[Will](https://github.com/Xlythe)** &mdash; Support rich clipboard data in Flutter framework services<br />
   <sub>[#199653](https://github.com/flutter/flutter/pull/199653) opened on on December 30, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199653) 238 additions and 31 deletions in 4 files</sub><br />
 
 * **[Konstantin Scheglov](https://github.com/scheglov)** &mdash; Remove unused _AdjustSliderIntent constructor<br />
   <sub>[#199654](https://github.com/flutter/flutter/pull/199654) opened on on December 30, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199654) 0 additions and 2 deletions in 1 file</sub><br />
+
+* **[Mohamed Ghoniem](https://github.com/Ghon4)** &mdash; fix(cupertino): CupertinoSlider no longer asserts when min and max are equal<br />
+  <sub>[#199660](https://github.com/flutter/flutter/pull/199660) opened on on December 30, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199660) 20 additions and 1 deletion in 2 files</sub><br />
+
+* **[Mohamed Ghoniem](https://github.com/Ghon4)** &mdash; fix(material): keep PaginatedDataTable on a page that has rows<br />
+  <sub>[#199661](https://github.com/flutter/flutter/pull/199661) opened on on December 31, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199661) 69 additions and 0 deletions in 2 files</sub><br />
 

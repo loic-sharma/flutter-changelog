@@ -794,11 +794,15 @@
 
 ### December 26, 2026 to January 1, 2027
 
-5 commits.
+6 commits.
 
 * **[khb-works](https://github.com/khb-works)** &mdash; [pigeon] Adds data class default values to Kotlin and Swift<br />
   <sub>[#13561](https://github.com/flutter/packages/pull/13561) merged on December 29, 2026 &mdash; **Large:** [39 comments](https://github.com/flutter/packages/pull/13561) over 1 month, 978 additions and 113 deletions in 23 files</sub><br />
   <sub>Reviewed by: [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Tong Mu](https://github.com/dkwingsmt), [Tarrin Neal](https://github.com/tarrinneal)</sub><br />
+
+* **[Rahul Shah](https://github.com/rahulshahDEV)** &mdash; [material_ui] Avoid MenuAnchor animation interval overflow<br />
+  <sub>[#13417](https://github.com/flutter/packages/pull/13417) merged on December 30, 2026 &mdash; **Small:** [14 comments](https://github.com/flutter/packages/pull/13417) over 2 months, 37 additions and 15 deletions in 3 files</sub><br />
+  <sub>Reviewed by: [Pranta Dutta](https://github.com/theprantadutta), [gemini-code-assist](https://github.com/apps/gemini-code-assist), [Elliott Brooks](https://github.com/elliette), [Qun Cheng](https://github.com/QuncCccccc)</sub><br />
 
 * **[Mairramer](https://github.com/Mairramer)** &mdash; [camera_avfoundation] Abstract UIKit dependencies for macOS support (Part 2)<br />
   <sub>[#14118](https://github.com/flutter/packages/pull/14118) merged on December 30, 2026 &mdash; **Large:** [10 comments](https://github.com/flutter/packages/pull/14118) over 1 week, 595 additions and 496 deletions in 16 files</sub><br />
