@@ -213,7 +213,7 @@
   <sub>[#197818](https://github.com/flutter/flutter/pull/197818) opened on on December 3, 2026 &mdash; **Extra large:** [0 comments](https://github.com/flutter/flutter/pull/197818) 1867 additions and 107 deletions in 11 files</sub><br />
 
 * **[Khanak Khandelwal](https://github.com/khanak0509)** &mdash; Fix PageView jumping when viewportFraction changes during a fling<br />
-  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [56 comments](https://github.com/flutter/flutter/pull/197920) 1362 additions and 9 deletions in 2 files</sub><br />
+  <sub>[#197920](https://github.com/flutter/flutter/pull/197920) opened on on December 4, 2026 &mdash; **Large:** [59 comments](https://github.com/flutter/flutter/pull/197920) 1362 additions and 9 deletions in 2 files</sub><br />
 
 * **[wperchinumio](https://github.com/wperchinumio)** &mdash; [macOS] Keep the role and label of disabled accessibility nodes<br />
   <sub>[#197985](https://github.com/flutter/flutter/pull/197985) opened on on December 5, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/197985) 110 additions and 1 deletion in 2 files</sub><br />
@@ -619,4 +619,7 @@
 
 * **[Mohamed Ghoniem](https://github.com/Ghon4)** &mdash; fix(material): keep PaginatedDataTable on a page that has rows<br />
   <sub>[#199661](https://github.com/flutter/flutter/pull/199661) opened on on December 31, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199661) 69 additions and 0 deletions in 2 files</sub><br />
+
+* **[Abdelrahman Essam](https://github.com/Abdelrahmanessam1254)** &mdash; [flutter_tools] Name the command to run when flutter upgrade is off a channel<br />
+  <sub>[#199683](https://github.com/flutter/flutter/pull/199683) opened on on December 31, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199683) 67 additions and 27 deletions in 2 files</sub><br />
 
