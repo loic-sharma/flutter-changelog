@@ -26,6 +26,9 @@
 * **[Abdelrahman Saed](https://github.com/binSaed)** &mdash; Add Abdelrahman Saed to AUTHORS<br />
   <sub>[#191411](https://github.com/flutter/flutter/pull/191411) opened on on August 20, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/191411) 1 addition and 0 deletions in 1 file</sub><br />
 
+* **[kaluli123123](https://github.com/kaluli123123)** &mdash; Fix null check crash when reorderable drop target is off screen<br />
+  <sub>[#191669](https://github.com/flutter/flutter/pull/191669) opened on on August 25, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/191669) 122 additions and 12 deletions in 2 files</sub><br />
+
 * **[Dmitrii Zolotov](https://github.com/dzolotov)** &mdash; [Impeller] Key the Vulkan framebuffer cache on the whole attachment set<br />
   <sub>[#192539](https://github.com/flutter/flutter/pull/192539) opened on on September 10, 2026 &mdash; **Large:** [4 comments](https://github.com/flutter/flutter/pull/192539) 684 additions and 109 deletions in 12 files</sub><br />
 
@@ -100,9 +103,6 @@
 
 * **[jesswrd](https://github.com/jesswrd)** &mdash; Improve Opted Into Built-in Kotlin but not fully migrated Error Message<br />
   <sub>[#195849](https://github.com/flutter/flutter/pull/195849) opened on on November 3, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/195849) 99 additions and 32 deletions in 2 files</sub><br />
-
-* **[kaluli123123](https://github.com/kaluli123123)** &mdash; Continue route transition animation from current value on predictive back commit<br />
-  <sub>[#196173](https://github.com/flutter/flutter/pull/196173) opened on on November 7, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/196173) 41 additions and 2 deletions in 2 files</sub><br />
 
 * **[Valentin Haudiquet](https://github.com/vhaudiquet)** &mdash; Exclude wasm-opt from from-source Dart SDK builds<br />
   <sub>[#196200](https://github.com/flutter/flutter/pull/196200) opened on on November 9, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/196200) 11 additions and 8 deletions in 1 file</sub><br />
@@ -613,9 +613,6 @@
 
 * **[Will](https://github.com/Xlythe)** &mdash; Support rich clipboard data in Flutter framework services<br />
   <sub>[#199653](https://github.com/flutter/flutter/pull/199653) opened on on December 30, 2026 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199653) 238 additions and 31 deletions in 4 files</sub><br />
-
-* **[Konstantin Scheglov](https://github.com/scheglov)** &mdash; Remove unused _AdjustSliderIntent constructor<br />
-  <sub>[#199654](https://github.com/flutter/flutter/pull/199654) opened on on December 30, 2026 &mdash; **Small:** [1 comment](https://github.com/flutter/flutter/pull/199654) 0 additions and 2 deletions in 1 file</sub><br />
 
 * **[Mohamed Ghoniem](https://github.com/Ghon4)** &mdash; fix(cupertino): CupertinoSlider no longer asserts when min and max are equal<br />
   <sub>[#199660](https://github.com/flutter/flutter/pull/199660) opened on on December 30, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199660) 20 additions and 1 deletion in 2 files</sub><br />
