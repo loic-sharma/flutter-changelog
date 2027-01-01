@@ -69,7 +69,7 @@
   <sub>[#194029](https://github.com/flutter/flutter/pull/194029) opened on on October 8, 2026 &mdash; **Large:** [21 comments](https://github.com/flutter/flutter/pull/194029) 736 additions and 194 deletions in 12 files</sub><br />
 
 * **[Ikki Nishihara](https://github.com/haranishi)** &mdash; Fix TreeSliver painting during rapid toggles<br />
-  <sub>[#194172](https://github.com/flutter/flutter/pull/194172) opened on on October 11, 2026 &mdash; **Medium:** [17 comments](https://github.com/flutter/flutter/pull/194172) 422 additions and 4 deletions in 3 files</sub><br />
+  <sub>[#194172](https://github.com/flutter/flutter/pull/194172) opened on on October 11, 2026 &mdash; **Medium:** [17 comments](https://github.com/flutter/flutter/pull/194172) 423 additions and 21 deletions in 3 files</sub><br />
 
 * **[Ben Konyi](https://github.com/bkonyi)** &mdash; [android_views] Make child window and view touch tests deterministic<br />
   <sub>[#194458](https://github.com/flutter/flutter/pull/194458) opened on on October 15, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/194458) 103 additions and 54 deletions in 5 files</sub><br />
@@ -602,9 +602,6 @@
 * **[Jean-Marie Geffroy](https://github.com/jmgeffroy)** &mdash; [macOS] Route semantics updates and actions to their view<br />
   <sub>[#199639](https://github.com/flutter/flutter/pull/199639) opened on on December 30, 2026 &mdash; **Small:** [8 comments](https://github.com/flutter/flutter/pull/199639) 114 additions and 16 deletions in 5 files</sub><br />
 
-* **[Unknown420-alt](https://github.com/Unknown420-alt)** &mdash; fix(material): animateToItem respects index when builder itemCount is omitted<br />
-  <sub>[#199640](https://github.com/flutter/flutter/pull/199640) opened on on December 30, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199640) 37 additions and 2 deletions in 2 files</sub><br />
-
 * **[chunhtai](https://github.com/chunhtai)** &mdash; RenderObject should only return laid out children for semantics<br />
   <sub>[#199646](https://github.com/flutter/flutter/pull/199646) opened on on December 30, 2026 &mdash; **Large:** [8 comments](https://github.com/flutter/flutter/pull/199646) 1297 additions and 40 deletions in 16 files</sub><br />
 
@@ -619,4 +616,16 @@
 
 * **[Abdelrahman Essam](https://github.com/Abdelrahmanessam1254)** &mdash; [flutter_tools] Name the command to run when flutter upgrade is off a channel<br />
   <sub>[#199683](https://github.com/flutter/flutter/pull/199683) opened on on December 31, 2026 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199683) 67 additions and 27 deletions in 2 files</sub><br />
+
+* **[Alex Frei](https://github.com/hm21)** &mdash; fix(table): share the width of a colSpan cell between the columns it covers<br />
+  <sub>[#199714](https://github.com/flutter/flutter/pull/199714) opened on on January 1, 2027 &mdash; **Large:** [5 comments](https://github.com/flutter/flutter/pull/199714) 866 additions and 63 deletions in 4 files</sub><br />
+
+* **[Unknown420-alt](https://github.com/Unknown420-alt)** &mdash; [flutter_tools] Don't crash when a plugin symlink path is created concurrently<br />
+  <sub>[#199717](https://github.com/flutter/flutter/pull/199717) opened on on January 1, 2027 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199717) 147 additions and 9 deletions in 3 files</sub><br />
+
+* **[Akinwumi Michael](https://github.com/9jaDevo)** &mdash; Preserve text edits during vertical caret movement<br />
+  <sub>[#199719](https://github.com/flutter/flutter/pull/199719) opened on on January 1, 2027 &mdash; **Medium:** [5 comments](https://github.com/flutter/flutter/pull/199719) 307 additions and 7 deletions in 2 files</sub><br />
+
+* **[Akinwumi Michael](https://github.com/9jaDevo)** &mdash; Preserve pageless routes during Navigator page updates<br />
+  <sub>[#199721](https://github.com/flutter/flutter/pull/199721) opened on on January 1, 2027 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199721) 77 additions and 14 deletions in 2 files</sub><br />
 
