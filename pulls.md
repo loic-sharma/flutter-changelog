@@ -569,6 +569,9 @@
 * **[caimengnan-ops](https://github.com/caimengnan-ops)** &mdash; [flutter_tools] Cancel device log subscriptions when flutter drive fails to attach or start tests<br />
   <sub>[#199554](https://github.com/flutter/flutter/pull/199554) opened on on December 29, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199554) 96 additions and 10 deletions in 4 files</sub><br />
 
+* **[Zeel](https://github.com/Kapersky1337)** &mdash; [web] Only disable semantic text fields when explicitly disabled<br />
+  <sub>[#199559](https://github.com/flutter/flutter/pull/199559) opened on on December 29, 2026 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199559) 73 additions and 5 deletions in 2 files</sub><br />
+
 * **[석정음 SEOK Jeongeum](https://github.com/seokjeongeum)** &mdash; [flutter_tools] Avoid caching stale missing-depfile input hashes<br />
   <sub>[#199561](https://github.com/flutter/flutter/pull/199561) opened on on December 29, 2026 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199561) 144 additions and 1 deletion in 2 files</sub><br />
 
@@ -628,4 +631,7 @@
 
 * **[Akinwumi Michael](https://github.com/9jaDevo)** &mdash; Preserve pageless routes during Navigator page updates<br />
   <sub>[#199721](https://github.com/flutter/flutter/pull/199721) opened on on January 1, 2027 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199721) 77 additions and 14 deletions in 2 files</sub><br />
+
+* **[Avinash Kumar Singh](https://github.com/AvinashSingh0001)** &mdash; Fix Linux surrounding text deletion deltas<br />
+  <sub>[#199726](https://github.com/flutter/flutter/pull/199726) opened on on January 1, 2027 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199726) 69 additions and 7 deletions in 5 files</sub><br />
 
