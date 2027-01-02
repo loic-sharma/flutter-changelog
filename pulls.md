@@ -635,3 +635,12 @@
 * **[Avinash Kumar Singh](https://github.com/AvinashSingh0001)** &mdash; Fix Linux surrounding text deletion deltas<br />
   <sub>[#199726](https://github.com/flutter/flutter/pull/199726) opened on on January 1, 2027 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199726) 69 additions and 7 deletions in 5 files</sub><br />
 
+* **[Richard Shiue](https://github.com/richardshiue)** &mdash; [macOS] Support new Sequoia NSCursors<br />
+  <sub>[#199743](https://github.com/flutter/flutter/pull/199743) opened on on January 2, 2027 &mdash; **Small:** [24 comments](https://github.com/flutter/flutter/pull/199743) 63 additions and 10 deletions in 2 files</sub><br />
+
+* **[Rajkaran](https://github.com/Rajkaran-122)** &mdash; [flutter_tools] Keep hosted plugin CMake staging out of the Pub cache<br />
+  <sub>[#199747](https://github.com/flutter/flutter/pull/199747) opened on on January 2, 2027 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199747) 180 additions and 0 deletions in 3 files</sub><br />
+
+* **[Rajkaran](https://github.com/Rajkaran-122)** &mdash; [flutter_tools] Include preceding step diagnostics when dart2js fails<br />
+  <sub>[#199748](https://github.com/flutter/flutter/pull/199748) opened on on January 2, 2027 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199748) 117 additions and 15 deletions in 2 files</sub><br />
+
