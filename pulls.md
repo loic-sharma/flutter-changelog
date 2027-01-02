@@ -624,7 +624,7 @@
   <sub>[#199714](https://github.com/flutter/flutter/pull/199714) opened on on January 1, 2027 &mdash; **Large:** [5 comments](https://github.com/flutter/flutter/pull/199714) 866 additions and 63 deletions in 4 files</sub><br />
 
 * **[Unknown420-alt](https://github.com/Unknown420-alt)** &mdash; [flutter_tools] Don't crash when a plugin symlink path is created concurrently<br />
-  <sub>[#199717](https://github.com/flutter/flutter/pull/199717) opened on on January 1, 2027 &mdash; **Small:** [3 comments](https://github.com/flutter/flutter/pull/199717) 147 additions and 9 deletions in 3 files</sub><br />
+  <sub>[#199717](https://github.com/flutter/flutter/pull/199717) opened on on January 1, 2027 &mdash; **Small:** [4 comments](https://github.com/flutter/flutter/pull/199717) 149 additions and 9 deletions in 3 files</sub><br />
 
 * **[Akinwumi Michael](https://github.com/9jaDevo)** &mdash; Preserve text edits during vertical caret movement<br />
   <sub>[#199719](https://github.com/flutter/flutter/pull/199719) opened on on January 1, 2027 &mdash; **Medium:** [5 comments](https://github.com/flutter/flutter/pull/199719) 307 additions and 7 deletions in 2 files</sub><br />
@@ -643,4 +643,10 @@
 
 * **[Rajkaran](https://github.com/Rajkaran-122)** &mdash; [flutter_tools] Include preceding step diagnostics when dart2js fails<br />
   <sub>[#199748](https://github.com/flutter/flutter/pull/199748) opened on on January 2, 2027 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199748) 117 additions and 15 deletions in 2 files</sub><br />
+
+* **[Asuka](https://github.com/akasakariko)** &mdash; [flutter_tools] Fix iOS simulator log filter matching other processes with the same suffix<br />
+  <sub>[#199761](https://github.com/flutter/flutter/pull/199761) opened on on January 2, 2027 &mdash; **Small:** [0 comments](https://github.com/flutter/flutter/pull/199761) 5 additions and 5 deletions in 2 files</sub><br />
+
+* **[Shashi Kumar](https://github.com/shashiben)** &mdash; Fix RenderTwoDimensionalViewport.showOnScreen double-counting position<br />
+  <sub>[#199762](https://github.com/flutter/flutter/pull/199762) opened on on January 2, 2027 &mdash; **Small:** [2 comments](https://github.com/flutter/flutter/pull/199762) 41 additions and 10 deletions in 2 files</sub><br />
 
